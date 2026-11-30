@@ -1,0 +1,146 @@
+id: workato
+vendor: Workato
+product: Platform
+covers: "The Workato Developer API on app.workato.com and the connections recipes use to reach clouds and SaaS apps."
+aliases:
+  - Workato Developer API
+  - Workato API clients
+website: https://www.workato.com
+docs: https://docs.workato.com/en/workato-api.md
+category: saas
+status: listed
+summary: >-
+  Code calls the Workato Developer API with a static API client token that never expires. Tokens
+  can be scoped, rotated through the API and revoked by GitHub secret scanning. Outbound, AWS
+  connects through an IAM role, but Google Cloud wants a service account key and Azure a client
+  secret.
+
+surfaces:
+  inbound:
+    grade: D
+    mechanism: >-
+      A static API client token, created under Workspace admin or through the API, sent as a Bearer
+      token.
+    evidence:
+      - url: https://docs.workato.com/en/workato-api.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "The Developer API uses API tokens to authenticate requests."
+      - url: https://docs.workato.com/en/workato-api.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "Provide your API client's API token in the request headers as a `Bearer` token."
+      - url: https://docs.workato.com/en/workato-api.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "API requests authenticated through legacy API keys are rejected."
+      - url: https://docs.workato.com/en/workato-api/api-clients.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "Generating a new token invalidates the previous API token."
+    notes: >-
+      Graded on the Developer API, which workloads use to deploy recipes and manage a workspace. The
+      docs describe no OAuth client, token exchange or OIDC login for it. The older user API key and
+      email headers are no longer accepted. Workato's API platform can check tokens from your own
+      identity provider, but only for API recipes you publish, not for the Developer API.
+  outbound:
+    grade: B
+    mechanism: >-
+      AWS connectors assume an IAM role you create that trusts Workato with an External ID. Google
+      Cloud connectors take a pasted service account private key, and Azure takes an app's client
+      secret.
+    evidence:
+      - url: https://docs.workato.com/en/security/data-protection/secrets-management/iam-role-based-authentication-for-aws.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "the owner of the AWS instance can grant Workato access to AWS resources without sharing AWS security credentials."
+      - url: https://docs.workato.com/en/security/data-protection/secrets-management/iam-role-based-authentication-for-aws.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "Select the **Require external ID** check box and provide the Workato-generated **External ID**."
+      - url: https://docs.workato.com/en/connectors/s3.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "Access key authentication is deprecated. Workato recommends using IAM role authentication."
+      - url: https://docs.workato.com/en/connectors/google_cloud_storage.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "Provide the private key from the downloaded JSON file in the **Private key** field."
+      - url: https://docs.workato.com/en/connectors/bigquery.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "Enter the private key of your service account in the **Private key** field."
+      - url: https://docs.workato.com/en/connectors/azure_blob_storage.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "Use the recorded **Client ID**, **Tenant ID**, and **Client secret** to establish a Client Credentials Grant connection."
+      - url: https://docs.workato.com/en/connectors/salesforce.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "The Salesforce connector supports the following authentication types:"
+    notes: >-
+      AWS roles cover S3, Lambda, SQS, SNS, SES, Lex, CloudWatch and the HTTP connector. S3 and
+      Lambda still offer an IAM user access key, marked deprecated. Google Cloud documents no
+      impersonation or federation. Azure Blob Storage uses a client secret or a user's OAuth consent,
+      with no federated credential. Many SaaS connectors, such as Slack and Salesforce, use OAuth
+      consent.
+
+hygiene:
+  expiry:
+    pass: false
+    evidence:
+      - url: https://docs.workato.com/en/workato-api/api-client-apis.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "Array of IP addresses allowed to access the API client. Defaults to all IPs if not specified."
+    notes: >-
+      Creating an API client takes a name, role, projects, environment and IP allowlist. There is no
+      expiry field, and no workspace policy sets a token lifetime.
+  rotation_api:
+    pass: true
+    evidence:
+      - url: https://docs.workato.com/en/workato-api/api-client-apis.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "This allows you to programmatically create new API clients when onboarding new teams or rotate API tokens regularly for all your API clients."
+    notes: >-
+      The API can create, update, delete and regenerate API clients and their tokens.
+  scoping:
+    pass: true
+    evidence:
+      - url: https://docs.workato.com/en/workato-api/api-clients.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "API clients are assigned roles that define the API endpoints they can interact with."
+      - url: https://docs.workato.com/en/workato-api/api-clients.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "API clients are assigned projects. This limits API access to specific assets within those projects."
+    notes: >-
+      API clients belong to the workspace, not to a user. Each gets a client role, a set of projects
+      and optionally an environment and IP ranges.
+  last_used:
+    pass: false
+    evidence:
+      - url: https://docs.workato.com/en/workato-api/api-client-apis.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+    notes: >-
+      The API client listing shows created and updated times and when the token last changed. No
+      last-used time is documented.
+  leak_revocation:
+    pass: true
+    evidence:
+      - url: https://docs.workato.com/en/workato-api/github-secret-scanning.md
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+        quote: "Revoke your Developer API token to ensure no bad actors can have unauthorized access to your Workato workspace"
+      - url: https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
+        checked_on: 2026-11-30
+        checked_by: gdestuynder-cw
+    notes: >-
+      Workato is a GitHub secret-scanning partner. A leaked token is revoked, admins get an email and
+      the client is marked as leaked.
+
+notes: >-
+  Graded on the multi-tenant Workato service. Virtual Private Workato customers have private docs.

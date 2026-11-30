@@ -109,6 +109,7 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🔴 D** | Trend Micro | [Vision One](data/products/trendmicro-vision-one.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-16 |
 | **🔴 D** | Twilio | [SendGrid](data/products/twilio-sendgrid.yaml) | 🔴 D | — | `✗ ✓ ✓ ✗ ✓` | listed | 2026-11-18 |
 | **🔴 D** | Veza | [Access Graph](data/products/veza.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
+| **🔴 D** | Workato | [Platform](data/products/workato.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✗ ✓` | listed | 2026-11-30 |
 | **🟠 C** | Anecdotes | [Platform](data/products/anecdotes.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-18 |
 | **🟠 C** | Anthropic | [Claude API](data/products/anthropic-api.yaml) | 🟢 A | 🟠 C | `✓ ✗ ✓ ✗ ✓` | listed | 2026-11-15 |
 | **🟠 C** | Apple | [Apple Business](data/products/apple-business-manager.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
@@ -1032,6 +1033,14 @@ Most Veza automation needs a static personal API key that never expires and carr
 - **Inbound D:** Static API keys, either personal keys with the creator's role or team keys on an upload-only service account. OAuth2 Clients mint short-lived tokens, but only for a few scopes.
 - **Outbound B:** Veza assumes an AWS role with an External ID and federates into GCP. Azure, Okta, Snowflake and GitHub need a client secret, private key, password or token.
 - **Receipts:** [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/developers/api/authentication.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/developers/api/authentication/api-tokens.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/developers/api/authentication/oauth2-clients.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/developers/api/authentication/oauth-scopes.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/security/security-faq-2.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/connectivity/insight-point.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/integrations/aws.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/integrations/google.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/integrations/azure.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/integrations/okta.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/integrations/snowflake.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/integrations/snowflake/export-to-snowflake.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/integrations/github.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/administration/administration/customer-managed-encryption-keys/customer-provided-keys-setup.md), [docs.veza.com](https://docs.veza.com/4yItIzMvkpAvMVFAamTf/integrations/connectivity/secrets-vaults.md)
+
+### 🔴 D Workato Platform
+
+Code calls the Workato Developer API with a static API client token that never expires. Tokens can be scoped, rotated through the API and revoked by GitHub secret scanning. Outbound, AWS connects through an IAM role, but Google Cloud wants a service account key and Azure a client secret.
+
+- **Inbound D:** A static API client token, created under Workspace admin or through the API, sent as a Bearer token.
+- **Outbound B:** AWS connectors assume an IAM role you create that trusts Workato with an External ID. Google Cloud connectors take a pasted service account private key, and Azure takes an app's client secret.
+- **Receipts:** [docs.workato.com](https://docs.workato.com/en/workato-api.md), [docs.workato.com](https://docs.workato.com/en/workato-api/api-clients.md), [docs.workato.com](https://docs.workato.com/en/security/data-protection/secrets-management/iam-role-based-authentication-for-aws.md), [docs.workato.com](https://docs.workato.com/en/connectors/s3.md), [docs.workato.com](https://docs.workato.com/en/connectors/google_cloud_storage.md), [docs.workato.com](https://docs.workato.com/en/connectors/bigquery.md), [docs.workato.com](https://docs.workato.com/en/connectors/azure_blob_storage.md), [docs.workato.com](https://docs.workato.com/en/connectors/salesforce.md)
 
 ### 🟠 C Anecdotes Platform
 
