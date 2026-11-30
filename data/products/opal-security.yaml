@@ -51,8 +51,10 @@ surfaces:
   outbound:
     grade: B
     mechanism: >-
-      AWS uses a cross-account role with External ID and GitHub uses a GitHub App. GCP, Google
-      Workspace, Azure and Okta want a service account key, client secret, private key or API token.
+      AWS uses a cross-account role with External ID and GitHub uses a GitHub App. GCP offers
+      workload identity federation as a limited beta that Opal support must switch on. Otherwise
+      GCP, Google Workspace, Azure and Okta want a service account key, client secret, private key
+      or API token.
     evidence:
       - url: https://docs.opal.dev/integrations/setting-up-your-aws-organization-in-opal
         checked_on: 2026-10-13
@@ -67,9 +69,13 @@ surfaces:
         checked_by: tehreet
         quote: "We recommend using the IAM Role for Service Account as this is the most secure option, with permissions granted at the scope of the Opal pods only."
       - url: https://docs.opal.dev/integrations/google-cloud-platform
-        checked_on: 2026-10-13
-        checked_by: tehreet
-        quote: "Select JSON as the Key type and click Create."
+        checked_on: 2026-11-30
+        checked_by: sisyphus
+        quote: "Select JSON as the key type and select Create. The key file downloads to your machine."
+      - url: https://docs.opal.dev/integrations/google-cloud-platform
+        checked_on: 2026-11-30
+        checked_by: sisyphus
+        quote: "Workload identity federation is in limited beta. Contact Opal support to enable it for your organization."
       - url: https://docs.opal.dev/integrations/google
         checked_on: 2026-10-13
         checked_by: tehreet
@@ -103,18 +109,19 @@ surfaces:
         checked_by: tehreet
         quote: "Open the account activation email and set a long, 32+ random character password—think of this as an API key."
     notes: >-
-      Keyless: AWS, GitHub organizations and Slack notifications. Static: GCP and Google Workspace
-      take a JSON key, and Azure a client secret on your own app. Okta takes a private key or an
-      SSWS token. GitHub Enterprise, GitLab, Salesforce, Snowflake, Datadog and Active Directory
-      also take secrets. AWS sessions also need an OIDC client secret from your IdP. Keyless on AWS,
-      so B.
+      Keyless: AWS, GitHub organizations and Slack notifications. GCP now documents workload
+      identity federation, but it is a limited beta that Opal support must enable, and the JSON key
+      path remains. Static: GCP and Google Workspace take a JSON key, and Azure a client secret on
+      your own app. Okta takes a private key or an SSWS token. GitHub Enterprise, GitLab,
+      Salesforce, Snowflake, Datadog and Active Directory also take secrets. AWS sessions also need
+      an OIDC client secret from your IdP. Keyless on AWS, so B.
 
 hygiene:
   expiry:
     pass: false
     evidence:
       - url: https://docs.opal.dev/api-reference/tokens/create-token
-        checked_on: 2026-11-23
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "Optional expiration time for the token."
       - url: https://docs.opal.dev/reference/authentication
@@ -127,7 +134,7 @@ hygiene:
     pass: true
     evidence:
       - url: https://docs.opal.dev/api-reference/tokens/create-token
-        checked_on: 2026-11-23
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "Set user_id to a service user's ID to mint a token that authenticates as that service user."
       - url: https://docs.opal.dev/api-reference/tokens/delete-token
@@ -155,7 +162,7 @@ hygiene:
     pass: true
     evidence:
       - url: https://docs.opal.dev/api-reference/tokens/create-token
-        checked_on: 2026-11-23
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "The date and time the token was last used."
     notes: >-

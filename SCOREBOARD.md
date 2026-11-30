@@ -16,17 +16,17 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **💀 F** | ClearFeed | [Helpdesk](data/products/clearfeed.yaml) | 💀 F | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-23 |
 | **💀 F** | CoreWeave | [Cloud API](data/products/coreweave-api.yaml) | 💀 F | — | `✓ ✗ ✗ ✗ ✗` | listed | 2026-10-05 |
 | **💀 F** | CoreWeave | [Forge](data/products/coreweave-forge.yaml) | 💀 F | — | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-16 |
-| **💀 F** | Crusoe | [Cloud](data/products/crusoe-cloud.yaml) | 💀 F | 🟡 B | `✗ ✓ ✗ ✓ ✗` | listed | 2026-10-22 |
+| **💀 F** | Crusoe | [Cloud](data/products/crusoe-cloud.yaml) | 💀 F | 🟡 B | `✗ ✓ ✗ ✓ ✗` | listed | 2026-11-30 |
 | **💀 F** | CUDO Compute | [GPU Cloud](data/products/cudo-compute.yaml) | 💀 F | 💀 F | `✗ ✓ ✗ ✗ ✗` | listed | 2026-10-22 |
 | **💀 F** | Customer.io | [Platform](data/products/customer-io.yaml) | 💀 F | 🔴 D | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-18 |
 | **💀 F** | Cyera | [Data Security Platform](data/products/cyera-data-security.yaml) | 💀 F | 💀 F | `✗ ✗ ✗ ✗ ✗` | listed · docs not public | 2026-11-20 |
 | **💀 F** | Denvr Dataworks | [AI Cloud](data/products/denvr-cloud.yaml) | 💀 F | 💀 F | `✓ ✗ ✓ ✗ ✗` | listed | 2026-10-22 |
 | **💀 F** | Descope | [Platform](data/products/descope-agentic-identity-hub.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
-| **💀 F** | DigitalOcean | [Paperspace](data/products/paperspace.yaml) | 💀 F | 🟡 B | `✗ ✗ ✗ ✗ ✗` | listed | 2026-11-23 |
+| **💀 F** | DigitalOcean | [Paperspace](data/products/paperspace.yaml) | 💀 F | 🟡 B | `✗ ✗ ✗ ✗ ✗` | listed | 2026-11-30 |
 | **💀 F** | Duo | [Admin API](data/products/cisco-duo-admin-api.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-10-22 |
 | **💀 F** | Elastic | [Elastic Agent and Fleet](data/products/elastic-agent-fleet.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-16 |
-| **💀 F** | Elastic | [Cloud API](data/products/elastic-cloud-api.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-10-14 |
-| **💀 F** | Elastic | [Cloud Enterprise](data/products/elastic-cloud-enterprise.yaml) | 💀 F | 💀 F | `✗ ✓ ✓ ✗ ✗` | listed | 2026-10-14 |
+| **💀 F** | Elastic | [Cloud API](data/products/elastic-cloud-api.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-30 |
+| **💀 F** | Elastic | [Cloud Enterprise](data/products/elastic-cloud-enterprise.yaml) | 💀 F | 💀 F | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-30 |
 | **💀 F** | Ema | [Platform](data/products/ema.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **💀 F** | Everbridge | [Everbridge Suite](data/products/everbridge-suite.yaml) | 🟠 C | 💀 F | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **💀 F** | FloQast | [Platform](data/products/floqast.yaml) | 💀 F | 🟡 B | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-18 |
@@ -87,8 +87,8 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🔴 D** | Cloudflare | [API](data/products/cloudflare-api.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-11-15 |
 | **🔴 D** | Cognition | [Devin](data/products/cognition-devin.yaml) | 🔴 D | 🟡 B | `✓ ✓ ✓ ✓ ✗` | listed | 2026-11-18 |
 | **🔴 D** | CyberArk | [Secrets Manager SaaS](data/products/cyberark-conjur-cloud.yaml) | 🟢 A | 🔴 D | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-23 |
-| **🔴 D** | Delinea | [Secret Server Cloud](data/products/delinea-secret-server.yaml) | 🟠 C | 🔴 D | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-23 |
-| **🔴 D** | DigitalOcean | [API](data/products/digitalocean-api.yaml) | 🔴 D | 🟡 B | `✗ ✗ ✓ ✓ ✓` | listed | 2026-11-23 |
+| **🔴 D** | Delinea | [Secret Server Cloud](data/products/delinea-secret-server.yaml) | 🟠 C | 🔴 D | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-30 |
+| **🔴 D** | DigitalOcean | [API](data/products/digitalocean-api.yaml) | 🔴 D | 🟡 B | `✗ ✗ ✓ ✓ ✓` | listed | 2026-11-30 |
 | **🔴 D** | ElevenLabs | [Platform](data/products/elevenlabs.yaml) | 🔴 D | 🟡 B | `✓ ✓ ✓ ✗ ✓` | listed | 2026-11-18 |
 | **🔴 D** | Figma | [Platform](data/products/figma.yaml) | 🔴 D | 🟢 A | `✓ ✗ ✓ ✓ ✓` | listed | 2026-11-18 |
 | **🔴 D** | GitGuardian | [Platform](data/products/gitguardian-platform.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-23 |
@@ -96,7 +96,7 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🔴 D** | Lambda | [Cloud](data/products/lambda-cloud.yaml) | 🔴 D | — | `✗ ✓ ✓ ✓ ✗` | listed | 2026-10-22 |
 | **🔴 D** | Modal | [Platform](data/products/modal.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-10-22 |
 | **🔴 D** | Notion | [Notion](data/products/notion.yaml) | 🔴 D | 🟡 B | `✓ ✗ ✓ ✓ ✓` | listed | 2026-11-18 |
-| **🔴 D** | Opal Security | [Platform](data/products/opal-security.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-23 |
+| **🔴 D** | Opal Security | [Platform](data/products/opal-security.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-30 |
 | **🔴 D** | OpenAI | [ChatGPT Enterprise](data/products/openai-chatgpt-enterprise.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-11-18 |
 | **🔴 D** | Oracle | [NetSuite](data/products/oracle-netsuite.yaml) | 🟠 C | 🔴 D | `✓ ✓ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **🔴 D** | Panther | [SIEM](data/products/panther-siem.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-23 |
@@ -106,11 +106,11 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🔴 D** | Statsig | [Platform](data/products/statsig.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-23 |
 | **🔴 D** | Temporal | [Platform](data/products/temporal.yaml) | 🔴 D | 🟢 A | `✓ ✓ ✓ ✗ ✓` | listed | 2026-10-20 |
 | **🔴 D** | Tenable | [Vulnerability Management](data/products/tenable-vulnerability-management.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
-| **🔴 D** | Trend Micro | [Vision One](data/products/trendmicro-vision-one.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-16 |
+| **🔴 D** | Trend Micro | [Vision One](data/products/trendmicro-vision-one.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-30 |
 | **🔴 D** | Twilio | [SendGrid](data/products/twilio-sendgrid.yaml) | 🔴 D | — | `✗ ✓ ✓ ✗ ✓` | listed | 2026-11-18 |
 | **🔴 D** | Veza | [Access Graph](data/products/veza.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
 | **🟠 C** | Anecdotes | [Platform](data/products/anecdotes.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-18 |
-| **🟠 C** | Anthropic | [Claude API](data/products/anthropic-api.yaml) | 🟢 A | 🟠 C | `✓ ✗ ✓ ✗ ✓` | listed | 2026-11-15 |
+| **🟠 C** | Anthropic | [Claude API](data/products/anthropic-api.yaml) | 🟢 A | 🟠 C | `✓ ✗ ✓ ✗ ✓` | listed | 2026-11-30 |
 | **🟠 C** | Apple | [Apple Business](data/products/apple-business-manager.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **🟠 C** | Atlassian | [Cloud](data/products/atlassian-cloud.yaml) | 🟠 C | 🟡 B | `✓ ✗ ✓ ✓ ✓` | listed | 2026-11-18 |
 | **🟠 C** | Bynder | [Digital Asset Management](data/products/bynder.yaml) | 🟠 C | — | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
@@ -121,7 +121,7 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🟠 C** | DoControl | [Platform](data/products/docontrol.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-23 |
 | **🟠 C** | Docusign | [eSignature](data/products/docusign-esignature.yaml) | 🟠 C | 🟠 C | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **🟠 C** | Drata | [Platform](data/products/drata.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-15 |
-| **🟠 C** | Elastic | [Kibana](data/products/kibana.yaml) | 🟢 A | 🟠 C | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
+| **🟠 C** | Elastic | [Kibana](data/products/kibana.yaml) | 🟢 A | 🟠 C | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-30 |
 | **🟠 C** | Freshworks | [Freshservice](data/products/freshworks-freshservice.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **🟠 C** | GitHub | [API and Actions](data/products/github-api.yaml) | 🟠 C | 🟢 A | `✓ ✗ ✓ ✓ ✓` | listed | 2026-09-16 |
 | **🟠 C** | Gong | [Platform](data/products/gong-platform.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✗ ✓ ✗` | listed | 2026-11-18 |
@@ -148,7 +148,7 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🟠 C** | Sola Security | [Platform](data/products/sola-security.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✗ ✗ ✗` | listed | 2026-11-15 |
 | **🟠 C** | Torq | [Hyperautomation Platform](data/products/torq.yaml) | 🟠 C | 🟡 B | `✓ ✗ ✓ ✓ ✗` | listed | 2026-11-15 |
 | **🟠 C** | Twilio | [Segment](data/products/twilio-segment.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✓` | listed | 2026-11-18 |
-| **🟠 C** | Upwind | [Cloud Security Platform](data/products/upwind.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-16 |
+| **🟠 C** | Upwind | [Cloud Security Platform](data/products/upwind.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-30 |
 | **🟠 C** | Vanta | [Platform](data/products/vanta.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-10-22 |
 | **🟠 C** | Vultr | [Cloud](data/products/vultr-cloud.yaml) | 🟠 C | — | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
 | **🟠 C** | Wiz | [Platform](data/products/wiz-platform.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-10-22 |
@@ -161,19 +161,19 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🟡 B** | Britive | [Cloud PAM](data/products/britive-cloud-pam.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
 | **🟡 B** | C1 | [Identity Platform](data/products/c1-identity-platform.yaml) | 🟢 A | 🟡 B | `✓ ✓ ✓ ✓ ✗` | listed | 2026-10-13 |
 | **🟡 B** | Datadog | [API](data/products/datadog-api.yaml) | 🟡 B | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-09-16 |
-| **🟡 B** | Doppler | [SecretOps Platform](data/products/doppler-secrets.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-11-23 |
+| **🟡 B** | Doppler | [SecretOps Platform](data/products/doppler-secrets.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-11-30 |
 | **🟡 B** | Elastic | [Elasticsearch](data/products/elasticsearch.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
-| **🟡 B** | Flagsmith | [Platform](data/products/flagsmith.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-23 |
+| **🟡 B** | Flagsmith | [Platform](data/products/flagsmith.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-30 |
 | **🟡 B** | HashiCorp | [Vault](data/products/hashicorp-vault.yaml) | 🟢 A | 🟡 B | `✓ ✓ ✓ ✗ ✗` | listed | 2026-09-16 |
-| **🟡 B** | Infisical | [Cloud](data/products/infisical-secrets.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
-| **🟡 B** | Keycard | [Agent Identity](data/products/keycard-agent-identity.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
+| **🟡 B** | Infisical | [Cloud](data/products/infisical-secrets.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-30 |
+| **🟡 B** | Keycard | [Agent Identity](data/products/keycard-agent-identity.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-30 |
 | **🟡 B** | Nebius | [AI Cloud](data/products/nebius-ai-cloud.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-16 |
 | **🟡 B** | P0 Security | [Platform](data/products/p0-security.yaml) | 🟡 B | 🟡 B | `✗ ✓ ✗ ✗ ✗` | listed | 2026-11-15 |
 | **🟡 B** | Teleport | [Platform](data/products/teleport.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-10-22 |
 | **🟢 A** | AWS | [IAM and STS](data/products/aws-iam.yaml) | 🟢 A | 🟢 A | `✗ ✓ ✓ ✓ ✓` | listed | 2026-11-23 |
 | **🟢 A** | Chainguard | [Platform](data/products/chainguard-platform.yaml) | 🟢 A | 🟢 A | `✓ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
 | **🟢 A** | CoreWeave | [Kubernetes Service](data/products/coreweave-cks.yaml) | 🟢 A | 🟢 A | `✓ ✗ ✗ ✗ ✗` | listed | 2026-10-05 |
-| **🟢 A** | CoreWeave | [AI Object Storage](data/products/coreweave-object-storage.yaml) | 🟢 A | — | `✗ ✓ ✗ ✗ ✗` | listed | 2026-11-15 |
+| **🟢 A** | CoreWeave | [AI Object Storage](data/products/coreweave-object-storage.yaml) | 🟢 A | — | `✗ ✓ ✗ ✗ ✗` | listed | 2026-11-30 |
 | **🟢 A** | Defakto | [Mint](data/products/defakto-mint.yaml) | 🟢 A | 🟢 A | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-23 |
 | **🟢 A** | Google Cloud | [IAM](data/products/google-cloud-iam.yaml) | 🟢 A | 🟢 A | `✓ ✓ ✓ ✓ ✓` | listed | 2026-11-15 |
 | **🟢 A** | Microsoft Azure | [Entra Workload ID](data/products/azure-entra-workload-identity.yaml) | 🟢 A | 🟢 A | `✓ ✓ ✓ ✓ ✓` | listed | 2026-10-05 |
@@ -271,7 +271,7 @@ To send traces to Weave or call Serverless Inference, your code holds a static F
 
 Every way a workload drives Crusoe Cloud starts from a static key. The API, CLI and Terraform use an HMAC-signed key pair with its creator's full permissions. There is no OIDC login. Crusoe reaches your AWS and GCP KMS keys without a secret, but its registry cache wants pasted keys.
 
-- **Inbound F:** A static per-user API key pair that HMAC-signs every request, shared by the API, CLI and Terraform. Object Storage and the registry use separate static keys or tokens.
+- **Inbound F:** A static per-user API key pair that HMAC-signs every request, shared by the API, CLI and Terraform. The Terraform provider also accepts a service account client ID and client secret. Object Storage and the registry use separate static keys or tokens.
 - **Outbound B:** For customer-managed encryption keys, Crusoe assumes an AWS role with an External ID or uses GCP federation. Registry pull-through caches store a pasted long-lived credential for each private upstream.
 - **Receipts:** [docs.crusoecloud.com](https://docs.crusoecloud.com/reference/api.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/identity-and-security/managing-api-keys.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/installing-the-cli.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/infrastructure-cloud/terraform.md), [raw.githubusercontent.com](https://raw.githubusercontent.com/crusoecloud/terraform-provider-crusoe/main/docs/index.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/storage/object-storage/overview.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/container-registry/using-with-k8s.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/container-registry/token-rotator.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/orchestration/cmk/cluster-details.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/api/v1alpha5/), [docs.crusoecloud.com](https://docs.crusoecloud.com/container-registry/managing-repositories.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/identity-and-security/customer-managed-keys.md), [docs.crusoecloud.com](https://docs.crusoecloud.com/command-center/telemetry-conduit.md)
 
@@ -934,7 +934,7 @@ A workload calls the Notion API with a static token. Internal connection tokens 
 To call the Opal API, Terraform provider or MCP servers, your code needs a static bearer token. Opal reaches AWS with a role, but GCP, Google Workspace, Azure, Okta and most SaaS connectors want a pasted key or secret.
 
 - **Inbound D:** A static bearer token, either a personal token with the user's permissions or a service user token scoped by Opal roles. The REST API has no federation.
-- **Outbound B:** AWS uses a cross-account role with External ID and GitHub uses a GitHub App. GCP, Google Workspace, Azure and Okta want a service account key, client secret, private key or API token.
+- **Outbound B:** AWS uses a cross-account role with External ID and GitHub uses a GitHub App. GCP offers workload identity federation as a limited beta that Opal support must switch on. Otherwise GCP, Google Workspace, Azure and Okta want a service account key, client secret, private key or API token.
 - **Receipts:** [docs.opal.dev](https://docs.opal.dev/reference/authentication), [raw.githubusercontent.com](https://raw.githubusercontent.com/opalsecurity/terraform-provider-opal/main/docs/index.md), [docs.opal.dev](https://docs.opal.dev/docs/mcp/overview), [docs.opal.dev](https://docs.opal.dev/docs/mcp/okta-cross-app-access), [docs.opal.dev](https://docs.opal.dev/integrations/setting-up-your-aws-organization-in-opal), [docs.opal.dev](https://docs.opal.dev/integrations/aws-integration-on-prem-setup), [docs.opal.dev](https://docs.opal.dev/integrations/google-cloud-platform), [docs.opal.dev](https://docs.opal.dev/integrations/google), [docs.opal.dev](https://docs.opal.dev/integrations/azure), [docs.opal.dev](https://docs.opal.dev/integrations/okta), [docs.opal.dev](https://docs.opal.dev/integrations/github), [docs.opal.dev](https://docs.opal.dev/integrations/github-enterprise), [docs.opal.dev](https://docs.opal.dev/integrations/slack), [docs.opal.dev](https://docs.opal.dev/integrations/salesforce)
 
 ### 🔴 D OpenAI ChatGPT Enterprise
@@ -1351,7 +1351,7 @@ To call Upwind, your code needs a long-lived OAuth client secret, which it trade
 
 - **Inbound C:** A client ID and secret traded for a 24-hour token. The API, Terraform provider, CI actions, sensors and Cloud Scanners all use this same secret type.
 - **Outbound B:** Upwind assumes AWS roles with an External ID, uses Azure multi-tenant apps with federated credentials, and federates into GCP and OCI.
-- **Receipts:** [docs.upwind.io](https://docs.upwind.io/assets/js/37ee0c64.73dd6e78.js), [docs.upwind.io](https://docs.upwind.io/assets/js/e5ce9b41.3a14bd02.js), [docs.upwind.io](https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js), [docs.upwind.io](https://docs.upwind.io/assets/js/250c1d76.fc51debe.js), [docs.upwind.io](https://docs.upwind.io/assets/js/3e73ea36.6344a959.js), [docs.upwind.io](https://docs.upwind.io/assets/js/cd2363d5.863607b8.js), [docs.upwind.io](https://docs.upwind.io/assets/js/df0d6700.bb802ac8.js), [docs.upwind.io](https://docs.upwind.io/assets/js/1b8afc99.d95a25d0.js), [docs.upwind.io](https://docs.upwind.io/assets/js/f32e6693.cbee5357.js), [docs.upwind.io](https://docs.upwind.io/assets/js/bcab3396.dceef2e4.js), [docs.upwind.io](https://docs.upwind.io/assets/js/8ab8e5d5.9c163a96.js), [docs.upwind.io](https://docs.upwind.io/assets/js/783173e9.fbe447f9.js), [docs.upwind.io](https://docs.upwind.io/assets/js/3e5bd4bb.add0e5d2.js), [docs.upwind.io](https://docs.upwind.io/assets/js/5f8f7541.bb055354.js), [docs.upwind.io](https://docs.upwind.io/assets/js/8894b7aa.d9394f14.js), [docs.upwind.io](https://docs.upwind.io/assets/js/0b2d58f6.278f3670.js), [docs.upwind.io](https://docs.upwind.io/assets/js/ebaae3f7.c95bf936.js), [docs.upwind.io](https://docs.upwind.io/assets/js/2661427a.1f7ca44d.js), [docs.upwind.io](https://docs.upwind.io/assets/js/e9a20b32.728db14d.js)
+- **Receipts:** [docs.upwind.io](https://docs.upwind.io/assets/js/37ee0c64.eee168e4.js), [docs.upwind.io](https://docs.upwind.io/assets/js/e5ce9b41.59127648.js), [docs.upwind.io](https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js), [docs.upwind.io](https://docs.upwind.io/assets/js/250c1d76.fc51debe.js), [docs.upwind.io](https://docs.upwind.io/assets/js/3e73ea36.6344a959.js), [docs.upwind.io](https://docs.upwind.io/assets/js/cd2363d5.f1eadd8f.js), [docs.upwind.io](https://docs.upwind.io/assets/js/df0d6700.bb802ac8.js), [docs.upwind.io](https://docs.upwind.io/assets/js/1b8afc99.d95a25d0.js), [docs.upwind.io](https://docs.upwind.io/assets/js/f32e6693.cbee5357.js), [docs.upwind.io](https://docs.upwind.io/assets/js/bcab3396.dceef2e4.js), [docs.upwind.io](https://docs.upwind.io/assets/js/8ab8e5d5.9c163a96.js), [docs.upwind.io](https://docs.upwind.io/assets/js/783173e9.fbe447f9.js), [docs.upwind.io](https://docs.upwind.io/assets/js/3e5bd4bb.add0e5d2.js), [docs.upwind.io](https://docs.upwind.io/assets/js/5f8f7541.bb055354.js), [docs.upwind.io](https://docs.upwind.io/assets/js/8894b7aa.d9394f14.js), [docs.upwind.io](https://docs.upwind.io/assets/js/0b2d58f6.278f3670.js), [docs.upwind.io](https://docs.upwind.io/assets/js/ebaae3f7.e60a681a.js), [docs.upwind.io](https://docs.upwind.io/assets/js/2661427a.1f7ca44d.js), [docs.upwind.io](https://docs.upwind.io/assets/js/e9a20b32.728db14d.js)
 
 ### 🟠 C Vanta Platform
 
@@ -1483,17 +1483,17 @@ Vault's JWT/OIDC login trusts any issuer you configure, so your code needs no st
 
 ### 🟡 B Infisical Cloud
 
-Your code logs in with a JWT from any OIDC issuer you configure, checked by subject, audience and claims. Outbound it is keyless into AWS, GCP, Azure and GitHub, but Okta, Entra ID, Salesforce and most SaaS connectors want a pasted token or secret.
+Your code logs in with a JWT from any OIDC issuer you configure, checked by subject, audience and claims. Outbound it is keyless into AWS, GCP, Azure, Entra ID and GitHub, but Okta, Salesforce and most SaaS connectors want a pasted token or secret.
 
 - **Inbound A:** A machine identity presents a JWT from any OIDC issuer you configure. Infisical checks subject, audience and claims, then returns a short-lived access token.
-- **Outbound B:** Keyless for AWS role assumption with external ID, GCP impersonation, Azure consent and a GitHub App. Okta, Entra ID, Salesforce and most SaaS connectors take a static credential you create.
+- **Outbound B:** Keyless for AWS role assumption with external ID, GCP workload identity federation or impersonation, Azure consent, an Entra ID managed identity and a GitHub App. Okta, Salesforce and most SaaS connectors take a static credential you create.
 - **Receipts:** [infisical.com](https://infisical.com/docs/documentation/platform/identities/oidc-auth/general), [infisical.com](https://infisical.com/docs/api-reference/overview/authentication), [infisical.com](https://infisical.com/docs/documentation/platform/identities/universal-auth), [infisical.com](https://infisical.com/docs/integrations/app-connections/aws), [infisical.com](https://infisical.com/docs/integrations/app-connections/gcp), [infisical.com](https://infisical.com/docs/integrations/app-connections/azure-key-vault), [infisical.com](https://infisical.com/docs/integrations/app-connections/github), [infisical.com](https://infisical.com/docs/integrations/app-connections/okta), [infisical.com](https://infisical.com/docs/integrations/app-connections/azure-entra-id), [infisical.com](https://infisical.com/docs/integrations/app-connections/salesforce), [infisical.com](https://infisical.com/docs/integrations/app-connections/vercel)
 
 ### 🟡 B Keycard Agent Identity
 
-A deployed agent logs in to a Keycard zone with a token from any OIDC issuer, pinned by issuer and subject. The zone is itself an issuer Snowflake and Anthropic trust. The management API used by Terraform needs an Admin client secret, and many SaaS connectors need your own secrets.
+A deployed agent logs in to a Keycard zone with a token from any OIDC issuer, pinned by issuer, subject and audience. The zone is itself an issuer Snowflake and Anthropic trust. The management API used by Terraform needs an Admin client secret, and many SaaS connectors need your own secrets.
 
-- **Inbound A:** You register any OIDC issuer as a Provider and pin the credential to its issuer and subject. The SDK then trades the platform's token for a zone token.
+- **Inbound A:** You register any OIDC issuer as a Provider and pin the credential to its issuer, subject and audience. A claim condition can narrow it further. The SDK then trades the platform's token for a zone token.
 - **Outbound B:** The zone is an OIDC issuer that Snowflake and Anthropic trust, and AWS audit export uses a role with External ID. Most SaaS connectors need your own OAuth app secret or a stored key.
 - **Receipts:** [docs.keycard.ai](https://docs.keycard.ai/guides/authenticate-deployed-workloads/), [docs.keycard.ai](https://docs.keycard.ai/use-cases/agent-with-its-own-identity/), [docs.keycard.ai](https://docs.keycard.ai/reference/standards/), [docs.keycard.ai](https://docs.keycard.ai/admin/service-accounts/), [docs.keycard.ai](https://docs.keycard.ai/admin/configure-provider-apis/overview/), [docs.keycard.ai](https://docs.keycard.ai/guides/access-snowflake/), [docs.keycard.ai](https://docs.keycard.ai/admin/audit-log-export/), [docs.keycard.ai](https://docs.keycard.ai/admin/catalog/), [docs.keycard.ai](https://docs.keycard.ai/guides/delegated-access/github/), [docs.keycard.ai](https://docs.keycard.ai/guides/delegated-access/google/), [docs.keycard.ai](https://docs.keycard.ai/guides/add-custom-resource/)
 

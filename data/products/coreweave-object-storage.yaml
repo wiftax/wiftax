@@ -1,131 +1,121 @@
-id: coreweave-object-storage
-vendor: CoreWeave
-product: AI Object Storage
-website: https://www.coreweave.com
-docs: https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/about
-category: cloud
-status: listed
-summary: >-
-  This card covers object storage only. Your code can trade a token from any OIDC issuer for
+id: "coreweave-object-storage"
+vendor: "CoreWeave"
+product: "AI Object Storage"
+website: "https://www.coreweave.com"
+docs: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/about"
+category: "cloud"
+status: "listed"
+summary: "This card covers object storage only. Your code can trade a token from any OIDC issuer for
   30-minute S3-style keys, which CoreWeave recommends for production. Permanent keys still exist
-  with poor hygiene, and creating them needs the static token graded F on the coreweave-api card.
+  with poor hygiene, and creating them needs the static token graded F on the coreweave-api card."
 surfaces:
   inbound:
-    grade: A
-    mechanism: >-
-      Your code posts a JWT from any OIDC issuer you configure and gets 30-minute S3-style keys.
-      SAML assertions get keys for up to 12 hours.
+    grade: "A"
+    mechanism: "Your code posts a JWT from any OIDC issuer you configure and gets 30-minute S3-style
+      keys. SAML assertions get keys for up to 12 hours."
     issuers:
-      - any
+      - "any"
     evidence:
-      - url: >-
-          https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity-federation/configure-wif-for-object-storage
-        checked_on: 2026-09-16
-        checked_by: tehreet
-        quote: >-
-          Exchange OIDC tokens for temporary AI Object Storage credentials using Workload Identity
-          Federation
-      - url: >-
-          https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity-federation/configure-wif-for-object-storage
-        checked_on: 2026-09-16
-        checked_by: tehreet
-        quote: >-
-          Issuer URL: Your OIDC provider's identifier URL, such as https://your-domain.okta.com or
-          https://accounts.google.com.
-      - url: https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/about
-        checked_on: 2026-10-05
-        checked_by: sisyphus
-      - url: >-
-          https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/about
-        checked_on: 2026-11-15
-        checked_by: sisyphus
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity\
+          -federation/configure-wif-for-object-storage"
+        checked_on: "2026-11-30"
+        checked_by: "sisyphus"
+        quote: "Exchange OIDC tokens for CoreWeave AI Object Storage credentials using Workload Identity
+          Federation"
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity\
+          -federation/configure-wif-for-object-storage"
+        checked_on: "2026-11-30"
+        checked_by: "sisyphus"
+        quote: "Issuer URL: Your OIDC provider's identifier URL, such as https://your-domain.okta.com or
+          https://accounts.google.com."
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/about"
+        checked_on: "2026-11-30"
+        checked_by: "sisyphus"
+        quote: "For production workloads, CoreWeave recommends Workload Identity Federation (WIF) to obtain
+          Access Keys."
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-key\
+          s/about"
+        checked_on: "2026-11-15"
+        checked_by: "sisyphus"
         quote: "OIDC-generated keys: 30-minute lifespan. Your application automatically refreshes them."
-      - url: >-
-          https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity-federation/saml-workload-federation
-        checked_on: 2026-09-16
-        checked_by: tehreet
-        quote: up to a maximum of 12 hours
-      - url: https://docs.coreweave.com/docs/changelog/release-notes/oidc-workload-identity-federation
-        checked_on: 2026-09-16
-        checked_by: tehreet
-        quote: >-
-          Works with existing identity providers including AWS IAM, GCP Workload Identity, Azure
-          Managed Identities, and custom OIDC providers.
-    notes: >-
-      Tutorials cover GitHub Actions and Kubernetes clusters outside CKS. Federation only issues
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity\
+          -federation/saml-workload-federation"
+        checked_on: "2026-09-16"
+        checked_by: "tehreet"
+        quote: "up to a maximum of 12 hours"
+      - url: "https://docs.coreweave.com/docs/changelog/release-notes/oidc-workload-identity-federation"
+        checked_on: "2026-09-16"
+        checked_by: "tehreet"
+        quote: "Works with existing identity providers including AWS IAM, GCP Workload Identity, Azure
+          Managed Identities, and custom OIDC providers."
+    notes: "Tutorials cover GitHub Actions and Kubernetes clusters outside CKS. Federation only issues
       credentials, and you still write org and bucket access policies. Trading a control-plane token
       for 30-minute keys also works, but that is a static root and would be C alone. One cited docs
       page returned an error and its quote needs relocating. The grade rests on the unchanged
-      federation pages.
+      federation pages."
   outbound:
-    grade: N/A
-    mechanism: Object storage never needs access to customer infrastructure.
+    grade: "N/A"
+    mechanism: "Object storage never needs access to customer infrastructure."
     evidence:
-      - url: https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/about
-        checked_on: 2026-10-05
-        checked_by: sisyphus
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/about"
+        checked_on: "2026-11-30"
+        checked_by: "sisyphus"
 hygiene:
   expiry:
     pass: false
     evidence:
-      - url: >-
-          https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/about
-        checked_on: 2026-11-15
-        checked_by: sisyphus
-        quote: Don't expire. Require manual rotation.
-      - url: >-
-          https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/create-keys
-        checked_on: 2026-09-16
-        checked_by: tehreet
-    notes: >-
-      Static keys take a duration where 0 means permanent, otherwise up to 12 hours. No default is
-      documented and no org policy forbids permanent keys, so the check fails.
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-key\
+          s/about"
+        checked_on: "2026-11-15"
+        checked_by: "sisyphus"
+        quote: "Don't expire. Require manual rotation."
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-key\
+          s/create-keys"
+        checked_on: "2026-09-16"
+        checked_by: "tehreet"
+    notes: "Static keys take a duration where 0 means permanent, otherwise up to 12 hours. No default is
+      documented and no org policy forbids permanent keys, so the check fails."
   rotation_api:
     pass: true
     evidence:
-      - url: >-
-          https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/create-keys
-        checked_on: 2026-09-16
-        checked_by: tehreet
-        quote: POST https://api.coreweave.com/v1/cwobject/access-key
-      - url: https://docs.coreweave.com/llms.txt
-        checked_on: 2026-10-05
-        checked_by: sisyphus
-    notes: >-
-      Keys can be created and revoked through the API, but the create call uses the static
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-key\
+          s/create-keys"
+        checked_on: "2026-09-16"
+        checked_by: "tehreet"
+        quote: "POST https://api.coreweave.com/v1/cwobject/access-key"
+      - url: "https://docs.coreweave.com/llms.txt"
+        checked_on: "2026-11-30"
+        checked_by: "sisyphus"
+    notes: "Keys can be created and revoked through the API, but the create call uses the static
       control-plane token. A human should cite the revocation page directly, since the old index
-      line is gone.
+      line is gone."
   scoping:
     pass: false
     evidence:
-      - url: >-
-          https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/create-keys
-        checked_on: 2026-09-16
-        checked_by: tehreet
-        quote: >-
-          the Object Storage Admin role or an organization access policy that grants
-          cwobject:CreateAccessKey
-    notes: >-
-      Permissions come from policies on the principal, not the key. Nothing lets one key carry less
-      than its owner. The quoted policy controls who can create keys, not what a key can do.
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-key\
+          s/create-keys"
+        checked_on: "2026-09-16"
+        checked_by: "tehreet"
+        quote: "the Object Storage Admin role or an organization access policy that grants
+          cwobject:CreateAccessKey"
+    notes: "Permissions come from policies on the principal, not the key. Nothing lets one key carry
+      less than its owner. The quoted policy controls who can create keys, not what a key can do."
   last_used:
     pass: false
     evidence:
-      - url: >-
-          https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/about
-        checked_on: 2026-11-15
-        checked_by: sisyphus
-    notes: >-
-      Access keys have no documented last-used field.
+      - url: "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-key\
+          s/about"
+        checked_on: "2026-11-15"
+        checked_by: "sisyphus"
+    notes: "Access keys have no documented last-used field."
   leak_revocation:
     pass: false
     evidence:
-      - url: >-
-          https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-10-05
-        checked_by: sisyphus
-    notes: CoreWeave is not on GitHub's secret-scanning list.
-notes: >-
-  Home team, graded on the same rubric. The A is real and the docs push production users to it. The
-  remaining tax is that permanent keys are one API call away, and that call uses the control-plane
-  token.
+      - url: "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanni\
+          ng-patterns"
+        checked_on: "2026-10-05"
+        checked_by: "sisyphus"
+    notes: "CoreWeave is not on GitHub's secret-scanning list."
+notes: "Home team, graded on the same rubric. The A is real and the docs push production users to
+  it. The remaining tax is that permanent keys are one API call away, and that call uses the
+  control-plane token."

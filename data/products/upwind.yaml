@@ -17,24 +17,24 @@ surfaces:
       A client ID and secret traded for a 24-hour token. The API, Terraform provider, CI actions,
       sensors and Cloud Scanners all use this same secret type.
     evidence:
-      - url: https://docs.upwind.io/assets/js/37ee0c64.73dd6e78.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/37ee0c64.eee168e4.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "To access the endpoints of the API, you need to authenticate your requests. We use OAuth 2.0, a widely adopted industry standard for authorization, to secure and control access to the API."
-      - url: https://docs.upwind.io/assets/js/37ee0c64.73dd6e78.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/37ee0c64.eee168e4.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "--data-urlencode 'client_secret=YOUR_CLIENT_SECRET'"
-      - url: https://docs.upwind.io/assets/js/e5ce9b41.3a14bd02.js
-        checked_on: 2026-11-16
+      - url: https://docs.upwind.io/assets/js/e5ce9b41.59127648.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "--data-urlencode 'grant_type=client_credentials'"
-      - url: https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "This documentation provides a comprehensive guide to creating secure Upwind credentials using OAuth2 and outlines best practices to safeguard the authentication and authorization processes."
-      - url: https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "All tokens automatically expire after 24 hours."
       - url: https://docs.upwind.io/assets/js/250c1d76.fc51debe.js
@@ -45,8 +45,8 @@ surfaces:
         checked_on: 2026-10-22
         checked_by: tehreet
         quote: "upwind_client_secret: ${{ secrets.UPWIND_CLIENT_SECRET }}"
-      - url: https://docs.upwind.io/assets/js/cd2363d5.863607b8.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/cd2363d5.f1eadd8f.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "--set credentials.clientSecret=$UPWIND_CLIENT_SECRET"
       - url: https://docs.upwind.io/assets/js/df0d6700.bb802ac8.js
@@ -109,8 +109,8 @@ surfaces:
         checked_on: 2026-11-15
         checked_by: sisyphus
         quote: "Upwind will retrieve the new service principal credential from the key vault and test connectivity to the Event Hub."
-      - url: https://docs.upwind.io/assets/js/ebaae3f7.c95bf936.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/ebaae3f7.e60a681a.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "Step 2. Install the Upwind GitHub App"
       - url: https://docs.upwind.io/assets/js/2661427a.1f7ca44d.js
@@ -132,12 +132,12 @@ hygiene:
   expiry:
     pass: false
     evidence:
-      - url: https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "When API credentials are removed, any existing active tokens will remain functional until they expire."
-      - url: https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "Using multiple credentials lets you rotate them as part of your security practice, or revoke a specific key if it's inadvertently exposed."
     notes: >-
@@ -146,8 +146,8 @@ hygiene:
   rotation_api:
     pass: false
     evidence:
-      - url: https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "From the top of the side pane, by clicking on the three dots icon and"
       - url: https://docs.upwind.io/assets/js/250c1d76.fc51debe.js
@@ -160,12 +160,12 @@ hygiene:
   scoping:
     pass: true
     evidence:
-      - url: https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "When creating Upwind API credentials, you must assign specific permissions; any token generated from these credentials will inherit those access levels. You can mirror the permissions of an existing member group or define a custom scope and roles."
-      - url: https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "No, you can only set scope and roles on credentials of API type."
     notes: >-
@@ -174,8 +174,8 @@ hygiene:
   last_used:
     pass: true
     evidence:
-      - url: https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js
-        checked_on: 2026-11-15
+      - url: https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: "Timestamp indicating the most recent usage of these credentials."
     notes: >-

@@ -17,7 +17,8 @@ surfaces:
     grade: F
     mechanism: >-
       A static per-user API key pair that HMAC-signs every request, shared by the API, CLI and
-      Terraform. Object Storage and the registry use separate static keys or tokens.
+      Terraform. The Terraform provider also accepts a service account client ID and client secret.
+      Object Storage and the registry use separate static keys or tokens.
     issuers: []
     evidence:
       - url: https://docs.crusoecloud.com/reference/api.md
@@ -41,9 +42,17 @@ surfaces:
         checked_by: tehreet
         quote: "At a minimum, the following options are required to authenticate to the Crusoe API:"
       - url: https://raw.githubusercontent.com/crusoecloud/terraform-provider-crusoe/main/docs/index.md
-        checked_on: 2026-10-22
-        checked_by: tehreet
-        quote: "When specified, credentials and default_project are loaded from this profile."
+        checked_on: 2026-11-30
+        checked_by: sisyphus
+        quote: "Name of the profile in ~/.crusoe/config that supplies credentials, api_endpoint, and default_project."
+      - url: https://raw.githubusercontent.com/crusoecloud/terraform-provider-crusoe/main/docs/index.md
+        checked_on: 2026-11-30
+        checked_by: sisyphus
+        quote: "Configure exactly one credential pair: an API key (access_key_id and secret_key) or a service account (client_id and client_secret)."
+      - url: https://raw.githubusercontent.com/crusoecloud/terraform-provider-crusoe/main/docs/index.md
+        checked_on: 2026-11-30
+        checked_by: sisyphus
+        quote: "OAuth2 token endpoint for a service account."
       - url: https://docs.crusoecloud.com/storage/object-storage/overview.md
         checked_on: 2026-10-22
         checked_by: tehreet
@@ -65,11 +74,13 @@ surfaces:
         checked_by: tehreet
         quote: "This configures how users authenticate to the Kubernetes API server."
     notes: >-
-      Graded on the weakest required path, as on the CoreWeave cards. Creating VMs, clusters,
-      buckets or registry tokens all needs the static API key, so nothing downstream lifts the
-      grade. Registry tokens can be short-lived, but they are minted from that key, so C at best. An
-      alpha OIDC setting on managed Kubernetes is for human kubectl logins, not workloads, so it
-      does not count. Console SSO is human-only. Hygiene is graded on the API key.
+      Graded on the weakest required path, as on the CoreWeave cards. Object Storage still needs its
+      own static key pair, and registry tokens are minted from the API key, so nothing downstream
+      lifts the grade. The Terraform provider now accepts a service account client ID and secret
+      traded at an OAuth2 token endpoint. That is a static root at best, so C at most. A human
+      should check whether service accounts also reach the API and CLI. An alpha OIDC setting on
+      managed Kubernetes is for human kubectl logins, not workloads, so it does not count. Console
+      SSO is human-only. Hygiene is graded on the API key.
   outbound:
     grade: B
     mechanism: >-
@@ -158,8 +169,9 @@ hygiene:
         checked_by: tehreet
         quote: "You can use object storage API keys in all buckets in all projects within your organization."
     notes: >-
-      Roles attach to users, and a key cannot carry less than its creator. No service account type
-      exists. Registry tokens are limited but rooted in the full-permission key.
+      Roles attach to users, and a key cannot carry less than its creator. The Terraform provider
+      now names a service account type, but no cited page documents roles for it. Registry tokens
+      are limited but rooted in the full-permission key.
   last_used:
     pass: true
     evidence:
