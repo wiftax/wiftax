@@ -6,30 +6,36 @@ docs: https://docs.keycard.ai/guides/authenticate-deployed-workloads/
 category: identity
 status: listed
 summary: >-
-  A deployed agent logs in to a Keycard zone with a token from any OIDC issuer, pinned by issuer and
-  subject. The zone is itself an issuer Snowflake and Anthropic trust. The management API used by
-  Terraform needs an Admin client secret, and many SaaS connectors need your own secrets.
+  A deployed agent logs in to a Keycard zone with a token from any OIDC issuer, pinned by issuer,
+  subject and audience. The zone is itself an issuer Snowflake and Anthropic trust. The management
+  API used by Terraform needs an Admin client secret, and many SaaS connectors need your own
+  secrets.
 
 surfaces:
   inbound:
     grade: A
     mechanism: >-
-      You register any OIDC issuer as a Provider and pin the credential to its issuer and subject.
-      The SDK then trades the platform's token for a zone token.
+      You register any OIDC issuer as a Provider and pin the credential to its issuer, subject and
+      audience. A claim condition can narrow it further. The SDK then trades the platform's token
+      for a zone token.
     issuers: ["any"]
     evidence:
       - url: https://docs.keycard.ai/guides/authenticate-deployed-workloads/
-        checked_on: 2026-11-15
+        checked_on: 2026-11-30
         checked_by: sisyphus
-        quote: "Register the platform as a Provider, pin a Workload Identity credential on your Application to the token’s issuer and subject, and the SDK presents the platform’s token instead. The steps are the same on every platform whose OIDC issuer publishes a discovery document Keycard can reach."
+        quote: "Workloads running on a cloud or CI platform can authenticate to Keycard with the identity token their platform already issues them, without any long-lived secrets. The workload presents that token as a client assertion and names the Application credential it authenticates as with client_id."
       - url: https://docs.keycard.ai/guides/authenticate-deployed-workloads/
-        checked_on: 2026-11-15
+        checked_on: 2026-11-30
         checked_by: sisyphus
-        quote: "Leave Client ID and Client Secret empty. Keycard finds the issuer’s signing keys through its OpenID Connect discovery document, <issuer-url>/.well-known/openid-configuration."
+        quote: "Most platforms publish a discovery document, so their Provider sets only issuer."
       - url: https://docs.keycard.ai/guides/authenticate-deployed-workloads/
-        checked_on: 2026-11-15
+        checked_on: 2026-11-30
         checked_by: sisyphus
-        quote: "A trailing * matches every subject that starts with the text before it, so workspace:<workspace-id>:* trusts every service in a Render workspace at the cost of looser pinning."
+        quote: "The token’s sub must match exactly. A trailing * matches every sub that starts with the text before it, for example repo:<org>/*."
+      - url: https://docs.keycard.ai/guides/authenticate-deployed-workloads/
+        checked_on: 2026-11-30
+        checked_by: sisyphus
+        quote: "Keycard looks up the credential by client_id, verifies the token’s signature, issuer, and expiry against the credential’s Provider, then checks the audience, subject, and authentication condition."
       - url: https://docs.keycard.ai/use-cases/agent-with-its-own-identity/
         checked_on: 2026-10-13
         checked_by: tehreet
@@ -45,10 +51,10 @@ surfaces:
     notes: >-
       Graded on the zone token endpoint, where agents and MCP servers log in at runtime. The SDKs
       read tokens from AWS, Azure, GCP, Render, Fly.io and GitHub Actions. Trust is pinned by issuer
-      and subject only. No audience or extra-claim check is documented, and Render's guide reuses
-      the token Render mints for AWS. That is the weak part of this A. The management API used by
-      Terraform is a separate plane. It takes only service-account client ID and secret pairs with
-      full Admin rights, which alone would be a C.
+      and subject, and each credential checks one allowed audience. An optional claim condition can
+      pin it further. Render's guide reuses the token Render mints for AWS. The management API used
+      by Terraform is a separate plane. It takes only service-account client ID and secret pairs
+      with full Admin rights, which alone would be a C.
   outbound:
     grade: B
     mechanism: >-
@@ -153,6 +159,6 @@ hygiene:
       Keycard is not on GitHub's secret-scanning partner list.
 
 notes: >-
-  Docs are public. Tokens Keycard issues live 24 hours by default. The A would be firmer if workload
-  credentials could pin an audience. The management API would stop being the weak spot if service
+  Docs are public. Tokens Keycard issues live 24 hours by default. Workload credentials can now pin
+  an audience and a claim condition. The management API would stop being the weak spot if service
   accounts took workload identity or a role narrower than Admin.

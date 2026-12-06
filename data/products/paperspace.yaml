@@ -97,7 +97,7 @@ hygiene:
         checked_by: sisyphus
         quote: You can revoke your API keys by clicking revoke in the console.
       - url: https://docs.digitalocean.com/reference/paperspace/api-reference/teams/index.html.md
-        checked_on: 2026-11-23
+        checked_on: 2026-11-30
         checked_by: sisyphus
     notes: >-
       Keys are created and revoked only in the console. The API has no key endpoints.

@@ -55,9 +55,9 @@ surfaces:
         checked_by: sisyphus
         quote: "Integer between 60 and 86400 (1 minute to 24 hours). Default 3600. Anthropic rejects values outside this range at request time."
       - url: https://platform.claude.com/docs/en/manage-claude/authentication
-        checked_on: 2026-11-15
+        checked_on: 2026-11-30
         checked_by: sisyphus
-        quote: There is no `sk-ant-api...` string to mint, distribute, or rotate.
+        quote: "Workload Identity Federation (WIF) lets code in CI, on a server, or in a cluster call the API without a stored secret."
     notes: >-
       Generally available, with no documented plan gate. Setting it up needs an admin, and the first
       rule must be created in the Console by a human. Rules on shared issuers such as GitHub Actions
@@ -127,15 +127,15 @@ hygiene:
     pass: true
     evidence:
       - url: https://platform.claude.com/docs/en/manage-claude/authentication
-        checked_on: 2026-11-15
+        checked_on: 2026-11-30
         checked_by: sisyphus
         quote: >-
           If your organization has a maximum expiration policy, the Console limits presets and
           custom durations to the policy maximum
-      - url: https://platform.claude.com/docs/en/manage-claude/authentication
-        checked_on: 2026-11-15
+      - url: https://platform.claude.com/docs/en/get-api-key
+        checked_on: 2026-11-30
         checked_by: sisyphus
-        quote: "Expiration is set at creation time and cannot be changed afterward."
+        quote: "Expires: how long the key lasts. You can’t change it later (see Key expiration on the Developer API keys page)."
       - url: https://platform.claude.com/docs/en/api/beta/organization/api_keys/list
         checked_on: 2026-09-17
         checked_by: tehreet
@@ -155,8 +155,8 @@ hygiene:
           No. You create API keys in the Claude Console. The Admin API can only read, rename, and
           change the status of existing keys.
       - url: https://platform.claude.com/docs/en/get-api-key
-        checked_on: 2026-09-17
-        checked_by: tehreet
+        checked_on: 2026-11-30
+        checked_by: sisyphus
         quote: The Admin API can't recover a lost key or give you a key to call the Claude API with.
     notes: >-
       The Admin API can list keys and disable them, but nothing can mint one. Creating a key needs
@@ -165,21 +165,21 @@ hygiene:
     pass: true
     evidence:
       - url: https://platform.claude.com/docs/en/manage-claude/authentication
-        checked_on: 2026-11-15
+        checked_on: 2026-11-30
         checked_by: sisyphus
-        quote: >-
-          For shared or automated workloads (CI, production services), have an organization admin
-          create a service account so the workload has its own identity.
-      - url: https://platform.claude.com/docs/en/manage-claude/authentication
-        checked_on: 2026-11-15
+        quote: "With Workload Identity Federation, your code acts as a service account: a named identity in your organization that isn’t a person."
+      - url: https://platform.claude.com/docs/en/get-api-key
+        checked_on: 2026-11-30
         checked_by: sisyphus
-        quote: >-
-          API keys that are created for a specific workspace only work in that workspace, and API
-          requests using these keys can omit the workspace ID.
+        quote: "A service account, for a service account key."
+      - url: https://platform.claude.com/docs/en/get-api-key
+        checked_on: 2026-11-30
+        checked_by: sisyphus
+        quote: "Scope: the workspace the key works in."
       - url: https://platform.claude.com/docs/en/manage-claude/admin-api-keys
-        checked_on: 2026-11-15
+        checked_on: 2026-11-30
         checked_by: sisyphus
-        quote: "None to select: every key has full access to the endpoints that accept it"
+        quote: "The key has no scopes to choose, so a program that holds it can call these APIs:"
     notes: >-
       Service account keys act as a non-human identity with their own role and workspaces, which
       passes. Regular keys have no permission scopes, and Console Admin API keys have full admin

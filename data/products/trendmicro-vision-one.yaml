@@ -104,9 +104,9 @@ surfaces:
         checked_by: tehreet
         quote: "API tokens have the same permissions as the user who creates them."
       - url: https://docs.trendmicro.com/en-us/documentation/article/trend-vision-one-integration-aad-third-party
-        checked_on: 2026-10-22
-        checked_by: tehreet
-        quote: "Connect TrendAI Vision One™ to your Microsoft Entra ID and grant permission to allow associated apps to access your Microsoft Entra ID data in one or multiple tenants."
+        checked_on: 2026-11-30
+        checked_by: sisyphus
+        quote: "Connect TrendAI Vision OneTM to Microsoft Entra ID and grant permission to allow associated apps to access your Microsoft Entra ID data in one or multiple tenants."
     notes: >-
       AWS, Azure, Google Cloud and Alibaba are keyless, with Trend as the issuer the rubric's A
       describes. The docs do not print the trust conditions, so how tightly each is scoped was not
