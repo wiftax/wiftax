@@ -11,8 +11,9 @@ category: saas
 status: listed
 summary: >-
   The Customer.io APIs take a static private key that never expires. Service account tokens can be
-  swapped for a one-hour JWT, but only for the APIs behind the CLI. Outbound, warehouse and bucket
-  syncs take pasted cloud keys.
+  swapped for a one-hour JWT, but only for the APIs behind the CLI. Outbound, Amazon S3 exports can
+  assume a customer IAM role with an external ID. Google, Azure and Snowflake syncs still take
+  pasted keys.
 
 surfaces:
   inbound:
@@ -51,15 +52,24 @@ surfaces:
       also long-lived. They can be exchanged for a one-hour JWT, which would be a C, but the docs
       offer that only for the APIs behind the CLI. No OIDC or cloud workload login is documented.
   outbound:
-    grade: D
+    grade: B
     mechanism: >-
-      Data warehouse and bucket syncs take a pasted AWS access key, Google service account key,
-      Azure SAS URL or Snowflake private key. The docs ask for bucket-only or read-only access.
+      Amazon S3 exports can assume an IAM role in the customer's AWS account, gated by an external
+      ID made for the workspace. Google Cloud Storage, Azure and Snowflake syncs still take a pasted
+      service account key, SAS URL or private key.
     evidence:
       - url: https://docs.customer.io/integrations/data-out/connections/amazon-s3-data-out.md
-        checked_on: 2026-11-18
-        checked_by: erikng
-        quote: "Create an Access Key and a Service Key with read/write permissions to your S3 or Yandex bucket."
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "IAM role (recommended): Customer.io assumes an Identity and Access Management (IAM) role in your AWS account each time it exports. You don’t have to give Customer.io a long-lived key, and you control Customer.io’s access from your own AWS account."
+      - url: https://docs.customer.io/integrations/data-out/connections/amazon-s3-data-out.md
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Your IAM role accepts requests only from Customer.io’s role, and only when Customer.io sends the external ID it generated specifically for your workspace."
+      - url: https://docs.customer.io/integrations/data-out/connections/amazon-s3-data-out.md
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Access key: You give Customer.io an AWS access key and secret key with access to your bucket."
       - url: https://docs.customer.io/integrations/data-out/connections/gcs-data-out.md
         checked_on: 2026-11-18
         checked_by: erikng
@@ -77,10 +87,11 @@ surfaces:
         checked_by: erikng
         quote: "Implement a database user with minimal privileges specifically for Customer.io import/sync operations."
     notes: >-
-      Every cloud path found takes a long-lived key. No AWS role, Google impersonation or Azure
-      federated credential is documented. Graded D, not F, because the docs name the bucket
-      permissions needed and ask for a dedicated low-privilege database user. Rotation guidance is
-      thin. The docs only say to enter the key again when editing a sync.
+      Amazon S3 exports can now assume a role in the customer's AWS account. The trust policy is
+      pinned to an external ID made for the workspace, so no long-lived key changes hands. An access
+      key is still offered next to the role. Google Cloud Storage still needs a service account key.
+      Azure needs a SAS URL and Snowflake needs a private key. No Google impersonation or Azure
+      federated credential is documented. Keyless on one cloud and keys on others is a B.
 
 hygiene:
   expiry:
@@ -137,8 +148,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-11-18
-        checked_by: erikng
+        checked_on: 2026-12-07
+        checked_by: sisyphus
     notes: Customer.io does not appear in GitHub's supported secret-scanning patterns, partner or user.
 
 notes: >-

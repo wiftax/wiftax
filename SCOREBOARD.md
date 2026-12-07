@@ -18,7 +18,7 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **💀 F** | CoreWeave | [Forge](data/products/coreweave-forge.yaml) | 💀 F | — | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-16 |
 | **💀 F** | Crusoe | [Cloud](data/products/crusoe-cloud.yaml) | 💀 F | 🟡 B | `✗ ✓ ✗ ✓ ✗` | listed | 2026-11-30 |
 | **💀 F** | CUDO Compute | [GPU Cloud](data/products/cudo-compute.yaml) | 💀 F | 💀 F | `✗ ✓ ✗ ✗ ✗` | listed | 2026-10-22 |
-| **💀 F** | Customer.io | [Platform](data/products/customer-io.yaml) | 💀 F | 🔴 D | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-18 |
+| **💀 F** | Customer.io | [Platform](data/products/customer-io.yaml) | 💀 F | 🟡 B | `✗ ✗ ✓ ✓ ✗` | listed | 2026-12-07 |
 | **💀 F** | Cyera | [Data Security Platform](data/products/cyera-data-security.yaml) | 💀 F | 💀 F | `✗ ✗ ✗ ✗ ✗` | listed · docs not public | 2026-11-20 |
 | **💀 F** | Denvr Dataworks | [AI Cloud](data/products/denvr-cloud.yaml) | 💀 F | 💀 F | `✓ ✗ ✓ ✗ ✗` | listed | 2026-10-22 |
 | **💀 F** | Descope | [Platform](data/products/descope-agentic-identity-hub.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
@@ -286,10 +286,10 @@ Every way to automate CUDO Compute runs on one static API key with its user's fu
 
 ### 💀 F Customer.io Platform
 
-The Customer.io APIs take a static private key that never expires. Service account tokens can be swapped for a one-hour JWT, but only for the APIs behind the CLI. Outbound, warehouse and bucket syncs take pasted cloud keys.
+The Customer.io APIs take a static private key that never expires. Service account tokens can be swapped for a one-hour JWT, but only for the APIs behind the CLI. Outbound, Amazon S3 exports can assume a customer IAM role with an external ID. Google, Azure and Snowflake syncs still take pasted keys.
 
 - **Inbound F:** A static private key, created in the dashboard and sent as a bearer token on every call to the Track, App and Pipelines APIs.
-- **Outbound D:** Data warehouse and bucket syncs take a pasted AWS access key, Google service account key, Azure SAS URL or Snowflake private key. The docs ask for bucket-only or read-only access.
+- **Outbound B:** Amazon S3 exports can assume an IAM role in the customer's AWS account, gated by an external ID made for the workspace. Google Cloud Storage, Azure and Snowflake syncs still take a pasted service account key, SAS URL or private key.
 - **Receipts:** [docs.customer.io](https://docs.customer.io/accounts-and-workspaces/managing-credentials.md), [docs.customer.io](https://docs.customer.io/accounts/audit-logs.md), [docs.customer.io](https://docs.customer.io/ai/cli/service-accounts.md), [docs.customer.io](https://docs.customer.io/integrations/data-out/connections/amazon-s3-data-out.md), [docs.customer.io](https://docs.customer.io/integrations/data-out/connections/gcs-data-out.md), [docs.customer.io](https://docs.customer.io/integrations/data-out/connections/ms-azure-data-out.md), [docs.customer.io](https://docs.customer.io/integrations/data-in/connections/reverse-etl/snowflake.md)
 
 ### 💀 F Cyera Data Security Platform
