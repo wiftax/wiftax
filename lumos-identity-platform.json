@@ -1,12 +1,12 @@
 {
   "card": "lumos-identity-platform",
-  "updated_at": "2026-11-30T22:04:33.490Z",
+  "updated_at": "2026-12-07T22:34:30.168Z",
   "urls": {
     "https://developers.lumos.com/docs/quick-start.md": {
       "hash": "654e3083e1dfa557d18ac98778f128f5183eca09a8a46b24faec7032aedc6dfe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:22.477Z",
+      "checked_at": "2026-12-07T22:26:06.351Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "2c75a81bf95bf85919aa7ccc2bc3e62f0c4db1e30b0deaca6307d53a32992c43",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:23.477Z",
+      "checked_at": "2026-12-07T22:26:07.352Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "58cd99cddf959e351e28caf95fce97b973c1443377adc06cf640ef6382b7857b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:24.478Z",
+      "checked_at": "2026-12-07T22:26:08.352Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "0018bf9d40ea80928029650a2f628745d744b9d5a01794aeefde9b92f49bef8c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:25.477Z",
+      "checked_at": "2026-12-07T22:26:09.352Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "a62eadf4954c0b5d05e4d5d1615d3e12ee8dad31bb8e373e2c9fdc0550a3579e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:26.477Z",
+      "checked_at": "2026-12-07T22:26:10.352Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -47,9 +47,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:51:24.044Z",
-      "checked_at": "2026-11-30T21:56:23.914Z",
+      "checked_at": "2026-12-07T22:26:07.777Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -58,9 +58,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:51:25.045Z",
-      "checked_at": "2026-11-30T21:56:24.913Z",
+      "checked_at": "2026-12-07T22:26:08.777Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -69,9 +69,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:51:26.045Z",
-      "checked_at": "2026-11-30T21:56:25.914Z",
+      "checked_at": "2026-12-07T22:26:09.777Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -80,9 +80,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:51:27.045Z",
-      "checked_at": "2026-11-30T21:56:26.916Z",
+      "checked_at": "2026-12-07T22:26:10.777Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -91,9 +91,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:51:28.045Z",
-      "checked_at": "2026-11-30T21:56:27.916Z",
+      "checked_at": "2026-12-07T22:26:11.777Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -102,9 +102,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:51:29.045Z",
-      "checked_at": "2026-11-30T21:56:28.916Z",
+      "checked_at": "2026-12-07T22:26:12.777Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -113,9 +113,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:51:30.045Z",
-      "checked_at": "2026-11-30T21:56:29.916Z",
+      "checked_at": "2026-12-07T22:26:13.777Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -124,9 +124,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:51:31.046Z",
-      "checked_at": "2026-11-30T21:56:30.917Z",
+      "checked_at": "2026-12-07T22:26:14.777Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
@@ -135,9 +135,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:51:32.046Z",
-      "checked_at": "2026-11-30T21:56:31.918Z",
+      "checked_at": "2026-12-07T22:26:15.778Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -145,22 +145,22 @@
       "hash": "09ac6c677b881ca62f69e3cd729fc17b34fa93fab6d5d523abbe5fb295fa2199",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:27.538Z",
+      "checked_at": "2026-12-07T22:26:11.353Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "0e7571471e0925d996569c0e11dabb8ffc026db0c6001d4a5b8170ed1963e166",
+    "fingerprint": "0fd5315a6ea78264849ee82772a2c5400a191a0183f72d2e425c5db5d323d429",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

@@ -1,20 +1,20 @@
 {
   "card": "denvr-cloud",
-  "updated_at": "2026-11-30T22:04:30.324Z",
+  "updated_at": "2026-12-07T22:34:26.373Z",
   "urls": {
     "https://docs.denvrdata.com/docs/platform/api-keys.md": {
       "hash": "8332ab8fffbbf5339159049273f64443b79550576e6658c8ddea939d739381a9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:39.032Z",
+      "checked_at": "2026-12-07T22:22:16.058Z",
       "quotes_found": 14,
       "quotes_total": 14
     },
     "https://docs.denvrdata.com/docs/api-reference/authentication": {
-      "hash": "64c3ac4383e0df62291114526b50ac84bc034a5794d15d0789d78c002400aa0b",
+      "hash": "1b84c3c282830d5ae322e2a0a71f86843ed808924da78dad123791a7bff06b04",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:40.032Z",
+      "checked_at": "2026-12-07T22:22:17.058Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "0e9644975f1f6e32c8517979ed00efc738bd3348587c7241cfd0319ff5aeefb7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:41.033Z",
+      "checked_at": "2026-12-07T22:22:18.058Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "0cfd4671006255b99e7efff7c731d8d926338bd2e3f2cd24d1e1f205a5e5a70a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:40.445Z",
+      "checked_at": "2026-12-07T22:22:17.107Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "71cac6fe9640642b1ef47fee6d2084de722b2177da1e99ee2a4e351c802605f9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:41.445Z",
+      "checked_at": "2026-12-07T22:22:18.107Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "3895f2dcf48fd00b7bbd60141822eefe069759c01ad0bf1f53289d3e870ff203",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:42.033Z",
+      "checked_at": "2026-12-07T22:22:19.059Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "625e2b3e7e20a8edb638d9a94e2b02b7c0d9115f4caedb93f72f657ed5f40488",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:43.032Z",
+      "checked_at": "2026-12-07T22:22:20.059Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "121c78b3ab712eea2c235233e6633df95ea777b860bbad1c4a6bcc2d52e34ce9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:44.033Z",
+      "checked_at": "2026-12-07T22:22:21.059Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "a89fdc03dbaa88456354565f2b4e2160d9da50c12851496faa655073040e1766",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:45.033Z",
+      "checked_at": "2026-12-07T22:22:22.059Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,22 +78,22 @@
       "hash": "2ffccf83a84677b530a9df544fb9d5df64bae56c57048147ef3b0a65a7c1b0e4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:46.033Z",
+      "checked_at": "2026-12-07T22:22:23.060Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "e0554e27d3ff3f65904e27f85cb860e09dab9dffb7dc4130e923d08751b8fc0c",
+    "fingerprint": "0d466c2dd149a135aa23b61fc03884cbdbb4bf6a55b808b9b867fe6c042e703c",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

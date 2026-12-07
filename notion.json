@@ -1,36 +1,36 @@
 {
   "card": "notion",
-  "updated_at": "2026-11-30T22:04:34.591Z",
+  "updated_at": "2026-12-07T22:34:31.612Z",
   "urls": {
     "https://developers.notion.com/guides/connections-and-tokens/internal-connections.md": {
-      "hash": "6e053fcca5ab0fb4dc0509aa15cc16b376cd6409d61c0a54fbfd6ba57d670577",
+      "hash": "97f3b0695f41fc6dd69b5cdba658307b4aa85ad22dbeac0f0e161951224e90fa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:17.807Z",
+      "checked_at": "2026-12-07T22:27:02.378Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens.md": {
-      "hash": "8121db2c8e38163654fb8b05a15e9872d31e8a91e8abfef972acc9033a032574",
+      "hash": "c0b45cd2cf436a1999f659fce50e495d13ec4b77738f6808a04cb4312bf88c68",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:18.806Z",
+      "checked_at": "2026-12-07T22:27:03.379Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developers.notion.com/guides/authorization/credential-security.md": {
-      "hash": "cfd162db464d5df616eb79b4cf247d965afb620b94dcaf6555339546efffabc0",
+      "hash": "038bd36abc359ad6dd1ecfce9228803e676dcece25e0d1593f7c29701d39e8de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:19.805Z",
+      "checked_at": "2026-12-07T22:27:04.435Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://developers.notion.com/guides/mcp/enterprise-managed-authorization.md": {
-      "hash": "bed1186d3f492929b49133bf4dba8570754b704dc6fac567c92d2a7e6a448550",
+      "hash": "9aaffcd395cc0722f51b86f59d3663368b616c2d6316be14e90ab87c72400dc2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:20.806Z",
+      "checked_at": "2026-12-07T22:27:05.436Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,31 +38,31 @@
       "hash": "fada2314baec998f5082e9526576a05bfda880cac55a4bbb26df6400ee4f794a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:21.807Z",
+      "checked_at": "2026-12-07T22:27:06.437Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.notion.com/help/notion-ai-connectors-for-google-drive": {
-      "hash": "18a18dbb6e631bda53fb2105eb8446b251c82202ec07d78b43ddcefe8fac7201",
+      "hash": "93208352c2a78cbf423925af7548707d3cd388ea1c925a2eae25cf884e4fe164",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:18.891Z",
+      "checked_at": "2026-12-07T22:27:03.827Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.notion.com/help/notion-ai-connectors-for-slack": {
-      "hash": "3955bf1bfd4f2cefbf9fd985a4b698aac415126701660ab5b4eec61a969f8e3e",
+      "hash": "c3f3405bb677c25ec19aae6d7d42d9055db366a45cd582cad0ecf193d332d78a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:19.891Z",
+      "checked_at": "2026-12-07T22:27:04.923Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.notion.com/help/add-security-and-compliance-integrations": {
-      "hash": "ced2c076fa997271c43c62cd73b29ab9619b7edc4590e1e02cb0cd76104dbb82",
+      "hash": "4f35d40bdfcb2fd38d01dbad8b7a0db029b67ffb76c780637ae809df93ad1f91",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:20.893Z",
+      "checked_at": "2026-12-07T22:27:05.922Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,7 +70,7 @@
       "hash": "29e3cc7f057944d758f2637970ed38c7a7c71aac2898456153d8a1620eb9fb76",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:22.807Z",
+      "checked_at": "2026-12-07T22:27:07.437Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,15 +78,15 @@
       "hash": "2c87400ebf9cbe1fe371fb69635d239a02524f86fbb98557885a168a7643ea9e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:23.808Z",
+      "checked_at": "2026-12-07T22:27:08.437Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

@@ -1,12 +1,12 @@
 {
   "card": "ramp-developer-api",
-  "updated_at": "2026-11-30T22:04:35.250Z",
+  "updated_at": "2026-12-07T22:34:32.320Z",
   "urls": {
     "https://docs.ramp.com/llms-guides/authorization.txt": {
       "hash": "9b12dc0f8f165dc7e9e498f95855bb3378f5dbe474ed9da495b64cca6fce0f34",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:25.435Z",
+      "checked_at": "2026-12-07T22:29:09.982Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
@@ -14,7 +14,7 @@
       "hash": "db9a4f6e6d478eeb1dc9abe60e26bc72d29654dff9aed8d9f5ff88934d57629f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:26.436Z",
+      "checked_at": "2026-12-07T22:29:10.983Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "65b683ae310e559fe68758bec0202e0cd5144085b70fe399b0c28135d7894c0c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:26.393Z",
+      "checked_at": "2026-12-07T22:29:10.967Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "2f674157380a9e624757998b100aad8f510b60850af6a793384369216b4fb9bf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:27.392Z",
+      "checked_at": "2026-12-07T22:29:11.968Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "f2c91bc3347aa30119695f9c19f33302512247705ffc73e0f278196190329c96",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:28.393Z",
+      "checked_at": "2026-12-07T22:29:12.968Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,15 +46,15 @@
       "hash": "ae4f8e5dace473b112b29b1b2af40dcbfcba93d7034a694cc79d9a57d74118c4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:29.394Z",
+      "checked_at": "2026-12-07T22:29:13.969Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.ramp.com/how-to-set-up-netsuite-with-ramp-standard-no-subsidiaries": {
-      "hash": "e4ebf2dd227a8cb277ab8a0c4831b68340f5b8fb0160681ade068394daa544a6",
+      "hash": "50b57203ee5978164305eca7fc90869ac13a988fa58e3b4214d74e01a65b8b76",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:30.394Z",
+      "checked_at": "2026-12-07T22:29:15.100Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "4300431e31e0de10751a158a01fb006d56760944f32ab4490e524f058ddbdb65",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:31.394Z",
+      "checked_at": "2026-12-07T22:29:16.100Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "f96fcaa62c2e4fd5b3156c317e99716cce4f1325dc609269f915e59a337842cc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:32.394Z",
+      "checked_at": "2026-12-07T22:29:17.100Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,15 +78,15 @@
       "hash": "25c81f22bbcadb1ea4d66456d3a86bfde311780fb441bfcb0ea77f10f525749c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:29.393Z",
+      "checked_at": "2026-12-07T22:29:13.969Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

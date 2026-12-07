@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "date": "2026-11-30",
-  "started_at": "2026-11-30T21:48:17.037Z",
-  "finished_at": "2026-11-30T22:12:56.882Z",
-  "duration_s": 1480,
+  "date": "2026-12-07",
+  "started_at": "2026-12-07T22:17:51.536Z",
+  "finished_at": "2026-12-07T22:51:47.184Z",
+  "duration_s": 2036,
   "dry_run": false,
   "partial": false,
   "sisyphus": {
@@ -11,188 +11,209 @@
   },
   "model": "claude-opus-5-5",
   "usage": {
-    "calls": 27,
-    "input_tokens": 254678,
-    "output_tokens": 107814,
-    "cache_read_tokens": 117530,
+    "calls": 142,
+    "input_tokens": 1483673,
+    "output_tokens": 180368,
+    "cache_read_tokens": 705180,
     "cache_write_tokens": 20440,
-    "cost_usd": 3.3,
+    "cost_usd": 9.79,
     "unpriced_models": []
   },
   "moved_pages": [
     {
       "card": "upwind",
-      "from": "https://docs.upwind.io/assets/js/37ee0c64.73dd6e78.js",
-      "to": "https://docs.upwind.io/assets/js/37ee0c64.eee168e4.js"
+      "from": "https://docs.upwind.io/assets/js/37ee0c64.eee168e4.js",
+      "to": "https://docs.upwind.io/assets/js/37ee0c64.473be09f.js"
     },
     {
       "card": "upwind",
-      "from": "https://docs.upwind.io/assets/js/e5ce9b41.3a14bd02.js",
-      "to": "https://docs.upwind.io/assets/js/e5ce9b41.59127648.js"
+      "from": "https://docs.upwind.io/assets/js/e5ce9b41.59127648.js",
+      "to": "https://docs.upwind.io/assets/js/e5ce9b41.bdda2988.js"
     },
     {
       "card": "upwind",
-      "from": "https://docs.upwind.io/assets/js/e16b00bb.8647a8f4.js",
-      "to": "https://docs.upwind.io/assets/js/e16b00bb.7ff4e1b5.js"
+      "from": "https://docs.upwind.io/assets/js/3e73ea36.6344a959.js",
+      "to": "https://docs.upwind.io/assets/js/3e73ea36.821d7342.js"
     },
     {
       "card": "upwind",
-      "from": "https://docs.upwind.io/assets/js/cd2363d5.863607b8.js",
-      "to": "https://docs.upwind.io/assets/js/cd2363d5.f1eadd8f.js"
-    },
-    {
-      "card": "upwind",
-      "from": "https://docs.upwind.io/assets/js/ebaae3f7.c95bf936.js",
-      "to": "https://docs.upwind.io/assets/js/ebaae3f7.e60a681a.js"
+      "from": "https://docs.upwind.io/assets/js/8894b7aa.d9394f14.js",
+      "to": "https://docs.upwind.io/assets/js/8894b7aa.c39c66f8.js"
     }
   ],
-  "cards": 174,
-  "urls": 2129,
-  "urls_ok": 2065,
-  "receipts": 3736,
-  "receipts_found": 3576,
+  "cards": 175,
+  "urls": 2138,
+  "urls_ok": 2073,
+  "receipts": 3759,
+  "receipts_found": 3590,
   "drift": {
-    "cards": 28,
-    "urls": 37
+    "cards": 143,
+    "urls": 181
   },
   "unreachable": {
-    "urls": 64,
+    "urls": 65,
     "hosts": [
       {
         "host": "docs.cudocompute.com",
         "urls": 15,
         "failure": "blocked",
-        "max_streak": 5
+        "max_streak": 6
       },
       {
         "host": "docs.splunk.com",
         "urls": 11,
         "failure": "blocked",
-        "max_streak": 5
+        "max_streak": 6
       },
       {
         "host": "support.lumos.com",
         "urls": 9,
         "failure": "gone",
-        "max_streak": 1
+        "max_streak": 2
       },
       {
         "host": "help.splunk.com",
         "urls": 5,
         "failure": "blocked",
-        "max_streak": 5
+        "max_streak": 6
       },
       {
         "host": "docs.coupa.com",
         "urls": 4,
         "failure": "empty",
-        "max_streak": 2
+        "max_streak": 3
       },
       {
         "host": "support.ironcladapp.com",
         "urls": 4,
         "failure": "gone",
-        "max_streak": 2
+        "max_streak": 3
       },
       {
         "host": "www.sentinelone.com",
         "urls": 2,
         "failure": "blocked",
-        "max_streak": 5
+        "max_streak": 6
       },
       {
         "host": "blog.51sec.org",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 5
+        "max_streak": 6
+      },
+      {
+        "host": "chatgpt.com",
+        "urls": 1,
+        "failure": "blocked",
+        "max_streak": 1
+      },
+      {
+        "host": "docs.arcade.dev",
+        "urls": 1,
+        "failure": "gone",
+        "max_streak": 1
       },
       {
         "host": "docs.upwind.io",
         "urls": 1,
         "failure": "empty",
-        "max_streak": 1
+        "max_streak": 2
       },
       {
         "host": "graphql-spec.runpod.io",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 5
+        "max_streak": 6
       },
       {
         "host": "raw.githubusercontent.com",
         "urls": 1,
         "failure": "gone",
-        "max_streak": 2
+        "max_streak": 3
       },
       {
         "host": "readme.reco.ai",
         "urls": 1,
         "failure": "empty",
-        "max_streak": 4
+        "max_streak": 5
       },
       {
         "host": "sfcompute.com",
         "urls": 1,
         "failure": "empty",
-        "max_streak": 4
+        "max_streak": 5
       },
       {
         "host": "support.expel.io",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 5
+        "max_streak": 6
       },
       {
         "host": "www.elastic.co",
         "urls": 1,
         "failure": "gone",
-        "max_streak": 1
+        "max_streak": 2
       },
       {
         "host": "www.vultr.com",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 5
+        "max_streak": 6
       }
     ]
   },
-  "assessed": 28,
-  "notices": [],
+  "assessed": 142,
+  "notices": [
+    {
+      "card": "customer-io",
+      "title": "Notice of Assessment: Customer.io Platform",
+      "url": "https://github.com/wiftax/wiftax/pull/100",
+      "direction": "same"
+    }
+  ],
   "refresh": {
-    "url": "https://github.com/wiftax/wiftax/pull/94",
+    "url": "https://github.com/wiftax/wiftax/pull/101",
     "cards": [
+      "anecdotes",
       "anthropic-api",
+      "azure-entra-workload-identity",
+      "coreweave-forge",
       "coreweave-object-storage",
-      "crusoe-cloud",
+      "defakto-mint",
       "delinea-secret-server",
       "digitalocean-api",
       "doppler-secrets",
-      "elastic-cloud-api",
       "elastic-cloud-enterprise",
       "flagsmith",
-      "infisical-secrets",
-      "keycard-agent-identity",
-      "kibana",
+      "gong-platform",
+      "modal",
+      "nightfall-dlp",
       "opal-security",
+      "panther-siem",
       "paperspace",
-      "trendmicro-vision-one",
-      "upwind"
+      "sf-compute",
+      "socket-dev",
+      "zapier"
     ]
   },
   "issues": [],
   "unreachable_issues": {
     "opened": [
-      "https://github.com/wiftax/wiftax/issues/95",
-      "https://github.com/wiftax/wiftax/issues/96",
-      "https://github.com/wiftax/wiftax/issues/97"
+      "https://github.com/wiftax/wiftax/issues/102",
+      "https://github.com/wiftax/wiftax/issues/103",
+      "https://github.com/wiftax/wiftax/issues/104"
     ],
     "updated": [
       "https://github.com/wiftax/wiftax/issues/61",
       "https://github.com/wiftax/wiftax/issues/62",
       "https://github.com/wiftax/wiftax/issues/63",
+      "https://github.com/wiftax/wiftax/issues/95",
+      "https://github.com/wiftax/wiftax/issues/96",
       "https://github.com/wiftax/wiftax/issues/66",
       "https://github.com/wiftax/wiftax/issues/67",
       "https://github.com/wiftax/wiftax/issues/68",
+      "https://github.com/wiftax/wiftax/issues/97",
       "https://github.com/wiftax/wiftax/issues/85",
       "https://github.com/wiftax/wiftax/issues/86",
       "https://github.com/wiftax/wiftax/issues/70",
@@ -209,35 +230,7 @@
       "error": false
     },
     {
-      "id": "abnormal-security",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "aembit-workload-iam",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "akeyless-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "anecdotes",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "apple-business-manager",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -258,69 +251,6 @@
       "error": false
     },
     {
-      "id": "aws-iam",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "axonius",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "azure-entra-workload-identity",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "baseten",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "beyondtrust-password-safe",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "britive-cloud-pam",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "bynder",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "chainguard-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "checkpoint-infinity",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "cisco-catalyst-sd-wan-manager",
       "drifted": 0,
       "unreachable": 0,
@@ -328,28 +258,7 @@
       "error": false
     },
     {
-      "id": "cisco-duo-admin-api",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "cisco-meraki-dashboard",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "cisco-webex",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "clearfeed",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -370,119 +279,7 @@
       "error": false
     },
     {
-      "id": "coreweave-api",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "coreweave-cks",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "coreweave-forge",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "coupa-core-platform",
-      "drifted": 0,
-      "unreachable": 4,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "crowdstrike-falcon-api",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "cudo-compute",
-      "drifted": 0,
-      "unreachable": 15,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "customer-io",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "cyberark-conjur-cloud",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "cyberark-identity-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "cyera-data-security",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "datadog-api",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "defakto-mint",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "denvr-cloud",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "descope-agentic-identity-hub",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "docontrol",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "docusign-esignature",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "drata",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -503,70 +300,7 @@
       "error": false
     },
     {
-      "id": "elevenlabs",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "ema",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "everbridge-suite",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "figma",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "floqast",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "fluidstack",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "fortinet-fortigate",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "freshworks-freshdesk",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "freshworks-freshservice",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "genesis-cloud",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -594,41 +328,6 @@
       "error": false
     },
     {
-      "id": "gong-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "google-cloud-iam",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "google-threat-intelligence",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "greenhouse-recruiting",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "hackerone",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "hashicorp-vault",
       "drifted": 0,
       "unreachable": 0,
@@ -643,133 +342,7 @@
       "error": false
     },
     {
-      "id": "hyperbolic",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "ironclad-clm",
-      "drifted": 0,
-      "unreachable": 4,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "island-enterprise-browser",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "jumpcloud",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "kentik-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "kisi",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "knowbe4-ksat",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "kyriba",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "lambda-cloud",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "lucid-suite",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "lumos-identity-platform",
-      "drifted": 0,
-      "unreachable": 9,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "material-security",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "metronome",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "monte-carlo",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "nebius-ai-cloud",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "nebius-ai-studio",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "netbox-labs-netbox-cloud",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "nightfall-dlp",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "ninjaone-platform",
+      "id": "kibana",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -777,41 +350,6 @@
     },
     {
       "id": "notion",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "nscale-nks",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "nscale",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "nudge-security",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "obsidian-security",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "okta-management-api",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -827,29 +365,8 @@
     {
       "id": "openai-chatgpt-enterprise",
       "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "oracle-netsuite",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "orca-security",
-      "drifted": 0,
       "unreachable": 1,
       "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "outreach",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
       "error": false
     },
     {
@@ -867,63 +384,7 @@
       "error": false
     },
     {
-      "id": "paloalto-cortex-xsiam",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "paloalto-prisma-cloud",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "panther-siem",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "parsec",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "perplexity-enterprise",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "pingone-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "proofpoint-tap",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "pure-storage-pure1",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "qualys-cloud-platform",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -934,76 +395,6 @@
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "rapid7-insight-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "reco-saas-security",
-      "drifted": 0,
-      "unreachable": 1,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "rewind-backups",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "rippling-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "rubrik-security-cloud",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "secoda",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "semgrep-appsec-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "sentinelone-singularity",
-      "drifted": 0,
-      "unreachable": 2,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "sf-compute-object-storage",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "sf-compute",
-      "drifted": 0,
-      "unreachable": 1,
-      "action": "no drift (some receipts unreachable)",
       "error": false
     },
     {
@@ -1021,20 +412,6 @@
       "error": false
     },
     {
-      "id": "snyk-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "socket-dev",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "sola-security",
       "drifted": 0,
       "unreachable": 0,
@@ -1042,70 +419,7 @@
       "error": false
     },
     {
-      "id": "splunk-cloud-platform",
-      "drifted": 0,
-      "unreachable": 16,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "statsig",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "strongdm",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "sysdig-secure",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "teleport",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "temporal",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "tenable-vulnerability-management",
-      "drifted": 0,
-      "unreachable": 1,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "tensorwave",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "tines",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "torq",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -1133,298 +447,1017 @@
       "error": false
     },
     {
-      "id": "upwind",
-      "drifted": 0,
-      "unreachable": 1,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
-      "error": false
-    },
-    {
-      "id": "vast-ai",
+      "id": "workato",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
       "error": false
     },
     {
-      "id": "veza",
-      "drifted": 0,
+      "id": "abnormal-security",
+      "drifted": 1,
       "unreachable": 0,
-      "action": "no drift",
+      "action": "drift noted, no change proposed: The GitHub supported patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
       "error": false
     },
     {
-      "id": "voltage-park-kubernetes",
-      "drifted": 0,
+      "id": "aembit-workload-iam",
+      "drifted": 1,
       "unreachable": 0,
-      "action": "no drift",
+      "action": "drift noted, no change proposed: The secret-scanning page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scann",
       "error": false
     },
     {
-      "id": "voltage-park",
-      "drifted": 0,
+      "id": "apple-business-manager",
+      "drifted": 1,
       "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "vultr-cloud",
-      "drifted": 0,
-      "unreachable": 1,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "vultr-object-storage",
-      "drifted": 0,
-      "unreachable": 1,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "webflow",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "wiz-platform",
-      "drifted": 0,
-      "unreachable": 1,
-      "action": "no drift (some receipts unreachable)",
-      "error": false
-    },
-    {
-      "id": "workiva-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "zapier",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "zendesk",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "zluri-identity-governance",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "zoom-api",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
+      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
       "error": false
     },
     {
       "id": "arcade-dev",
       "drifted": 1,
+      "unreachable": 1,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "aws-iam",
+      "drifted": 1,
       "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited in support of the expiry check, https://docs.arcade.dev/en/references/changelog, now serves preview relea",
+      "action": "drift noted, no change proposed: The GitHub supported-patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
+      "error": false
+    },
+    {
+      "id": "axonius",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
+      "error": false
+    },
+    {
+      "id": "baseten",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited in support of the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introdu",
+      "error": false
+    },
+    {
+      "id": "beyondtrust-password-safe",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub secret scanning patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/s",
+      "error": false
+    },
+    {
+      "id": "britive-cloud-pam",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
+      "error": false
+    },
+    {
+      "id": "bynder",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
       "error": false
     },
     {
       "id": "c1-identity-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://www.c1.ai/docs/developer/c1-api, checked 2026-11-30, now carries the Baton SDK API reference and no ",
-      "error": false
-    },
-    {
-      "id": "granola",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The llms.txt index at https://docs.granola.ai/llms.txt changed, but the supplied text is truncated before any API refere",
-      "error": false
-    },
-    {
-      "id": "hot-aisle",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited in support of the inbound grade, https://admin.hotaisle.app/api/docs/swagger.json, no longer contains the",
-      "error": false
-    },
-    {
-      "id": "modal",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the Artifact Registry key, https://modal.com/docs/sdk/py/latest/Image.md, no longer yields the cited ",
-      "error": false
-    },
-    {
-      "id": "push-security",
       "drifted": 2,
       "unreachable": 0,
-      "action": "drift noted, no change proposed: Both drifted pages were rewritten, and no cited fact survives in the text supplied, so no receipt was replaced and no gr",
+      "action": "drift noted, no change proposed: The page at https://www.c1.ai/docs/developer/c1-api, cited in support of the inbound notes, now serves the Baton SDK API",
       "error": false
     },
     {
-      "id": "runpod",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The taxpayer's full-text dump at https://docs.runpod.io/llms-full.txt changed, but the entry cites no quote, and the tru",
-      "error": false
-    },
-    {
-      "id": "sailpoint-identity-security-cloud",
+      "id": "chainguard-platform",
       "drifted": 1,
       "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the Entra ID client secret no longer contains the cited sentence. https://documentation.sailpoint.com",
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
       "error": false
     },
     {
-      "id": "together-ai",
+      "id": "checkpoint-infinity",
       "drifted": 1,
       "unreachable": 0,
-      "action": "drift noted, no change proposed: The OpenAPI spec at https://docs.together.ai/openapi.yaml, cited without a quote for the rotation_api check, was regener",
+      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns was",
       "error": false
     },
     {
-      "id": "vanta",
+      "id": "cisco-duo-admin-api",
       "drifted": 1,
       "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://developer.vanta.com/llms.txt no longer contains the sentence cited for the scoping check: \"The edit ",
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
       "error": false
     },
     {
-      "id": "zenity-ai-agent-security",
+      "id": "cisco-webex",
       "drifted": 1,
       "unreachable": 0,
-      "action": "drift noted, no change proposed: The drifted URL https://get.zenity.io/releases/v0.1.0/zenityctl_0.1.0_darwin_arm64.tar.gz is a compressed release archiv",
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check changed (https://docs.github.com/en/code-security/secret-scanning/introduct",
       "error": false
     },
     {
-      "id": "zscaler-oneapi",
+      "id": "clearfeed",
       "drifted": 1,
       "unreachable": 0,
-      "action": "drift noted, no change proposed: The bundle at https://automate.zscaler.com/assets/js/ca2fd3e7.fbadb37d.js, checked 2026-11-30, now serves the Automation",
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
       "error": false
     },
     {
-      "id": "anthropic-api",
-      "drifted": 3,
+      "id": "coreweave-api",
+      "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
       "error": false
     },
     {
-      "id": "coreweave-object-storage",
-      "drifted": 3,
+      "id": "coreweave-cks",
+      "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
+      "error": false
+    },
+    {
+      "id": "coupa-core-platform",
+      "drifted": 1,
+      "unreachable": 4,
+      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
+      "error": false
+    },
+    {
+      "id": "crowdstrike-falcon-api",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
       "error": false
     },
     {
       "id": "crusoe-cloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
       "error": false
     },
     {
-      "id": "delinea-secret-server",
+      "id": "cudo-compute",
+      "drifted": 1,
+      "unreachable": 15,
+      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
+      "error": false
+    },
+    {
+      "id": "cyberark-conjur-cloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The page cited in support of the leak_revocation check changed: https://docs.github.com/en/code-security/secret-scanning",
       "error": false
     },
     {
-      "id": "digitalocean-api",
-      "drifted": 3,
-      "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
-      "error": false
-    },
-    {
-      "id": "doppler-secrets",
+      "id": "cyberark-identity-platform",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
+      "error": false
+    },
+    {
+      "id": "cyera-data-security",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduct",
+      "error": false
+    },
+    {
+      "id": "denvr-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported-patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
+      "error": false
+    },
+    {
+      "id": "descope-agentic-identity-hub",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported-patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-",
+      "error": false
+    },
+    {
+      "id": "docontrol",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns was",
+      "error": false
+    },
+    {
+      "id": "docusign-esignature",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The supplied text of https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-pat",
+      "error": false
+    },
+    {
+      "id": "drata",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
       "error": false
     },
     {
       "id": "elastic-cloud-api",
       "drifted": 1,
       "unreachable": 1,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The page cited in support of the inbound grade, https://www.elastic.co/docs/api/doc/cloud.json (checked 2026-12-07), no ",
       "error": false
     },
     {
-      "id": "elastic-cloud-enterprise",
+      "id": "elevenlabs",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The GitHub supported patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
       "error": false
     },
     {
-      "id": "flagsmith",
+      "id": "ema",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check changed at https://docs.github.com/en/code-security/secret-scanning/introdu",
+      "error": false
+    },
+    {
+      "id": "everbridge-suite",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check changed, at https://docs.github.com/en/code-security/secret-scanning",
+      "error": false
+    },
+    {
+      "id": "floqast",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported-patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-",
+      "error": false
+    },
+    {
+      "id": "fluidstack",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
+      "error": false
+    },
+    {
+      "id": "fortinet-fortigate",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
+      "error": false
+    },
+    {
+      "id": "freshworks-freshdesk",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "freshworks-freshservice",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
+      "error": false
+    },
+    {
+      "id": "genesis-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "google-cloud-iam",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
+      "error": false
+    },
+    {
+      "id": "google-threat-intelligence",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
+      "error": false
+    },
+    {
+      "id": "granola",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: Two pages changed, but no cited quote was lost and nothing seen alters a grade or check, so the card stands. At https://",
+      "error": false
+    },
+    {
+      "id": "greenhouse-recruiting",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The only drifted page is GitHub's list of supported secret-scanning patterns at https://docs.github.com/en/code-security",
+      "error": false
+    },
+    {
+      "id": "hackerone",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
+      "error": false
+    },
+    {
+      "id": "hot-aisle",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The sentence cited for the inbound grade, \"Please enter in the word 'Token', a space, and then paste in your token.\", no",
+      "error": false
+    },
+    {
+      "id": "hyperbolic",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
       "error": false
     },
     {
       "id": "infisical-secrets",
-      "drifted": 2,
+      "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check at https://docs.github.com/en/code-security/secret-scanning/introduc",
+      "error": false
+    },
+    {
+      "id": "ironclad-clm",
+      "drifted": 1,
+      "unreachable": 4,
+      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduct",
+      "error": false
+    },
+    {
+      "id": "island-enterprise-browser",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "jumpcloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "kentik-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
       "error": false
     },
     {
       "id": "keycard-agent-identity",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The GitHub supported secret scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
       "error": false
     },
     {
-      "id": "kibana",
+      "id": "kisi",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
       "error": false
     },
     {
-      "id": "opal-security",
+      "id": "knowbe4-ksat",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check changed, and the excerpt supplied for https://docs.github.com/en/code-secur",
+      "error": false
+    },
+    {
+      "id": "kyriba",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
+      "error": false
+    },
+    {
+      "id": "lambda-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check changed at https://docs.github.com/en/code-security/secret-scanning/",
+      "error": false
+    },
+    {
+      "id": "lucid-suite",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
+      "error": false
+    },
+    {
+      "id": "lumos-identity-platform",
+      "drifted": 1,
+      "unreachable": 9,
+      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supporte",
+      "error": false
+    },
+    {
+      "id": "material-security",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
+      "error": false
+    },
+    {
+      "id": "metronome",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
+      "error": false
+    },
+    {
+      "id": "monte-carlo",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check changed, but the supplied excerpt is truncated before the provider list, so",
+      "error": false
+    },
+    {
+      "id": "nebius-ai-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/s",
+      "error": false
+    },
+    {
+      "id": "nebius-ai-studio",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
+      "error": false
+    },
+    {
+      "id": "netbox-labs-netbox-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check at https://docs.github.com/en/code-security/secret-scanning/introduction/su",
+      "error": false
+    },
+    {
+      "id": "ninjaone-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check at https://docs.github.com/en/code-security/secret-scanning/introduction/su",
+      "error": false
+    },
+    {
+      "id": "nscale-nks",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "nscale",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
+      "error": false
+    },
+    {
+      "id": "nudge-security",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
+      "error": false
+    },
+    {
+      "id": "obsidian-security",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "okta-management-api",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "oracle-netsuite",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
+      "error": false
+    },
+    {
+      "id": "orca-security",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "outreach",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
+      "error": false
+    },
+    {
+      "id": "paloalto-cortex-xsiam",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The Office 365 page at https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-so",
       "error": false
     },
     {
-      "id": "paperspace",
+      "id": "paloalto-prisma-cloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The only drifted page is https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning",
+      "error": false
+    },
+    {
+      "id": "parsec",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "pingone-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited in support of the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introdu",
+      "error": false
+    },
+    {
+      "id": "proofpoint-tap",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "pure-storage-pure1",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "push-security",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: No grade or hygiene check moves, and no receipt could be refreshed, so the card is left as it stands. The page at https:",
+      "error": false
+    },
+    {
+      "id": "qualys-cloud-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "rapid7-insight-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "reco-saas-security",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "rewind-backups",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page cited for the leak_revocation check (https://docs.github.com/en/code-",
+      "error": false
+    },
+    {
+      "id": "rippling-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
+      "error": false
+    },
+    {
+      "id": "rubrik-security-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "runpod",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "drift noted, no change proposed: The cited file https://docs.runpod.io/llms-full.txt changed, but no quote was cited on it, and the supplied excerpt was ",
+      "error": false
+    },
+    {
+      "id": "sailpoint-identity-security-cloud",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the Entra ID client secret, https://documentation.sailpoint.com/connectors/saas/msentraid/help/saas_c",
+      "error": false
+    },
+    {
+      "id": "secoda",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: Both drifted pages carry no cited quote, and the supplied excerpts of https://docs.secoda.co/llms.txt and https://docs.g",
+      "error": false
+    },
+    {
+      "id": "semgrep-appsec-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
+      "error": false
+    },
+    {
+      "id": "sentinelone-singularity",
+      "drifted": 1,
+      "unreachable": 2,
+      "action": "drift noted, no change proposed: The GitHub patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/i",
+      "error": false
+    },
+    {
+      "id": "sf-compute-object-storage",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
+      "error": false
+    },
+    {
+      "id": "snyk-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "splunk-cloud-platform",
+      "drifted": 1,
+      "unreachable": 16,
+      "action": "drift noted, no change proposed: The GitHub secret-scanning page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secre",
+      "error": false
+    },
+    {
+      "id": "statsig",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
+      "error": false
+    },
+    {
+      "id": "strongdm",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "sysdig-secure",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "teleport",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The only drifted page, https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-p",
+      "error": false
+    },
+    {
+      "id": "tenable-vulnerability-management",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
+      "error": false
+    },
+    {
+      "id": "tensorwave",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
+      "error": false
+    },
+    {
+      "id": "tines",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "together-ai",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: Both drifted pages carry no cited quote. The visible text of https://docs.together.ai/openapi.yaml still declares only b",
+      "error": false
+    },
+    {
+      "id": "torq",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
       "error": false
     },
     {
       "id": "trendmicro-vision-one",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/94",
+      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
+      "error": false
+    },
+    {
+      "id": "upwind",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "vanta",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page at https://developer.vanta.com/llms.txt, checked 2026-12-07, is now a bare index of documentation links. It no ",
+      "error": false
+    },
+    {
+      "id": "vast-ai",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "veza",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "voltage-park-kubernetes",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub secret scanning patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/s",
+      "error": false
+    },
+    {
+      "id": "voltage-park",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "vultr-cloud",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "vultr-object-storage",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "drift noted, no change proposed: The GitHub supported patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
+      "error": false
+    },
+    {
+      "id": "webflow",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
+      "error": false
+    },
+    {
+      "id": "wiz-platform",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "drift noted, no change proposed: The GitHub page of supported secret scanning patterns (https://docs.github.com/en/code-security/secret-scanning/introduc",
+      "error": false
+    },
+    {
+      "id": "workiva-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
+      "error": false
+    },
+    {
+      "id": "zendesk",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
+      "error": false
+    },
+    {
+      "id": "zenity-ai-agent-security",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: No change is warranted. The release archive at https://get.zenity.io/releases/v0.1.0/zenityctl_0.1.0_darwin_arm64.tar.gz",
+      "error": false
+    },
+    {
+      "id": "zluri-identity-governance",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
+      "error": false
+    },
+    {
+      "id": "zoom-api",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
+      "error": false
+    },
+    {
+      "id": "zscaler-oneapi",
+      "drifted": 6,
+      "unreachable": 0,
+      "action": "drift noted, no change proposed: Five cited asset URLs on automate.zscaler.com no longer serve the cited bundles. These are ca2fd3e7.fbadb37d.js, 15daa8d",
+      "error": false
+    },
+    {
+      "id": "customer-io",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "opened https://github.com/wiftax/wiftax/pull/100",
+      "error": false
+    },
+    {
+      "id": "anecdotes",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "anthropic-api",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "azure-entra-workload-identity",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "coreweave-forge",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "coreweave-object-storage",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "defakto-mint",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "delinea-secret-server",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "digitalocean-api",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "doppler-secrets",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "elastic-cloud-enterprise",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "flagsmith",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "gong-platform",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "modal",
+      "drifted": 4,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "nightfall-dlp",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "opal-security",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "panther-siem",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "paperspace",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "sf-compute",
+      "drifted": 2,
+      "unreachable": 1,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "socket-dev",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
+      "error": false
+    },
+    {
+      "id": "zapier",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
       "error": false
     }
   ],
   "open_prs": [
     {
-      "number": 94,
-      "url": "https://github.com/wiftax/wiftax/pull/94",
-      "title": "Receipts refreshed: 16 cards (2026-11-30)"
+      "number": 101,
+      "url": "https://github.com/wiftax/wiftax/pull/101",
+      "title": "Receipts refreshed: 20 cards (2026-12-07)"
+    },
+    {
+      "number": 100,
+      "url": "https://github.com/wiftax/wiftax/pull/100",
+      "title": "Notice of Assessment: Customer.io Platform"
     }
   ],
   "history": [
@@ -1475,6 +1508,16 @@
       "notices": 0,
       "refreshed": 16,
       "cost_usd": 3.3
+    },
+    {
+      "date": "2026-12-07",
+      "cards": 175,
+      "urls": 2138,
+      "drift_cards": 143,
+      "unreachable_urls": 65,
+      "notices": 1,
+      "refreshed": 20,
+      "cost_usd": 9.79
     }
   ]
 }

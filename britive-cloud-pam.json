@@ -1,195 +1,195 @@
 {
   "card": "britive-cloud-pam",
-  "updated_at": "2026-11-30T22:04:28.882Z",
+  "updated_at": "2026-12-07T22:34:24.607Z",
   "urls": {
     "https://docs.britive.com/docs/service-identities": {
-      "hash": "99c41586565bb389813a2c420c63d65df466160ba0da0209e0adb93277bc5c1e",
+      "hash": "66d483ebc52c3f87bc6dc931514c799294872ba76d1e13a19c9d04f594d4fb42",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:55.475Z",
+      "checked_at": "2026-12-07T22:19:31.536Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.britive.com/docs/identity-providers": {
-      "hash": "508e969b75a7ee8f36c3befe38df363ff876cbdf68acbff8112488a5ab0ff5f1",
+      "hash": "3f1a395f7b7aaf6c5f1e4beea740045bbcdde05f4e7bf25fff6ba15c20f73322",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:56.475Z",
+      "checked_at": "2026-12-07T22:19:32.538Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.britive.com/docs/britive-cli": {
-      "hash": "6fa6513b089d7755caf1e950b4de51583ce696c984032d0e9d6d56ea627492ba",
+      "hash": "38aac4f9a7f800ad3d49ccd2d6e58c4d731191bccd8af9cc4f114d783495a669",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:57.582Z",
+      "checked_at": "2026-12-07T22:19:33.780Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/configuring-identity-provider": {
-      "hash": "4be034fb2d43305ce2ac2195380773ffe9ed3512571fa373f80a31f11f1fee9b",
+      "hash": "3609c162b8a1bda6a9370e837a83e7b35ab220db70a3920165cf6a2ca8c6e4a8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:58.621Z",
+      "checked_at": "2026-12-07T22:19:34.780Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/configuring-iam-roles": {
-      "hash": "bafb4009691ae777af1a902aaabeb978411e864de29981cf952d4581dc1d87fc",
+      "hash": "012f0e3236279154dbc7eae6f5b9813e1d5b16be462faa0a35cf8ff08c9af35a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:59.904Z",
+      "checked_at": "2026-12-07T22:19:35.779Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/gcp-workload-identity-pool-and-provider": {
-      "hash": "073af3e57d9b178c81ca240cd6fe029264f1a6efca02dff65978671871299461",
+      "hash": "43a3d9df07ce538aeab0ccc0184769123c109e0c64b6e73ddfde8deb4bca3cbc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:00.905Z",
+      "checked_at": "2026-12-07T22:19:36.779Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/configuring-federated-credentials": {
-      "hash": "630cd28947f0588b8a92cdb13c54c2ad769f25a4e65d23a769488f10e9412186",
+      "hash": "d509f3f8c43523d6d0ed57999fba37491f49c43292025ed60b3cbedb09ec5329",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:01.906Z",
+      "checked_at": "2026-12-07T22:19:37.779Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/onboarding-an-eks-cluster": {
-      "hash": "6ad92bec97c34264c679a7c8982839897629365c1c3951ec06fc4b75adf601a0",
+      "hash": "b679b3f2a92d7a5fb19866ab939ac82ca205eb69a0b95a0028e705dafb8fe271",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:02.906Z",
+      "checked_at": "2026-12-07T22:19:38.780Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/britive-okta-integration-guide": {
-      "hash": "f40299ac7e588917378d0d66aecbf975a5ce40d98cd487febd2a35894c861872",
+      "hash": "620b7a44760549afefb6fa80f302b4ff21065a1a4dd753850caa9cfb91f3fe4a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:03.906Z",
+      "checked_at": "2026-12-07T22:19:39.780Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/pre": {
-      "hash": "61941b935f696714ed4f92d6bf0feab00e9ddb620a81cbcb37d2c30503cb9676",
+      "hash": "fa00ff93887c94af99e845c72e24e1a628db3f8e164756fcfc94b6c3cbcfb4e3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:04.906Z",
+      "checked_at": "2026-12-07T22:19:40.781Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/onboarding-gws": {
-      "hash": "759eb08dab48f4569e5f45d66d67cf5bce36e10958b23528950d5b78ac3b9fd8",
+      "hash": "396ae05e731a0f7e54f69577d19f74c605dd2544110d57b49f24fd6ef7b2827b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:05.907Z",
+      "checked_at": "2026-12-07T22:19:41.781Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/salesforce-onboarding-guide": {
-      "hash": "6f714cc9e734afd3f824f148a3548d26b9dc0492695bc40fa88b1cb9a9cd9626",
+      "hash": "37313439458f7fbffbf465aaee3103a219fe4d4935e7529f5819718042be8423",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:06.906Z",
+      "checked_at": "2026-12-07T22:19:42.782Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/configuring-salesforce-application": {
-      "hash": "0156d553cf9b210551f32d7f8689ad831c05988cebf65010e595aefb665ac174",
+      "hash": "2146eeede78d6be8ebed452b750e3affe3dd3f551afe9344626b9e123910b301",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:07.907Z",
+      "checked_at": "2026-12-07T22:19:43.782Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/britive-snowflake-integration-guide": {
-      "hash": "1a7945060a79a6c3db6b0bb3c0c27f29caf171f79bcc64f2297796ec08b545ab",
+      "hash": "133948c5d7b8260fb3e997371944b83ce8dfef35d635a4be3f7f6c589873709f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:08.907Z",
+      "checked_at": "2026-12-07T22:19:44.782Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/britive-configuration": {
-      "hash": "7ee19219fc52423bc0192a9dd13f9506d6c45a2bd3cc486e258b3f8145be1bcf",
+      "hash": "93fb1b3e050752435b0136460b35ac6c8b4f80a04d145637941069b5be3478f2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:09.908Z",
+      "checked_at": "2026-12-07T22:19:45.781Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/generating-client-secret": {
-      "hash": "8c2b833eb1e978adaef0151a59ffbcdee0bcb2a10d978d82da13ff6a1ad036af",
+      "hash": "29589aaa2886fa4d239ce710c9065e16fcc836ace86a1acca857cbbba9b96364",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:10.908Z",
+      "checked_at": "2026-12-07T22:19:46.782Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/apidocs/create-an-api-token-with-full-administrator-privileges": {
-      "hash": "668310d81de3c397f4dab5a92f6206fb03a081735cf945d2b0b10913e92805b3",
+      "hash": "6af73296d399c4ad2eeaf5d0928884c3f08930fdfbaaaa11ce4304d3ba4357b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:11.909Z",
+      "checked_at": "2026-12-07T22:19:47.782Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/docs/api-tokens-1": {
-      "hash": "943e882acc02fc9aa7c8a2425d687c52bcc7ec566d90720be8a063857dff91dd",
+      "hash": "d1beb2f06e8ad64f108a6d1ef21bdcc8ae7565f435ad245061580ccd4972062c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:12.910Z",
+      "checked_at": "2026-12-07T22:19:48.782Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/apidocs/create-a-token-for-a-specified-identity": {
-      "hash": "a44bf4d375ddf9baf4b298f54599fa8a6c88d6d53da63102a9ccc63c33a422d6",
+      "hash": "be5c684e207e565438397b68478766536b3e532834d134f5fe39484e82a942d2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:13.911Z",
+      "checked_at": "2026-12-07T22:19:49.782Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.britive.com/apidocs/revoke-a-token-for-a-specific-token-id": {
-      "hash": "4b08110f4483265576568063459c97dc0c8237f638d3fe194a7e3316f1d31be0",
+      "hash": "ccf597bbcba36f3beee0891f09fe7e91a6dc896cded0e10cc2bdd5e1eae879db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:14.912Z",
+      "checked_at": "2026-12-07T22:19:50.782Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/apidocs/api-prerequisites": {
-      "hash": "eb9b9685d275ab641938b0909ebef2c6d54801edd7904de3c26ba8158bd6e118",
+      "hash": "0b8117b5221d78fd94702971788bfdafa933970e55d609648e41dba493b50587",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:15.913Z",
+      "checked_at": "2026-12-07T22:19:51.782Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.britive.com/apidocs/get-all-api-tokens-in-the-system": {
-      "hash": "fdcb05e8285c688117a0331f94ac03946eb96cfea34352855ad570728dfc70b5",
+      "hash": "1e4d23c6cccca2e9e74cf602d977170c7918361aba559bee364033bd7cb4b77c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:16.913Z",
+      "checked_at": "2026-12-07T22:19:52.782Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "e811a49b1c9543aba9df7a1ea3ea6d5d59c7b2afba31101e368b741483623dd5",
+    "fingerprint": "263ea19db7b93dfd10a571ebd4f412d6e4b300ce5866926c10fed84045060318",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

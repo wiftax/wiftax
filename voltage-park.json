@@ -1,59 +1,59 @@
 {
   "card": "voltage-park",
-  "updated_at": "2026-11-30T22:04:42.487Z",
+  "updated_at": "2026-12-07T22:34:40.926Z",
   "urls": {
     "https://support.voltagepark.com/article/api": {
-      "hash": "72de96727bc954e40b490e8d45fdc8f7739d2d455e2d6e88c6d4015f1d884f55",
+      "hash": "a03d61613a3e7097842b6ba6884fbb94db10b11b87441161874ec55210cf256f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:29.692Z",
+      "checked_at": "2026-12-07T22:33:20.871Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
     "https://cloud-api.voltagepark.com/api/v1/openapi.json": {
-      "hash": "8012ccabe241949677987df8e1995f24ce893932a04f1bce4bbc95b8cc4ede0c",
+      "hash": "fcf27291c6d69c6ad3a1ee2976ddaf9a41f726bbc21dc6dc6a97cd1939106683",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:27.285Z",
+      "checked_at": "2026-12-07T22:33:18.540Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://support.voltagepark.com/article/deploy-storage": {
-      "hash": "6989e9c7666ed2424f315b50d89833928ccd617ec1b5c5b45569d56ebf26a03d",
+      "hash": "98ab3115d7d821af9e2681f0a8a855f4879d72ea267b403688d990950b0f4ec3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:30.692Z",
+      "checked_at": "2026-12-07T22:33:21.871Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.voltagepark.com/article/example-deploying-gpt-oss-on-voltage-park": {
-      "hash": "04eaeadbfaebd766d6e9e361da3fb6ee10103ea6488f9cb87e051c609bdc42c9",
+      "hash": "f98a6642096843188827beb1875a23a03cc4281b7093bc7c34ab9192aedc4bf2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:31.691Z",
+      "checked_at": "2026-12-07T22:33:22.872Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.voltagepark.com/article/account": {
-      "hash": "892b594e79ae78dcd9719f94e694f9b2fa8d6245480acbd7096709680e54b662",
+      "hash": "184040011af0d4bd95d61f38b460255892fd2e92e4a8af2e4d73d3cfd8ccb575",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:32.692Z",
+      "checked_at": "2026-12-07T22:33:23.872Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "a33850e8770a8a505cab312788aac0673ebe0461c74cdc7aceb12f4a4aebb1d1",
+    "fingerprint": "8ceaa51bc70399daefd080113aeb2e2499987d15d6cf63541380195924f2af23",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

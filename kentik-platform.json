@@ -1,92 +1,91 @@
 {
   "card": "kentik-platform",
-  "updated_at": "2026-11-30T22:04:33.060Z",
+  "updated_at": "2026-12-07T22:34:29.650Z",
   "urls": {
     "https://kb.kentik.com/docs/apis-overview.md": {
-      "hash": "522d645b26513427d1ca23fac4bc6bf951b9bcc1214d0f4486ac5bf57449cc84",
+      "hash": "72e45672dd6bde4597c6b9e7e611d52dbc3931df09b00c5876b24f2b8031b337",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:45.498Z",
+      "checked_at": "2026-12-07T22:25:28.722Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://kb.kentik.com/docs/user-profile.md": {
-      "hash": "5fcf1441cb2a6372987f052a821bf285d981540c5e960085d848fae315930f61",
+      "hash": "812a90639531fbd259476506d0c6d7908a8faaf8ef8039dbd9fb77f06442e16f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:46.498Z",
+      "checked_at": "2026-12-07T22:25:29.721Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://kb.kentik.com/docs/metadata-configuration-aws.md": {
-      "hash": "5722e831ec3ba3768b244d66791e21991bdca4545a34df57d745514c8bdb7d3e",
+      "hash": "246fd4892da956cc797d8a5ad503fdccbe0402e47b71ebdf95b040cfc534d296",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:47.498Z",
+      "checked_at": "2026-12-07T22:25:30.722Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://kb.kentik.com/docs/kentik-for-gcp.md": {
-      "hash": "6fd0f3b010cbb2a28881ca85feadb7e66dd15c9af48748b256e624652e46fda2",
+      "hash": "dbc1ccec3979f2ee73be3eec254439dbc1853249cb845b70ed79c47deb43651e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:48.499Z",
+      "checked_at": "2026-12-07T22:25:31.723Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://kb.kentik.com/docs/azure-prerequisites-roles.md": {
-      "hash": "8d4ec232edc9652f7cd73dc117b690b0f32283db0cf79f42601bc31ca4e189f0",
+      "hash": "039210c1104c84f9f21e238349b2dea44b5e838ad55aa1f47a395cc1b6ecdc32",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:49.499Z",
+      "checked_at": "2026-12-07T22:25:32.723Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://kb.kentik.com/docs/kentik-for-oci.md": {
-      "hash": "a87228f8afa55adc4b49937e201814d7a8f0ae67aa3157db24acfe0c000d59be",
+      "hash": "6d03daff4067a165f01770e6d372dc5485e6362b3379e5c6bc826e69148c7d7f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:50.500Z",
+      "checked_at": "2026-12-07T22:25:33.723Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://kb.kentik.com/docs/kentik-export-configuration-azure.md": {
-      "hash": "17b4044f2ef3428a085b6c96d723b63db268e26273a55b14cd9fac5ff85619d6",
+      "hash": "164ec813f670cf095d420fff10f5253b8cd5b1b8b85199d19b5da2d090626c1f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:51.500Z",
+      "checked_at": "2026-12-07T22:25:34.723Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://kb.kentik.com/docs/user-apis.md": {
-      "hash": "35d4f5ac04c04df123850435cccab8100e39a59d95f97e4a3bbd03bf1dcfc9b8",
+      "hash": "24bd9d8255ebf82b368170a83babfce1f39c84eb727ca7787c6e76ea3570279a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:52.501Z",
+      "checked_at": "2026-12-07T22:25:35.723Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://kb.kentik.com/docs/users.md": {
-      "hash": "3c5da25bd32c645dc4c16ebab3dc79d51d49dfed629896d3c29ea4f43ef1a33b",
+      "hash": "3601ce671567455be997cc7485565b4c207a003bf1f4ae192e540bacb0987332",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:53.502Z",
+      "checked_at": "2026-12-07T22:25:36.723Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "159f0ebc0392281341adc32ff47f81d2081b2d19669f0a4044c0417fcce8811a",
-    "outcome": "refresh",
-    "at": "2026-11-23T20:43:16.596Z",
-    "url": "https://github.com/wiftax/wiftax/pull/92"
+    "fingerprint": "90c124516e2c94a2bda64146251ab1a30b1d0110d6e5b8037e57cb2aae3e121d",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

@@ -1,12 +1,12 @@
 {
   "card": "trendmicro-vision-one",
-  "updated_at": "2026-11-30T22:04:42.383Z",
+  "updated_at": "2026-12-07T22:34:40.798Z",
   "urls": {
     "https://automation.trendmicro.com/xdr/Guides/Authentication": {
       "hash": "c8cf82dd8e65215d7e9d8dd8e9a7e6a795d60f4bf8bd3bb30317289cab0c6088",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:25.554Z",
+      "checked_at": "2026-12-07T22:32:16.006Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "ec0b0707c2806d03eeeab9ddf4912446bbc72ba611efd6a84311b18e1ec07f5a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:26.331Z",
+      "checked_at": "2026-12-07T22:32:16.882Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -22,7 +22,7 @@
       "hash": "84627513ab39a084d42ee8f53f4f054104a9bc5c39246746f5f073dc621d7607",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:27.330Z",
+      "checked_at": "2026-12-07T22:32:17.962Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "4fd60bdf4338e142dba6857db398100f3eaecad25f01e432bb9d1763a39ad528",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:28.330Z",
+      "checked_at": "2026-12-07T22:32:18.962Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "60d8d03981adab2414dcb76c717d8654ff74695ca336a64fb174e2be8cf39d3e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:29.330Z",
+      "checked_at": "2026-12-07T22:32:19.962Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -46,15 +46,15 @@
       "hash": "f04da461dec935502d00af7e29677f0030e0c636abf325b5c9b1b1d75a95d8cf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:30.331Z",
+      "checked_at": "2026-12-07T22:32:20.963Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.trendmicro.com/en-us/documentation/article/trend-vision-one-aws-accounts-required-permissions": {
-      "hash": "7a41160605dbe6a4d82add4868bfd104cf77c534d876aa25ec614141895f0386",
+      "hash": "0f0d9a0545be3f53aee96ca2011cb0cf6642198fc75c4111a52e073e9a02162d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:31.331Z",
+      "checked_at": "2026-12-07T22:32:21.965Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "a31c98cf9504da73f8b89aec5147450830e45f5ee43f92441062d02be73e1647",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:32.331Z",
+      "checked_at": "2026-12-07T22:32:22.964Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.trendmicro.com/en-us/documentation/article/trend-vision-one-azure-sub-required-permissions": {
-      "hash": "2c234b0aa986c9739f87ed75ab8d35fa2555f0c5ad1201ccd315e60548413e5c",
+      "hash": "015cfbcd56cf109bf96c399afa2fea60775e6c97441f1d4025e83eaece662cef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:33.332Z",
+      "checked_at": "2026-12-07T22:32:23.964Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,15 +78,15 @@
       "hash": "0fba82b5da09ea396cd8d31d7381fedaa244a788c43ace8862c626d5539e10d2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:34.332Z",
+      "checked_at": "2026-12-07T22:32:24.964Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.trendmicro.com/en-us/documentation/article/trend-vision-one-google-cloud-required-permissions": {
-      "hash": "70c36a1fac0d53e68932b2cf62b2d9b3f54cdf9f4cc8bede2c148cbf3e66e1e9",
+      "hash": "2a0a152943d8f208ca9943f82fb60096478041c419a3fa2a900f3fd2954d1c90",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:35.332Z",
+      "checked_at": "2026-12-07T22:32:25.964Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "ab4cbe26194f14ddb9e194c7585c307419bfce04507aecd178aef663e108918b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:36.331Z",
+      "checked_at": "2026-12-07T22:32:26.965Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "5b29e1834593774d70012a037f65b23b91d91a76c74bbed57b3b00d8dc9d6f2c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:37.333Z",
+      "checked_at": "2026-12-07T22:32:27.965Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "cc7dfaf8e5b624599dc590b697b55646cf074c3f027726dc64cb999f2e2d74f5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:38.335Z",
+      "checked_at": "2026-12-07T22:32:28.965Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,7 +118,7 @@
       "hash": "67f7da353dbe3dd1fd4c1c47efe8e1c1d776597350a8016315048c9ee98a278d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:39.336Z",
+      "checked_at": "2026-12-07T22:32:30.005Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "717726438e44636fad38c001709bab80a7a5fb1b4ede6fe300340f9c433b712b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:40.338Z",
+      "checked_at": "2026-12-07T22:32:31.031Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,15 +134,15 @@
       "hash": "2c26eec699178bb0ba611f55817df1b47d87032e966037989375c69f849f2b8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:41.339Z",
-      "quotes_found": 0,
+      "checked_at": "2026-12-07T22:32:32.031Z",
+      "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/trendmicro/vision-one-mcp-server/main/internal/v1mcp/tools/iam.go": {
       "hash": "14cbcab78eade677a186d96405b9421c2e7d98d41b854879f3d386b9ad749f9c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:35.018Z",
+      "checked_at": "2026-12-07T22:32:25.783Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -150,7 +150,7 @@
       "hash": "919626cab4055f14e8353dda293a7699669a929910df8ff239f3399955a841a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:35.143Z",
+      "checked_at": "2026-12-07T22:32:25.943Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -158,23 +158,22 @@
       "hash": "e68d7dce8faf402be3ba4854800652a56c1e33155a5f777b814f560370b1774c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:42.340Z",
+      "checked_at": "2026-12-07T22:32:33.031Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "a4adcfe736385ce6ae7d2b11a52f8565e4219a6da781bd630303a93076815ba5",
-    "outcome": "refresh",
-    "at": "2026-11-30T21:48:17.037Z",
-    "url": "https://github.com/wiftax/wiftax/pull/94"
+    "fingerprint": "0e4bde3dfa4b6c8246ee00867d13b338c6428ca67abafdd059593b79dccfa04c",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

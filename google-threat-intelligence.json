@@ -1,12 +1,12 @@
 {
   "card": "google-threat-intelligence",
-  "updated_at": "2026-11-30T22:04:31.906Z",
+  "updated_at": "2026-12-07T22:34:28.220Z",
   "urls": {
     "https://gtidocs.virustotal.com/docs/how-get-gti-api-keys.md": {
       "hash": "b4c5c41632276aa9b7ead87fe6d1424164ceadb13881f33bd44e0deba0e3a96f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:09.837Z",
+      "checked_at": "2026-12-07T22:24:53.057Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "ee7e30710ba72126ed751d60f17879b2512368f0e75adcab446e9a9ca30c07d1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:10.837Z",
+      "checked_at": "2026-12-07T22:24:54.057Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "864dc3c330372d3a498aa692010923d452840b301a104da8da9d11340e4ecaf9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:11.839Z",
+      "checked_at": "2026-12-07T22:24:55.057Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "1f6a7c5aa317b2e20eb868bbf7851f1b743bdda7473dec69b90702b2d4756afc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:12.838Z",
+      "checked_at": "2026-12-07T22:24:56.058Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -38,7 +38,7 @@
       "hash": "4403f5012862b99d579a3f8666639d8d32e1497b09941566d3c726a6df9986ce",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:13.839Z",
+      "checked_at": "2026-12-07T22:24:57.057Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "248fbaa3f740069aa91effdb31eaa80e14cd708fb3ec64e000afe447cb19ff99",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:14.839Z",
+      "checked_at": "2026-12-07T22:24:58.058Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "e13c0c348a5517c7a3a7b52490f21d0d60ec7aa5dff6ffc594905b8e53baa5be",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:15.840Z",
+      "checked_at": "2026-12-07T22:24:59.058Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "d4df2176fe386c9d133a1f0bb608de79c5b04a7b675888d9d4b485fe0b029273",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:16.840Z",
+      "checked_at": "2026-12-07T22:25:00.059Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -70,17 +70,22 @@
       "hash": "b44d875316d30ff072e59c98735942031e2fc504760ad8d781e27974786027b4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:17.841Z",
+      "checked_at": "2026-12-07T22:25:01.059Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "8584a9905b9b7fedb2ac0d849f1d423507106268ab4d5317b3e72c0a0baff978",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

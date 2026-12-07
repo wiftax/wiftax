@@ -1,12 +1,12 @@
 {
   "card": "nightfall-dlp",
-  "updated_at": "2026-11-30T22:04:34.569Z",
+  "updated_at": "2026-12-07T22:34:31.584Z",
   "urls": {
     "https://help.nightfall.ai/developer-api/introduction/authentication_security": {
       "hash": "6ef299c2f5ad1ca86d77e399ab61bdea4a37f3fa6c3855a5ba55dc6718c2c970",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:13.847Z",
+      "checked_at": "2026-12-07T22:26:58.565Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,31 +14,31 @@
       "hash": "3e72e1772e74d8ebaf00c59ea5453d76334b7badb91e9a5e0f8caad68fff8c18",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:14.847Z",
+      "checked_at": "2026-12-07T22:26:59.565Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://help.nightfall.ai/data-exfiltration-prevention/exfiltration_endpoint/install-nightfall-ai-agent-for-windows-os/nightfall-windows-agent-deployment-msi": {
-      "hash": "3b15acaa9e16fa7088f006d475411eb0c4109bea727c07b350a5b98037337336",
+      "hash": "9f45b8b2cb18094ab1544a098cc8f001cec15a8ac76d774f83cb6bbdb9884389",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:15.848Z",
+      "checked_at": "2026-12-07T22:27:00.565Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.nightfall.ai/data-exfiltration-prevention/exfiltration_endpoint/policies/advanced_settings/automated_action/session-replay-and-bring-your-own-bucket": {
-      "hash": "aa13db19e3e5a73049ad47e13c2cf8febbe258708c0861334f0767591f3bbd37",
+      "hash": "331f73cefc4e0de2293735939ca4973c9d2bf99616a5832b8a0506ad0f31e9ba",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:16.849Z",
-      "quotes_found": 3,
+      "checked_at": "2026-12-07T22:27:01.565Z",
+      "quotes_found": 1,
       "quotes_total": 3
     },
     "https://help.nightfall.ai/nightfall_integrations/saas-apps-authorization-authentication-and-best-practices": {
-      "hash": "285ef0393e7f6387d71d34fff1fa9fa1554dacf93ee2975d00a068edc8d73f15",
+      "hash": "06f91888729c3120427d9d3de064c0b52a21f1c626a2581e026a08dadadd7d17",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:17.848Z",
+      "checked_at": "2026-12-07T22:27:02.566Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -46,7 +46,7 @@
       "hash": "b13042270e0e2bf6de3fa1c65a819e042db52fd627290919d850c594cd884605",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:18.848Z",
+      "checked_at": "2026-12-07T22:27:03.566Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,22 +54,23 @@
       "hash": "316fd64370523a8ec306a35880d1f3537730c2cd26da613f375375857640e0f9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:19.849Z",
+      "checked_at": "2026-12-07T22:27:04.567Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "b8f840684702245c3b6240fb2141ccd8089b0a5b8c3cf9b997b62988161c7d42",
-    "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "fingerprint": "e436b987ad95eea2b022bf1caad9bdeeab1dfeecebf80ee73183df392b490f52",
+    "outcome": "refresh",
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/101"
   }
 }

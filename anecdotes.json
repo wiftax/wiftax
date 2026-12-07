@@ -1,20 +1,20 @@
 {
   "card": "anecdotes",
-  "updated_at": "2026-11-30T22:04:28.719Z",
+  "updated_at": "2026-12-07T22:34:24.400Z",
   "urls": {
     "https://help.anecdotes.ai/api/identity/token-exchange.md": {
-      "hash": "d37574f1d0e00c1997552325110ac428855f748268c4a9a36425268a6819f383",
+      "hash": "ad31a0bc4c9e284fdb4cbad31e1d0cc565f26c0b4a19fbe8a41e327b7dc884a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:49.574Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-07T22:18:24.953Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://help.anecdotes.ai/api/getting-started.md": {
       "hash": "cc94523dda27c8492e51d2d67de7323e7e526f28e943a118d09ac1cfc4da7f7d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:50.575Z",
+      "checked_at": "2026-12-07T22:18:25.954Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "100adb3bbded391a3d6496c46ed1276f9755f4686fd88408e3ec5a05dfdeeb50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:51.624Z",
+      "checked_at": "2026-12-07T22:18:26.954Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "33ef14f6bb57abb7bec516ddcb9f75987e9cb66d3062322d69269472dc862bfe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:52.626Z",
+      "checked_at": "2026-12-07T22:18:27.954Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "31fa8353218e457d71ddbf8b212667b734c99f6f9d843d24e847fa33e5df590b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:53.626Z",
+      "checked_at": "2026-12-07T22:18:28.954Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,41 +46,47 @@
       "hash": "085c0f5145128372b31d20589b46f900de8a71679d43ae21ee07c953a8562da4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:54.626Z",
+      "checked_at": "2026-12-07T22:18:29.954Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.anecdotes.ai/plugins/developer-tools/github-plugin.md": {
-      "hash": "4172b8179a471bef169b2dec44251a44a237343eb154c36422bf7c3422704cd5",
+      "hash": "80e3c1f3e4f1b953f05e572138cf674f8c1173a6f8014cf9d35b7ea722990145",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:55.627Z",
+      "checked_at": "2026-12-07T22:18:30.955Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.anecdotes.ai/api/identity/api-keys.md": {
-      "hash": "7b2b074301239237e15e60fb6bf938e076f665221c2d079063f90884f4165a37",
+      "hash": "22fe5c376e210e5755cc650d6199af149698a83db711e06e99f0e84b2e320782",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:56.627Z",
-      "quotes_found": 4,
+      "checked_at": "2026-12-07T22:18:31.956Z",
+      "quotes_found": 0,
       "quotes_total": 4
     },
     "https://help.anecdotes.ai/technical-setup/api/create-an-api-token.md": {
       "hash": "01ba6836386a0729ebe593f3891fb7d765b7ebedca76075f830144ca41fb2ab2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:57.627Z",
+      "checked_at": "2026-12-07T22:18:32.957Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "e382a9b7a49dac1585b8ed25f474804195b593ecad8d5794fab0f0568830e19c",
+    "outcome": "refresh",
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/101"
   }
 }

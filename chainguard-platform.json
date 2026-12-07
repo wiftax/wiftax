@@ -1,12 +1,12 @@
 {
   "card": "chainguard-platform",
-  "updated_at": "2026-11-30T22:04:28.905Z",
+  "updated_at": "2026-12-07T22:34:24.635Z",
   "urls": {
     "https://edu.chainguard.dev/platform/administration/assumable-ids/assumable-ids.md": {
-      "hash": "c4cc24e3a9520259711cbd3e7b111a1db094ddb254ada4c73e56bff72387deb4",
+      "hash": "39862690307d4f12b5cfa23afd9a0dc8c97e53f777b08830538c363fdf98ae9d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:23.071Z",
+      "checked_at": "2026-12-07T22:19:59.271Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "1fc8d8b99901ce70421a938ae50621d203d2d88f8fa55e8f8dfb6ed9e8d4ef74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:23.678Z",
+      "checked_at": "2026-12-07T22:19:59.727Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,31 +22,31 @@
       "hash": "9538830d1a4818be7fb2a95e32c9b7b4a80fd14d7019141368beca0be23a4c11",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:24.070Z",
+      "checked_at": "2026-12-07T22:20:00.344Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://edu.chainguard.dev/platform/administration/assumable-ids/identity-examples/aws-identity-oidc.md": {
-      "hash": "6cdc7dcf9536a2952367e6f1d6f1caa2ce955edc4f78dd7822cb539d8cf15a47",
+      "hash": "3b41fc329170d3e2a65a5baf1496bd36b11943e0401dc0781db3f331d497fd5f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:25.081Z",
+      "checked_at": "2026-12-07T22:20:01.344Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/platform/administration/assumable-ids/identity-examples/kubernetes-identity.md": {
-      "hash": "177e3462129eda69abe6ad9353c6e45087a36971a28a72b758d0f2de77e39439",
+      "hash": "9f5fe322ac348d37be5073481a04eef1b5f231e5e625f3522d978f879ca9e79e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:26.081Z",
+      "checked_at": "2026-12-07T22:20:02.345Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/api-v1.json": {
-      "hash": "66bb8dd32a3afc8578bd057561dd4e35bf45162d942fd8417bfd8c53b86ca6fd",
+      "hash": "0badb9bd283f5e30c84f1015021ee34d85f68b6504439555c0089ffe4d6a4dae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:27.080Z",
+      "checked_at": "2026-12-07T22:20:03.345Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -54,23 +54,23 @@
       "hash": "9ee0ad832bbabd99978fbd39cf77213b724474d3be3ec818aafc7a98445c746b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:28.081Z",
+      "checked_at": "2026-12-07T22:20:04.345Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/platform/administration/cloudevents/events-example.md": {
-      "hash": "7c5fee858d8e3419be2c2a5626013261b2186ccf54dd87349a900cb3f8aa927f",
+      "hash": "cc76c307f582bff703286eb1c28227d89f8c7674f6c192900f9163b20a5fab5d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:29.080Z",
+      "checked_at": "2026-12-07T22:20:05.345Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://edu.chainguard.dev/platform/administration/cloudevents/image-copy-gcr.md": {
-      "hash": "03dfdce06acdded1f080a449d3fb53c0f9f124c1ef2c2c1aee0c2affa637d105",
+      "hash": "3b4ef3b37825eff67eb3f6bff261b39fe14ee5c8cfc6e50558e1dbf78f2dd024",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:30.080Z",
+      "checked_at": "2026-12-07T22:20:06.346Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "b2d66ae23a45ea04000c456dbb768c82cc46bdb0c3b03801438b1ef78477ca20",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:31.081Z",
+      "checked_at": "2026-12-07T22:20:07.346Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -86,46 +86,46 @@
       "hash": "d97d81341969d271e045adbed507a09ff7edea5aed3943a671588873c0244349",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:32.082Z",
+      "checked_at": "2026-12-07T22:20:08.346Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/platform/chainctl/chainctl-docs/chainctl_iam_account-associations_set_aws.md": {
-      "hash": "a4ec7a8c45e0281a59be8db93648c43eef183ee52a243f8dcbcba6489e8548ef",
+      "hash": "0f374323bbf2b19e202c0afea08abf2846304bfe648b63d9d5192108cebbd5dc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:33.083Z",
+      "checked_at": "2026-12-07T22:20:09.346Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/platform/chainctl/chainctl-docs/chainctl_auth_pull-token_create.md": {
-      "hash": "5058578785914c0217788a962a89ff055cac195af7f94226503f19b38253a20d",
+      "hash": "6ed5bb6c715ff3b31d235062d7f73c0e59c2c7ad0634158a6af3ae9d9b8d1577",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:34.083Z",
+      "checked_at": "2026-12-07T22:20:10.347Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://edu.chainguard.dev/platform/administration/iam-organizations/roles-role-bindings/roles-role-bindings.md": {
-      "hash": "68f51312cee4ee3de0126404211a88a48fe4a89d34b59e3f27366969d8ce9e08",
+      "hash": "9d7fabbd071147b7d946a5cbe8e9c4b1e44cf96c0c19abccd121698a1786d4ce",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:35.083Z",
+      "checked_at": "2026-12-07T22:20:11.348Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "28b4af82ecd4a5f087035aa8effbec5be38602f4c09c6fcbce74171de59c32bc",
+    "fingerprint": "25201e83579015d1127d9ba8dbc483a536b6adb96e518c176121a19c887357de",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

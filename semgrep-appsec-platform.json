@@ -1,12 +1,12 @@
 {
   "card": "semgrep-appsec-platform",
-  "updated_at": "2026-11-30T22:04:35.431Z",
+  "updated_at": "2026-12-07T22:34:32.547Z",
   "urls": {
     "https://docs.semgrep.dev/deployment/tokens.md": {
       "hash": "b2a857f53a54a2c51b3212f1118ba75e4b38e9ddec9482172ac94acbfafdbec6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:07.312Z",
+      "checked_at": "2026-12-07T22:29:57.184Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
@@ -14,7 +14,7 @@
       "hash": "437bb2b257c3d88b70bbaa17082579ab0fb5d4b0e324b1887c530e6b7d290205",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:08.016Z",
+      "checked_at": "2026-12-07T22:29:57.668Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "27f71ec3fe99703419dade210331f17b27b9e1654eafdbf26e789fabe0550681",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:08.312Z",
+      "checked_at": "2026-12-07T22:29:58.185Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "4155fc847b0b9dc6e101b3adcb9d533a54de6ffc7bca0d8317bcb3c7146ea122",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:09.311Z",
+      "checked_at": "2026-12-07T22:29:59.185Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "89d89242fc277529371746074847ca4b33715e05303ba2386870b4f32734f285",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:10.312Z",
+      "checked_at": "2026-12-07T22:30:00.186Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,15 +46,15 @@
       "hash": "cdaa1044bb5ba17574bee19bff4be9a50493d96858ce1e46a4a2b37db062bfbd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:09.016Z",
+      "checked_at": "2026-12-07T22:29:58.669Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/deployment/sso.md": {
-      "hash": "3ecdbb3d076c3cc79fcce8666c210f35a3116c16e2aff19ec43b391db2fc580c",
+      "hash": "0300d4e0dde33faa4bf0b721b1c7d01f3272fa88a663d8d65e001fe9901fa378",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:11.312Z",
+      "checked_at": "2026-12-07T22:30:01.187Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "f524a598f2cfe661fbcac5c45b13156b5a345797d11f1efbfba4664718ca8124",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:12.313Z",
+      "checked_at": "2026-12-07T22:30:02.188Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -70,7 +70,7 @@
       "hash": "e417e6edcd1fcd5271510b3eee9f36cd7f02f41bb4954a8b0978e4e802b5e36e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:13.313Z",
+      "checked_at": "2026-12-07T22:30:03.187Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "521febd8fab4d0615d0671f47cae6cf48e6cdfcbd4ce30e30973f0d40c78985d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:14.314Z",
+      "checked_at": "2026-12-07T22:30:04.188Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "75f47774106f6b342903efb388e218e7f049a59d8e7ac1c88f813559799b9419",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:15.314Z",
+      "checked_at": "2026-12-07T22:30:05.188Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "02b1cc955cb67db9e7f20311420d1cbdaded5df9a0ed2dfc5417b8a3ade38834",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:16.314Z",
+      "checked_at": "2026-12-07T22:30:06.188Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "11afd5938b179c67316beb03be33a374a503d616785e13963bb300586a67d5e5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:17.315Z",
+      "checked_at": "2026-12-07T22:30:07.187Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,15 +110,15 @@
       "hash": "86bc0260cd9747d9a53aade75defd148c5425e40841da8ff18e1859c395a4f61",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:18.315Z",
+      "checked_at": "2026-12-07T22:30:08.188Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/public_v2.openapi.yaml": {
-      "hash": "4f867efed47f2fab0f7802a53b1bbc230ff8181e1ff1077c35ee572c6f6efc4e",
+      "hash": "6843a00387149e6014c716bd0b229f65aa5cd689ac44da7a8026bdfe65f48200",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:19.316Z",
+      "checked_at": "2026-12-07T22:30:09.188Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -126,15 +126,15 @@
       "hash": "b99847046213bef9b8cb5a1dfaba0802fdcaf3db982ce68b19df7bd16f8095de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:20.316Z",
+      "checked_at": "2026-12-07T22:30:10.189Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/semgrep-appsec-platform/wiz.md": {
-      "hash": "7dd010aa1cd6c967c69836f8eb34f97f8855cc67bfb01a3ca47bf942c571a36e",
+      "hash": "a11b5e6fe8429ac644dc0b2360b2bf8c725e621aed4b24d52dc12599ba777811",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:21.316Z",
+      "checked_at": "2026-12-07T22:30:11.189Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,22 +142,22 @@
       "hash": "631953ff763224524ea2af087db7f5aeb11cf599e18622d085b8776ede5de955",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:22.316Z",
+      "checked_at": "2026-12-07T22:30:12.189Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "c9d71c951e53a6bf2ec03f4ae861f08d932f7ad446554ae004ebb8ff97261a04",
+    "fingerprint": "ae244e4e6b3c1a81584d9c1d1bd698bac4e237d7010f87b3f50b9d45a6cad292",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

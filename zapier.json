@@ -1,12 +1,12 @@
 {
   "card": "zapier",
-  "updated_at": "2026-11-30T22:04:42.509Z",
+  "updated_at": "2026-12-07T22:34:40.960Z",
   "urls": {
     "https://docs.zapier.com/sdk/deploy.md": {
       "hash": "3e5240e9ca8f626f45e175123f87553b642a08c9f95deb50772718ab46bd9c51",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:56.636Z",
+      "checked_at": "2026-12-07T22:33:52.368Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "0a4bef27f5ef3a2fc7f396c5dc44eb0f48792fb96ec345f885ba2fd563a3da30",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:57.636Z",
+      "checked_at": "2026-12-07T22:33:53.368Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,23 +22,23 @@
       "hash": "637e4c879ff030145366d37a24d5bd601580b738ab98c91fcdf8fd66ce6ed8a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:58.636Z",
+      "checked_at": "2026-12-07T22:33:54.368Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.zapier.com/api-reference/overview.md": {
-      "hash": "81cd189609e9d844be2b8d56c0e6c7011bec6c1406ff2e54bce1b48deee1ba88",
+      "hash": "b41d9d514ca2fab52d3d8e716061b081f0e84ea0299167cd13e233e2fc421565",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:59.636Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-07T22:33:55.369Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.zapier.com/mcp/overview/how-connections-work.md": {
       "hash": "f64ba6e7291276f4fb6c08483ed2cc3af73b29787363d090e5e0cee673325f3b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:00.637Z",
+      "checked_at": "2026-12-07T22:33:56.369Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,41 +46,47 @@
       "hash": "58bee7e6b3ea2287b7d2ac374b6c8194d55521c7c4e881cebc9925f4ea3eaf0d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:01.637Z",
+      "checked_at": "2026-12-07T22:33:57.369Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.zapier.com/integrations/build/auth.md": {
-      "hash": "bf78e95782821b18d9435adfa367a4657b051e372427241577e2fcb2bc9f5ac1",
+      "hash": "8fe21044ffc06c47a6f9fd036e4f8f699c38bf380189ed420d76e2ea23c572a7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:02.638Z",
+      "checked_at": "2026-12-07T22:33:58.368Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://help.zapier.com/hc/en-us/articles/8495975749005": {
-      "hash": "b6247d6c6ba9c14f9686c79930dbec0ea3d0488307e49dedf02df88556204646",
+      "hash": "8a0abe2ec10e26a7298ad3f5254adc922a4c4d72bc6aa39595d312877ce13561",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:58.667Z",
+      "checked_at": "2026-12-07T22:33:53.664Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.zapier.com/sdk/reference.md": {
-      "hash": "e43991ed5767f25e88e0bcf106d67971999c3e3664da8f58047988fd7f367054",
+      "hash": "0cfbe83b755cfe99f643992a2f7acd1b117f9ebfa88ca810696b3933ff8cde62",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:03.638Z",
+      "checked_at": "2026-12-07T22:33:59.368Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "84d038b91710ccd7a977126cef75c68d04e3ac013969368d520e2610e4c7a906",
+    "outcome": "refresh",
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/101"
   }
 }

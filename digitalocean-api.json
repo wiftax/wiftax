@@ -1,140 +1,140 @@
 {
   "card": "digitalocean-api",
-  "updated_at": "2026-11-30T22:04:30.332Z",
+  "updated_at": "2026-12-07T22:34:26.384Z",
   "urls": {
     "https://docs.digitalocean.com/reference/api/create-personal-access-token/": {
-      "hash": "ea0b69b5b7e9109dcd0843460d9128d82475e39449344385e112299772c0e334",
+      "hash": "73fa0823566f353326e7fe8a0007cd46ce090c4b3788167368c932fc1bd39b8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:47.838Z",
+      "checked_at": "2026-12-07T22:22:24.885Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.digitalocean.com/products/app-platform/how-to/create-apps/index.html.md": {
-      "hash": "9603a53f479ab7e26ba4e9ece1bf8a8992aff203ffd7cd9b2418e5f5a5ffea38",
+      "hash": "540d9a6224874d87ca8e6b73b8bfecd7af24c2e224090d92828a010bbeaba808",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:48.839Z",
+      "checked_at": "2026-12-07T22:22:25.886Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.digitalocean.com/products/container-registry/how-to/use-registry-docker-kubernetes/index.html.md": {
-      "hash": "740be8eb1786e3d36f98b9d95709aadd5729931c4c08f942f1322e620acfa893",
+      "hash": "5984877861171c067a3caf1f89d9599fd425d552fb2f317b5f1f60c82d48ee1d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:49.839Z",
+      "checked_at": "2026-12-07T22:22:26.886Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/products/spaces/how-to/manage-access/": {
-      "hash": "d60f4ecd2dc4e26c9350658449e7434f422fcf786af4e57dee3f64f85e85081e",
+      "hash": "d4bad7c042530b98829fe5c6435ecd43440ca2218f24e055a549f6d066127cf9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:50.839Z",
+      "checked_at": "2026-12-07T22:22:27.886Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.digitalocean.com/products/kubernetes/how-to/configure-single-sign-on-for-clusters/index.html.md": {
-      "hash": "9d749b06648bde2ebc94668f6dd20fb0fb972ee2bf3f39322debd316b3c1750b",
+      "hash": "b46127c5343faab4f26ad534531a94f1011cce477c3ae49b465ff479d3a30b3e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:51.839Z",
+      "checked_at": "2026-12-07T22:22:28.886Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/reference/api/oauth/index.html.md": {
-      "hash": "0ba942e02e1ee5664be3d523e9845a79fb61d368655df40fdb1e643ceaf67831",
+      "hash": "a3120b4f8170cd4303b455a437d480e53135599bb81360d86330b1010cae56eb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:52.839Z",
+      "checked_at": "2026-12-07T22:22:29.886Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://digitalocean.com/blog/oauth-app-workload-identity-droplets": {
-      "hash": "cbd11d4e0fb356d6ce5dd37c06e7ff01b7f1ce0be28ae80fb190f1ddb1d12694",
+      "hash": "4610c6d1e910e8417bfdb17c156486b39485c8d2eee4716032e3b53282fb3b17",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:50.748Z",
+      "checked_at": "2026-12-07T22:22:27.642Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/products/knowledge-bases/how-to/manage-data-sources/index.html.md": {
-      "hash": "f492a76f19648019b9eeb694b284f5c31cd81eba0a82210c50de1386a65019ab",
+      "hash": "d878d9865e942cbdb59ecffe1cd0ece015f56b8069428f4aede50cf9426bcfd9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:53.855Z",
+      "checked_at": "2026-12-07T22:22:30.886Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.digitalocean.com/products/app-platform/how-to/deploy-from-container-images/index.html.md": {
-      "hash": "a7b7583d0546124b7ede1be5a17e37dde4388386798450d0eaf5f07b211c3038",
+      "hash": "ca21efd564c7dd522a6bde742a54a426d76dba2e77ab2d40a03511da20afc91b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:54.856Z",
+      "checked_at": "2026-12-07T22:22:31.885Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.digitalocean.com/products/custom-images/how-to/upload/index.html.md": {
-      "hash": "cdebeebbdb68b978a35fdf87a12d2a0a4f75184b3b53f2d9bb54082517ef772e",
+      "hash": "ad87e3a371daf27a2313871ec48963fae18c5fc5fa772a3771945baa005ec2c6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:55.855Z",
+      "checked_at": "2026-12-07T22:22:32.886Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.digitalocean.com/reference/doctl/reference/registry/login/index.html.md": {
-      "hash": "eca15972e7a3189bf6898d77fcce31bbbd8b0baf8af7a61347c1a33e825a6f99",
+      "hash": "70f8ce6ad6f43975f667178a8ccc1f49a8d90228ddc6ef37f6764fc119ee1625",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:56.856Z",
+      "checked_at": "2026-12-07T22:22:33.886Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/reference/api/reference/index.html.md": {
-      "hash": "b0cf7fe3cef8a92a7a2918de1b8098ec9c74ffbf4d0b7dc2b5e02e0a25003e78",
+      "hash": "64d40f8950aaa040bc7b293bf9a5ea1e2ce302108853e0e7fd799cb16eb0518e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:57.858Z",
+      "checked_at": "2026-12-07T22:22:34.886Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.digitalocean.com/reference/api/reference/spaces-keys/index.html.md": {
-      "hash": "dd333e54829fd8699bf6e0787bc9efa08fcec3f405a071c34c0250a6606f6745",
+      "hash": "37c0cdcf68ac0df691663718c24dee3426429ec622e1f46b6a53140bd4a9927d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:58.858Z",
+      "checked_at": "2026-12-07T22:22:35.886Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/reference/api/scopes/index.html.md": {
-      "hash": "28764834cd16e96d958350ef6c5842c2d9b21bf32b015bba00e47475ed699bd1",
+      "hash": "79d79e941a60717bc075daa10e314223c303e1ecd2d69839670b41409c959589",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:59.858Z",
+      "checked_at": "2026-12-07T22:22:36.886Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/reference/api/create-personal-access-token/index.html.md": {
-      "hash": "ea0b69b5b7e9109dcd0843460d9128d82475e39449344385e112299772c0e334",
+      "hash": "73fa0823566f353326e7fe8a0007cd46ce090c4b3788167368c932fc1bd39b8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:00.858Z",
+      "checked_at": "2026-12-07T22:22:37.886Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 3,
       "quotes_total": 3
     }
   },
   "last_assessment": {
-    "fingerprint": "acd2d2edef70303d35c931cbc83af16093e0ccc0544ccc657882aebf7c6360e7",
+    "fingerprint": "86575b8edf3a7f18c6f31ec60a9bb9e5c3c4a0529f3c920e88ea068965d791c4",
     "outcome": "refresh",
-    "at": "2026-11-30T21:48:17.037Z",
-    "url": "https://github.com/wiftax/wiftax/pull/94"
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/101"
   }
 }

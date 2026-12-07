@@ -1,12 +1,12 @@
 {
   "card": "c1-identity-platform",
-  "updated_at": "2026-11-30T22:04:28.888Z",
+  "updated_at": "2026-12-07T22:34:24.615Z",
   "urls": {
     "https://www.c1.ai/docs/product/admin/service-principals/workload-federation": {
       "hash": "4a1e7aa434ffb298a612eaf4dbef190913fba4693d037c7647a1c83ecfc0f2d6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:12.853Z",
+      "checked_at": "2026-12-07T22:19:49.079Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,15 +14,15 @@
       "hash": "5e44d61baaac1da1cb930cad55006bcd74b84f0c77e1b6263ab817563ffdad68",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:13.853Z",
+      "checked_at": "2026-12-07T22:19:50.078Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/api-reference/workload-federation/create-provider": {
-      "hash": "ad2af8dcbaa6ee88a1b78381e6db65fe893c05296c2105514ec993d6500a79ed",
+      "hash": "417438cd75cde633b437afa5fc907f3b45e793640c46070461c5514e691ad4f1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:14.854Z",
+      "checked_at": "2026-12-07T22:19:51.079Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,15 +30,15 @@
       "hash": "ff8bc7738c9f3a4e4a4169870b96941f25c51257b57cb204f7a359bffe77fc71",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:15.855Z",
+      "checked_at": "2026-12-07T22:19:52.079Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://www.c1.ai/docs/developer/api": {
-      "hash": "8d1dd77f233a11bfd2a511a9dffbdd1d1c0ba82fa73003e5ccfbeb0bce593d05",
+      "hash": "dea1213da2b9a4318515c904d3e5d3322c0ef39bb257bb5911cae69dc85f6fff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:16.856Z",
+      "checked_at": "2026-12-07T22:19:53.079Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -46,7 +46,7 @@
       "hash": "5080d334e79dcfa26e1b0d43413220e58a38fc2c35a6c039a018dc8e723f5e92",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:17.856Z",
+      "checked_at": "2026-12-07T22:19:54.080Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "03d6feadcd7dc4536eb23758d3b31fcc0a6382e70d7fe369a435b9836c0d8412",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:18.857Z",
+      "checked_at": "2026-12-07T22:19:55.080Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,15 +62,15 @@
       "hash": "65c84722c46e1f34778e57f60f75c14812770b8865aa1584c629d2af5882a7aa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:19.858Z",
+      "checked_at": "2026-12-07T22:19:56.080Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/baton/salesforce": {
-      "hash": "e60f10220460e357276d59551957307a29613b8e0b00e711aba2c475a4f307af",
+      "hash": "2ba9f8b8c27a3759dd22328b4a79a7de71f02ac0629dee3ec8e392f3660fc041",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:20.858Z",
+      "checked_at": "2026-12-07T22:19:57.081Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "bbd3733c66483917aa2ee867dd3d9fa4ef3b10d85adf67f73b767b55a429c06b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:21.858Z",
+      "checked_at": "2026-12-07T22:19:58.081Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "6221394a35cea1765faca0d8c2a6a12cdac173c89625a1cc926c205adf228eee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:22.858Z",
+      "checked_at": "2026-12-07T22:19:59.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "0c7e3ae60248759953e16c1dc877257aab8b19c4cda8445c217cbf952ac25268",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:23.859Z",
+      "checked_at": "2026-12-07T22:20:00.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "51aae66fbe8c46d028fc35710e3c54b2dbc4b21c5c008c3c89569e5a35dccfdc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:24.860Z",
+      "checked_at": "2026-12-07T22:20:01.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "e1d380e589da3b5220299c90f3d32b61a5e502f3cc2191e1e481379e2f7561c2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:25.860Z",
+      "checked_at": "2026-12-07T22:20:02.083Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,23 +118,23 @@
       "hash": "3fed40284f9797a96349ea65886510ca1da01763ec17da4dfd40b05b444f83b5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:26.860Z",
+      "checked_at": "2026-12-07T22:20:03.083Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/api-reference/service-principal/create-credential": {
-      "hash": "b18b141fd69fbc4f0b2d48f625ff28649f3a0be58f5a52ff7e63875f714a540e",
+      "hash": "ebd74935b25783160601167c830c63e5b937d0d05f1f5e728e306fbcfc3de7ab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:27.861Z",
+      "checked_at": "2026-12-07T22:20:04.084Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://www.c1.ai/docs/api-reference/service-principal/revoke-credential": {
-      "hash": "2341daac6ef00a713caee51736ae99ee46e842c9f801fb1e708fa1f63c5c4b2f",
+      "hash": "41aa4d9a5e69fde73d12c5814b35f4897d6041b5f4366d33fbf23ad5b3b9f00e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:28.862Z",
+      "checked_at": "2026-12-07T22:20:05.084Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,22 +142,22 @@
       "hash": "ed06ede260a5165d112a6f697a246505c682acfdaf7bf057714897c676e38f05",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:29.863Z",
+      "checked_at": "2026-12-07T22:20:06.085Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "dc7513bf1684bcecdf540779a8e0d13e3b9c4f0ef3e429d22da8f957594c53f3",
+    "fingerprint": "568758e625f14bd9a6573eba8cd9340c34728be64b56d81c22dda2d2a693b198",
     "outcome": "no_change",
-    "at": "2026-11-30T21:48:17.037Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

@@ -1,20 +1,20 @@
 {
   "card": "coreweave-cks",
-  "updated_at": "2026-11-30T22:04:29.229Z",
+  "updated_at": "2026-12-07T22:34:25.035Z",
   "urls": {
     "https://docs.coreweave.com/docs/products/cks/reference/cks-api": {
       "hash": "62b554897f16227d9d39eb2421424ae4f2dd318ac6e7f1d537ca5c966f6cc3ef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:09.015Z",
+      "checked_at": "2026-12-07T22:20:44.669Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.coreweave.com/docs/products/cks/clusters/create": {
-      "hash": "cc9e890147ba113fba7961376849c2c75ddda9c980c79e928a57986975deb99f",
+      "hash": "7c421b1e71d0478216a75a99eadee6ef301238d3898caee0410fc2fdacdf14e6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:12.016Z",
+      "checked_at": "2026-12-07T22:20:47.669Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "04ec41333a0482cc211d2b9f8f7a849732551b815447afa24aed05272c9edde6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:13.016Z",
+      "checked_at": "2026-12-07T22:20:48.670Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "8aa585bf6527c1439235f7c94d10c6005e674fb56e3e10e69f835f96bb860e8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:08.014Z",
+      "checked_at": "2026-12-07T22:20:43.670Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "0515f4185c54da6abdb1e803e29f36a45b08e4066251f84def7c5f94865e2942",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:14.016Z",
+      "checked_at": "2026-12-07T22:20:49.670Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -46,7 +46,7 @@
       "hash": "45746f814f9f22c7bce732d580d9060bc8b1a3b61784184e426dd7a16db352fc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:15.016Z",
+      "checked_at": "2026-12-07T22:20:50.670Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "1cf47034242bc81897dfc59da2ad9fe733a15235b43d7714dbf679c58119394a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:10.015Z",
+      "checked_at": "2026-12-07T22:20:45.669Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "41b61c918e2847fd39e41fa5184310d21e88c27ff59ce33ee7aadb40fd6acc6a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:07.013Z",
+      "checked_at": "2026-12-07T22:20:42.670Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,22 +70,22 @@
       "hash": "3de006a4e50652c90e8642a0217c7cb5bd4d1e18b45e12a539aafb71988bde2d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:11.015Z",
+      "checked_at": "2026-12-07T22:20:46.670Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "dd44d19d368cf073ea00a63b85bf19c12b56d8dcaf6ad3051262b6dd62b0fba9",
+    "fingerprint": "70696f6f5f72a6f9750463151a8abeeeefbe331e03a7ca3b011d9c0be3ebc0d8",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

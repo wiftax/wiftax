@@ -1,12 +1,12 @@
 {
   "card": "zoom-api",
-  "updated_at": "2026-11-30T22:04:43.396Z",
+  "updated_at": "2026-12-07T22:34:41.927Z",
   "urls": {
     "https://developers.zoom.us/docs/internal-apps/s2s-oauth.md": {
       "hash": "2a6ec973d142327f8f7d958f05cdf419c51793548ffaa6475ec5c85f576ba6bb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:12.096Z",
+      "checked_at": "2026-12-07T22:34:07.531Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "ed956d8c1429b253b25eb149838fed4c3623c782f3d5aa34c6c9d02a7d920849",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:13.202Z",
+      "checked_at": "2026-12-07T22:34:08.532Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "fc6df622fb2da2bad7cbaa8a1a53127d42e935de121a5e508513b96efc0e732d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:14.202Z",
+      "checked_at": "2026-12-07T22:34:09.551Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "c26704797fa521e638123c7c7d99b9acc42e0f8675cb14654694834af99faa6e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:15.203Z",
+      "checked_at": "2026-12-07T22:34:10.551Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -38,7 +38,7 @@
       "hash": "526f99992d583e798785477e23efaa65642e466bf193d470fffd7a57601c3660",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:16.203Z",
+      "checked_at": "2026-12-07T22:34:11.552Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "57fc165ed2142d2ae0f7f7cd5968c3f0ada3afe66be415d98ecc99bda1716bed",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:17.203Z",
+      "checked_at": "2026-12-07T22:34:12.553Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -54,17 +54,22 @@
       "hash": "f964d83baf7b31691c56a3139246336a47b3646f47c3a44d4acb0cd9df4dafdc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:18.203Z",
+      "checked_at": "2026-12-07T22:34:13.625Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "695b4f88ec6ca1c201db268fe79a8290addf5b749b453e1280471f03c9e65ef6",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

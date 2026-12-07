@@ -1,28 +1,28 @@
 {
   "card": "coreweave-object-storage",
-  "updated_at": "2026-11-30T22:04:29.240Z",
+  "updated_at": "2026-12-07T22:34:25.049Z",
   "urls": {
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity-federation/configure-wif-for-object-storage": {
       "hash": "4dda358272df4e83f271f322de58f1116c16102a6e3fdf337ed5e6a8a1bbea74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:24.018Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-07T22:20:59.669Z",
+      "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/about": {
       "hash": "a9a15922cae2ce7d3a127e08c52cc3d2b4eceecd775fa87763354cfc2aeb2520",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:25.018Z",
-      "quotes_found": 0,
-      "quotes_total": 0
+      "checked_at": "2026-12-07T22:21:00.670Z",
+      "quotes_found": 1,
+      "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/about": {
       "hash": "09fa62a8b65fdef50facdd9f2f3341bd8ead601a514f1e292ea49a67f6af190d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:26.045Z",
+      "checked_at": "2026-12-07T22:21:01.670Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "7df093857d982c15e62c178a902b89d649b2601bdb1f2c8e79205a487299f887",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:27.046Z",
+      "checked_at": "2026-12-07T22:21:02.669Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "45746f814f9f22c7bce732d580d9060bc8b1a3b61784184e426dd7a16db352fc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:15.016Z",
+      "checked_at": "2026-12-07T22:20:50.670Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,31 +46,31 @@
       "hash": "654198150f01c742a02d02bccfa4c2e962760700bc47d3f45e0895625f67aa8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:28.047Z",
+      "checked_at": "2026-12-07T22:21:03.670Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.coreweave.com/llms.txt": {
-      "hash": "547f2a916fb7539d547c3a96175ea6ecc325ecd058566727edc3cbbe328e86ee",
+      "hash": "2d3448bf70965dbb6c8c018ee64952c1aa8cfa20e694a6e68e993ad2230e22dd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:29.046Z",
+      "checked_at": "2026-12-07T22:21:04.670Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "87fc7db1dda4edf964c63bf58cb3e67e0a6223e51c918d732b41d89a8e45f2d1",
+    "fingerprint": "dacd745621eca0473a740c211208bb83c831f7e7eb0615c0c28be79b75c4726c",
     "outcome": "refresh",
-    "at": "2026-11-30T21:48:17.037Z",
-    "url": "https://github.com/wiftax/wiftax/pull/94"
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/101"
   }
 }

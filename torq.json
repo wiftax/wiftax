@@ -1,20 +1,20 @@
 {
   "card": "torq",
-  "updated_at": "2026-11-30T22:04:42.379Z",
+  "updated_at": "2026-12-07T22:34:40.792Z",
   "urls": {
     "https://learn.torq.io/apidocs/authentication": {
-      "hash": "ecd3998666ef415f6241bd6df048ac83b96a9f4d70c9f165a79a8a78f6a7c536",
+      "hash": "8524bb4d4426dca0f99f6a6c66c200bc96bd47faa877663c660050e130dc198e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:17.993Z",
+      "checked_at": "2026-12-07T22:32:08.290Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://learn.torq.io/apidocs/overview.md": {
-      "hash": "6f64c1a05e8d65b36f08219d01c3c36f3cff54bc13c430bcc08aef4527405d45",
+      "hash": "9008bb3a5732c26f12f2539f7ff040a9fde1ca3cface7aa87f40127e8ca48e21",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:19.000Z",
+      "checked_at": "2026-12-07T22:32:09.429Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "4e251b7c0e3f09fc2c9f280c97e7c4bcdbea670d660269f612d056cb07282645",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:19.024Z",
+      "checked_at": "2026-12-07T22:32:09.527Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -30,7 +30,7 @@
       "hash": "8be55417900d697333a0e6ee94d4fb3dbffff885c31a44f06bf0ec810d40daa3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:20.023Z",
+      "checked_at": "2026-12-07T22:32:10.527Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -38,7 +38,7 @@
       "hash": "a674a2094a0ebeaf00467073fa131b64f686b44d332747ffd7978420c69b4dfd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:21.024Z",
+      "checked_at": "2026-12-07T22:32:11.528Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,7 +46,7 @@
       "hash": "711616693b5fd955d484f09332ad1a30262c623d56f8c990fa7694198c8fe9aa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:22.024Z",
+      "checked_at": "2026-12-07T22:32:12.528Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "148c0e657aa77397cf2b6ea9ccdc3d816c5c56ec88cc45208e0b16c67421a032",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:23.025Z",
+      "checked_at": "2026-12-07T22:32:13.529Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "a6f10d1c897552b4d8822dba3da4f5809b4dfa6cd1beba9fe995e176a0ddc85b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:24.024Z",
+      "checked_at": "2026-12-07T22:32:14.530Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "8f1351a4b8f5afad30adf3a074ae3d92c6a2d616629cc7d5ddadedcf448f4a3b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:25.024Z",
+      "checked_at": "2026-12-07T22:32:15.530Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "cc98e0902c841c3370483b7a2898374fc172e618b7643774bdc2720088f10753",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:26.025Z",
+      "checked_at": "2026-12-07T22:32:16.531Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "9b5c4796095510bf1fe4a68143554c392ae991f7c34a569d5e1f890f3f59a538",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:27.025Z",
+      "checked_at": "2026-12-07T22:32:17.530Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "6fa67943d2456f08ae3e9ded299b8f1baa6caada577425fc6231d35d9df4e45c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:28.026Z",
+      "checked_at": "2026-12-07T22:32:18.531Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "6d709c715f796f07bf2c91b23a612178a31bc9ee54226611358ed35930c1d039",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:29.027Z",
+      "checked_at": "2026-12-07T22:32:19.531Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "031e56adcef13cb1e7c38ee7bdcb3ab0ffc645caac6e8e6d02ccb7ed0ca0d017",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:30.026Z",
+      "checked_at": "2026-12-07T22:32:20.532Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,15 +118,15 @@
       "hash": "4ac9bdc9106a454a5b6d89c88c63ada8b98544df6d90e2e4d45b53c8ac481e19",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:31.027Z",
+      "checked_at": "2026-12-07T22:32:21.531Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://learn.torq.io/apidocs/list-api-keys.md": {
-      "hash": "5d4294cae9ef5db5f02357d11463cda1554ea69164ba5a38880ff8fff2615062",
+      "hash": "65a24c1f2de36a405687e172a214e56994ad8e1d75387d35052e9d70673b1062",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:25.022Z",
+      "checked_at": "2026-12-07T22:32:15.277Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -134,22 +134,22 @@
       "hash": "f948929631f7d33c39de473ae342406d22f2fdd786c47ac954d30877454b9f9a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:32.027Z",
+      "checked_at": "2026-12-07T22:32:22.532Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "1eb85999a2cd5403d25c396547b2647988f88094cef8c63a49387700dace5553",
+    "fingerprint": "ad00220b6636b3452316741f12f06c37643c2f8d371620519b7b9bd2792ca142",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

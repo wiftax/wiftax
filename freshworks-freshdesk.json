@@ -1,12 +1,12 @@
 {
   "card": "freshworks-freshdesk",
-  "updated_at": "2026-11-30T22:04:31.048Z",
+  "updated_at": "2026-12-07T22:34:27.251Z",
   "urls": {
     "https://developers.freshdesk.com/api/": {
       "hash": "4260cf4cfeb93a19a74a1bace0b362af634b0958bb25a93751d70ffbfac606f0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:40.080Z",
+      "checked_at": "2026-12-07T22:24:22.314Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "7388b9ca2409ff8f9ada024704725ce3d900bd44f5c8b4f683ca6504dbb57da9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:40.164Z",
+      "checked_at": "2026-12-07T22:24:23.350Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "eb37af1b73628f1fcb22e512f71b5a6f0acdae33d62127b6e59e069a4a83b8d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:41.077Z",
+      "checked_at": "2026-12-07T22:24:23.359Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "dceef23b5bbdacde88e87a0b2ea98f9076fe31ff2b039051af1a754c450a9fa8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:41.164Z",
+      "checked_at": "2026-12-07T22:24:26.090Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,17 +38,22 @@
       "hash": "6013f05cb3c4381cdb5600ca45b08819eaeec315dd0c47bdca4b436ba2be19db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:43.445Z",
+      "checked_at": "2026-12-07T22:24:27.095Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "b8c773917c47ead64487d5d473737c65527e24466598066bf950eea127bb599a",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

@@ -1,12 +1,12 @@
 {
   "card": "oracle-netsuite",
-  "updated_at": "2026-11-30T22:04:35.097Z",
+  "updated_at": "2026-12-07T22:34:32.122Z",
   "urls": {
     "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_162730264820.html": {
       "hash": "86f72bf6844196f01ca655a210229e12f880eac1c984106cf676a4ecaecf35ef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:49.445Z",
+      "checked_at": "2026-12-07T22:27:33.970Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "797e575272122a672dab57937df7a25d221d77cef730875efb20751245afc47a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:50.445Z",
+      "checked_at": "2026-12-07T22:27:34.971Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "f21e284081371e7d448f9dd23303f774ba84388e112383af94a993864e27a491",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:51.446Z",
+      "checked_at": "2026-12-07T22:27:35.971Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "613af8264c2ceb6c08c1bfd2d4df70db8903a2233dc88e53dc0b0dbe447981f0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:52.446Z",
+      "checked_at": "2026-12-07T22:27:36.971Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "b7db5882b8844e5d9646c3f8cdd014ffde16a4f2959b93216ebce1c372435dc9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:53.446Z",
+      "checked_at": "2026-12-07T22:27:37.971Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "0387b4715c7530ebba819c0f3e88ec97700d3b1bf855f9d81e2664b3d657b9a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:54.447Z",
+      "checked_at": "2026-12-07T22:27:38.970Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,7 +54,7 @@
       "hash": "a080443290fbd4a7b702db4668e3e46a5764bb8060266a0504b869a854ec4392",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:55.447Z",
+      "checked_at": "2026-12-07T22:27:39.971Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "65612327bd447a9a9fc2544ec99a3c3830ef1b58170e0ef1fee3228e0f4259f7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:56.448Z",
+      "checked_at": "2026-12-07T22:27:40.972Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "02edf5c17c58e006118caef0f51b2953f33132f40ecfc429bdd7d04bd693d790",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:57.449Z",
+      "checked_at": "2026-12-07T22:27:41.971Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,7 +78,7 @@
       "hash": "6b4808680ac66b4b8c47fdc6c7a95b31659d4fb8a5d67fefa625809d34dac929",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:58.450Z",
+      "checked_at": "2026-12-07T22:27:42.972Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -86,7 +86,7 @@
       "hash": "eeeb48fdf4259dbb13345e7dbc554d5bed9de63ba4f3a67d591452680c6357b6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:59.450Z",
+      "checked_at": "2026-12-07T22:27:43.973Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -94,17 +94,22 @@
       "hash": "6bdcd3851af1e0acba68b87fe25abc32dc3b08c9b3a178f9c3c30c539faafee2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:00.451Z",
+      "checked_at": "2026-12-07T22:27:44.972Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "9a5bc279244374bf97783a5d5f0bcafa6ab016103f656585204b9258e8cf0377",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

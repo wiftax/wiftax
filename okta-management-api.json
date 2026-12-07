@@ -1,12 +1,12 @@
 {
   "card": "okta-management-api",
-  "updated_at": "2026-11-30T22:04:34.688Z",
+  "updated_at": "2026-12-07T22:34:31.734Z",
   "urls": {
     "https://developer.okta.com/docs/guides/implement-oauth-for-okta-serviceapp/main/": {
       "hash": "9690434d0db060e74b155b4fce09f55404115bd1e31a9a92750c2e61aefa3b74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:30.750Z",
+      "checked_at": "2026-12-07T22:27:15.796Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -14,7 +14,7 @@
       "hash": "5872d658df6d3ed3f34aea92df21d816a5875757ae93debd7b647da046917db2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:31.750Z",
+      "checked_at": "2026-12-07T22:27:16.796Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "4d76282187864ab09934ba44d53e3217c9ecee8600a8a3723937390082f4d116",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:32.751Z",
+      "checked_at": "2026-12-07T22:27:17.796Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -30,7 +30,7 @@
       "hash": "2957206b4dc7c678d6789d33922afb7641638a76d9e318656d197a9bc9326597",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:33.751Z",
+      "checked_at": "2026-12-07T22:27:18.796Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "452f139200d98d964fa1eb174094cf63c1cd13132bb37fdc62075204868e60a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:34.752Z",
+      "checked_at": "2026-12-07T22:27:19.796Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "169adb451ce4e06009ac7071e0e552ac3dc6569022f3da31780ee9671db363ca",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:35.753Z",
+      "checked_at": "2026-12-07T22:27:20.797Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "46e6fe787b261ab267c2628f8c86abd576f2916325a3c54fa03b9523406c70a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:32.481Z",
+      "checked_at": "2026-12-07T22:27:17.534Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.okta.com/blog/product-innovation/opa-workload-identity-automation/": {
-      "hash": "9375bace36b0697867e03be11260500a29e52760da11e76041e1bf160462faa2",
+      "hash": "98c8f3a1f71010d2de2424e37726dbe7939ab24f6f8d2291f48b9d621d7c71eb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:31.832Z",
+      "checked_at": "2026-12-07T22:27:16.909Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "adf2fd29f6ee484f62951a3f33c26bca68f41b6fae97f24e32d2e4ea92a79416",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:32.592Z",
+      "checked_at": "2026-12-07T22:27:17.268Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "c458fa4be4a6c57a354e35a452f3da186af958fa6d0bca38923d0dfab3ac8490",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:33.593Z",
+      "checked_at": "2026-12-07T22:27:18.269Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "312d0eeee6ef58cc8bc71eaf2c4e4ab91f845cd3de3b7cf040492a6fdfdf5e15",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:34.593Z",
+      "checked_at": "2026-12-07T22:27:19.268Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "317ab47b79714a1ff72a9ee9c524418813ae0f632931ca25120afc85b29393fd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:35.594Z",
+      "checked_at": "2026-12-07T22:27:20.269Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "454f9a67b2d1b0b1507c0aa870a2fbcdcb1101cfbc70a348250bdf3dc1faade3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:36.594Z",
+      "checked_at": "2026-12-07T22:27:21.269Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "b18086eceb44cd082ea810c6a7206f1def31f58d91b53b21bdbebfc1d57bd86c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:37.595Z",
+      "checked_at": "2026-12-07T22:27:22.269Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -118,7 +118,7 @@
       "hash": "990b0fe1408d7101f5e67e85eac7b0c32cc03fd7e973521601ae08981eff2f55",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:33.806Z",
+      "checked_at": "2026-12-07T22:27:18.844Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "e9fa5d0131e5cd268401ecb087300856f1bfe03f4b4b0f98e416aa643a6a51fd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:38.595Z",
+      "checked_at": "2026-12-07T22:27:23.270Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,7 +134,7 @@
       "hash": "8b5607a2232313ca213abf36e38578d6e99db2ce3b10381780162912fff18028",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:34.115Z",
+      "checked_at": "2026-12-07T22:27:19.248Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,7 +142,7 @@
       "hash": "560be0cdd92e14161d885fb4d5c2f1c22944c495651a5ec015358e97707e159e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:39.597Z",
+      "checked_at": "2026-12-07T22:27:24.270Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,7 +150,7 @@
       "hash": "a39bdba00d7d8b250bf15aca2ec52ff40ff158ae3d71126ee761411a570c3bd1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:40.598Z",
+      "checked_at": "2026-12-07T22:27:25.271Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -158,23 +158,22 @@
       "hash": "ab2288c49956cc673b712d3c4561c5d01ff389c672d12b38b7f6cf348d08a948",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:34.829Z",
+      "checked_at": "2026-12-07T22:27:19.933Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "a0775195239d474c5a09c173c39afd6d0936962faa632e7aff5f17180c4338b5",
-    "outcome": "refresh",
-    "at": "2026-11-23T20:43:16.596Z",
-    "url": "https://github.com/wiftax/wiftax/pull/92"
+    "fingerprint": "ae00655b264abc2ebeae58ecab54a99b5916a6819616c187837dac5b36fffa58",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

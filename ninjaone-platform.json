@@ -1,12 +1,12 @@
 {
   "card": "ninjaone-platform",
-  "updated_at": "2026-11-30T22:04:34.574Z",
+  "updated_at": "2026-12-07T22:34:31.592Z",
   "urls": {
     "https://app.ninjarmm.com/apidocs-beta/articles/authorization/flows/client-credentials-flow.md": {
       "hash": "126132fee2466ae78935d4e2fd70c5e9f6587fbe0f354ec652a9f27710655f8c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:15.933Z",
+      "checked_at": "2026-12-07T22:27:00.911Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,47 +14,47 @@
       "hash": "c8b84a97254acefd3d7d39b29a4a2969f58ecc2b458d3370c814c6f38a491213",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:16.934Z",
+      "checked_at": "2026-12-07T22:27:01.911Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://www.ninjaone.com/docs/application-programming-interface-api/oauth-token-configuration/": {
-      "hash": "5effcdd9f0683c19ce7e3556a8523c8e5c9e17991f1309801cc5e0718d4c8c26",
+      "hash": "96939c731c4f686e5a5daa6a11494faa480cffd86c4f05434eeafe836f1c3fa5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:16.300Z",
+      "checked_at": "2026-12-07T22:27:01.087Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://www.ninjaone.com/docs/application-programming-interface-api/public-api-2-0-authorization/": {
-      "hash": "d0ad97addc6e1b025a67e9551c39572be4c5d51ec8c6667ee56a51bd873b012b",
+      "hash": "3ca5beacbfb720e7794de8f427c1a9e22721d01732bd99870ae97a2566060983",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:17.300Z",
+      "checked_at": "2026-12-07T22:27:02.182Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.ninjaone.com/docs/endpoint-management/ticketing/microsoft-365-integration/": {
-      "hash": "1d4f0bacf19297ef0e656fbb4e1ea6f121e6bcbaa7f0b65709295fdfa928ce07",
+      "hash": "46c0f102a00e3cd35c88097f8038f17167f1e95c269bffda166f69dcb19ec500",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:18.301Z",
+      "checked_at": "2026-12-07T22:27:03.182Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.ninjaone.com/docs/integrations/how-to-connect-crowdstrike/": {
-      "hash": "7a482a799fdd53940623f27cae3c085f957af9b04797d0528f7372d238fbe123",
+      "hash": "5a83f8d68855c24b6bcd86258b8a873ae14ab1a9f6b83b521aa544065a2d3de5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:19.302Z",
+      "checked_at": "2026-12-07T22:27:04.182Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.ninjaone.com/docs/integrations/antivirus/sentinelone/understanding-sentinelone-api-tokens/": {
-      "hash": "ae4f80b92381ac6279adb454035049fece6ce4981d0fe1a4937b8b8bd284a360",
+      "hash": "54536833fa7e4d37355e589f9e72b457de41cac25e6d4919ad867a031ce7fed3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:20.302Z",
+      "checked_at": "2026-12-07T22:27:05.181Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,17 +62,22 @@
       "hash": "fcc0bde87ead6965b2bf615ce4625541ed7cdb8e68737982b8852c02dec5ee01",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:17.935Z",
+      "checked_at": "2026-12-07T22:27:03.112Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "142e9a2edfeabe15df733931387622060a92f6ad95bd9ac9097459251797b184",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

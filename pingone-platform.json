@@ -1,12 +1,12 @@
 {
   "card": "pingone-platform",
-  "updated_at": "2026-11-30T22:04:35.163Z",
+  "updated_at": "2026-12-07T22:34:32.209Z",
   "urls": {
     "https://developer.pingidentity.com/pingone-api/foundations/authentication-concepts/authorization-and-authentication-by-application-type/worker-applications.md": {
       "hash": "e756df497a9062277757ae36d5125bf20682143e5c50fbbdcf4d9726722b1b61",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:52.896Z",
+      "checked_at": "2026-12-07T22:28:37.462Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "df1eee3d41f6596248142bdd108483ff3ddd40d15ee6dc60515cab4db178dfd7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:53.897Z",
+      "checked_at": "2026-12-07T22:28:38.462Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,15 +22,15 @@
       "hash": "ee255d2a646f267abffe1e7ae023efb89d04768f469df97ff74af14bec0a8045",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:53.155Z",
+      "checked_at": "2026-12-07T22:28:37.814Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/pingidentity/terraform-provider-pingone/main/docs/index.md": {
-      "hash": "b60a6589b3da79267e5469dc96a057e1875e27cb13e044fd08764f236f4a31bd",
+      "hash": "ce1aa5f407c3513b60fd6b4279347faf95cabd2155eafbf0e53a5ad7a75fe4e4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:53.202Z",
+      "checked_at": "2026-12-07T22:28:38.066Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "6d06442f3a27c2cacfeaa1c3cfabca6ffe64364950840b86b7f02cb3ff357335",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:54.896Z",
+      "checked_at": "2026-12-07T22:28:39.462Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "b593585ec5b578c93d278b4d892c4c947cb728db46b4660379d47527ce6e46e3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:55.896Z",
+      "checked_at": "2026-12-07T22:28:40.462Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "8be7ffc2d159c963cb16f255acf41565a2c307dd9f7020dc0a0f32d761a3d29b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:54.155Z",
+      "checked_at": "2026-12-07T22:28:38.814Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "30474bdc698e0f1732a9d3bc0b175bbb4e72a748e80f0ca43a9e730335fc7d08",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:55.155Z",
+      "checked_at": "2026-12-07T22:28:39.814Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "e22c98dc25c2c5ca699a4beeec0f40e118728f72ea0e9a4356b34b42f34f8bb7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:56.155Z",
+      "checked_at": "2026-12-07T22:28:40.814Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "6f0fd8b7ef3256876017abc1d65b77ae73099ef7308fd1e9ac2e61c98125e78b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:57.156Z",
+      "checked_at": "2026-12-07T22:28:41.815Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "13e9eef87133ec5ea2ef6f65439a0106a2ad60c5c58e982b18dc3cfec58384e6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:58.157Z",
+      "checked_at": "2026-12-07T22:28:42.816Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "79fbbd64423b8e68ac23a3b51449c345310acf3d683a5fa254af4fd1d49c47fe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:59.157Z",
+      "checked_at": "2026-12-07T22:28:43.816Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "fab92e6b47cef2739233447a6f20bf9f518ba0a947a5186a778299d9beaa52d1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:00.158Z",
+      "checked_at": "2026-12-07T22:28:44.817Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "29b92e89d2208ff419ffc3f8a4300cafe40af833e016d707f648eb2d0737b9f3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:01.159Z",
+      "checked_at": "2026-12-07T22:28:45.817Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,7 +118,7 @@
       "hash": "498dfa8a0248361ddee164b957f59e055fc2b50a4a25ef28483c6dd5735f11a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:02.160Z",
+      "checked_at": "2026-12-07T22:28:46.817Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "6791d2583317ba6dd5fa58538a45b339fea17b6ad204e23f10627908704d188c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:03.161Z",
+      "checked_at": "2026-12-07T22:28:47.816Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,7 +134,7 @@
       "hash": "01e7e891b7b545d0fa0e6b24f4072244ae0775f15b4fbdf9115a1209061847a1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:04.161Z",
+      "checked_at": "2026-12-07T22:28:48.817Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,7 +142,7 @@
       "hash": "a0d8c469f49df60f357a90103420622b28616ac29b2783e73089fab3b74817eb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:05.162Z",
+      "checked_at": "2026-12-07T22:28:49.817Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,7 +150,7 @@
       "hash": "6a1f1db77f5067212b159d48243a35aa14a74e2c1114ddaa6a1aec1c47326052",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:06.167Z",
+      "checked_at": "2026-12-07T22:28:50.816Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -158,7 +158,7 @@
       "hash": "3b6c7de2c7637226c9d46093f92dea21c3afcc8ed03a7a389e6bfff1ccead89a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:59.355Z",
+      "checked_at": "2026-12-07T22:28:43.983Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -166,7 +166,7 @@
       "hash": "3471e8556cf963b60f3ac122a37fa05e352b3ebda567e695f829645f085ed2ce",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:07.168Z",
+      "checked_at": "2026-12-07T22:28:51.825Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -174,7 +174,7 @@
       "hash": "f061f6da03f8efb09ea7f5f27acf39e873cc42851af69da98875c44e7a306065",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:00.356Z",
+      "checked_at": "2026-12-07T22:28:44.983Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -182,7 +182,7 @@
       "hash": "32c824693007c164c1e71907ee661a6cdb88bc4ceec559d01a0300330b5aeb4b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:01.355Z",
+      "checked_at": "2026-12-07T22:28:45.983Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -190,23 +190,22 @@
       "hash": "6d956c3ef2ec5a390e1a712a00b59d00984778e3066357615702475778258b7c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:08.167Z",
+      "checked_at": "2026-12-07T22:28:52.825Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "7b779319b5762eb2918763088e76f164b46cc895012f3b5e089b67b54dee34a4",
-    "outcome": "refresh",
-    "at": "2026-11-23T20:43:16.596Z",
-    "url": "https://github.com/wiftax/wiftax/pull/92"
+    "fingerprint": "5f3b4fa701658b4740a0782252dce2b15d01398d67846a62adb5c933a8843580",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

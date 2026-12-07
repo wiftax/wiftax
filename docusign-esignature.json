@@ -1,20 +1,20 @@
 {
   "card": "docusign-esignature",
-  "updated_at": "2026-11-30T22:04:30.363Z",
+  "updated_at": "2026-12-07T22:34:26.422Z",
   "urls": {
     "https://developers.docusign.com/platform/auth/jwt/": {
-      "hash": "88a15bab507822635be997f1680e39eaaf65830fc606fde1cffde56c3df6eecd",
+      "hash": "f5d9eff60a272dbafc79f871051e63468cbbcb15ed76f717a3c4bf588daba12d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:58.036Z",
+      "checked_at": "2026-12-07T22:22:35.165Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.docusign.com/platform/configure-app/": {
-      "hash": "25f03b3904b212c2d1180ec586e87e1c0ac72d1ef1a7caeb2cf51387bde5e964",
+      "hash": "d39930333165517f842b2835a8e68f49b8a677b8747c4830dd5e0e8fc31d67f9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:59.035Z",
+      "checked_at": "2026-12-07T22:22:36.165Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,57 +22,62 @@
       "hash": "f557f45cb250b0a46d7b93bfb32564e5a47a634cf6416ae3f13174b12680ba6f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:00.035Z",
+      "checked_at": "2026-12-07T22:22:37.165Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.docusign.com/platform/auth/": {
-      "hash": "0e1c6634030fcdf464299bffefa0c84bf9e8a51cae3dbb2909a9e020f91a478e",
+      "hash": "6bd2beade4600a65ccee1f601fee1e5b5e5a911a94bbbca6fb3b1e1bcf7a4db4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:01.035Z",
+      "checked_at": "2026-12-07T22:22:38.164Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.docusign.com/platform/webhooks/connect/validation-and-security/oauth-connect/": {
-      "hash": "2062065b3ecedba913d405e437f8447316ce57577ced8ba518fc72351ade954f",
+      "hash": "4704d8b671376968e27dcdd211df610a52a21b5e8a250c0f33d577143d33afb6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:02.036Z",
+      "checked_at": "2026-12-07T22:22:39.165Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developers.docusign.com/platform/webhooks/connect/validation-and-security/": {
-      "hash": "65e18539d092599738ce47a2971ac7b5e0bbca1f74b77aecfb4aaf37a94b1a11",
+      "hash": "2823fec0f5fbdb0135173ec91f1994427112bfcf84c75951dcfeb1032ed53f94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:03.037Z",
+      "checked_at": "2026-12-07T22:22:40.166Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.docusign.com/platform/auth/jwt-get-token/": {
-      "hash": "c0ccfd78bcac5ac4efc37ca1ab8379c76f25bde6d7060df2efbbdbe8aa1cf092",
+      "hash": "480cb82756758c76dcf3fe95ace46ac39a25f356ab72d9121f795dc25b512b56",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:04.036Z",
+      "checked_at": "2026-12-07T22:22:41.166Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.docusign.com/platform/auth/consent/": {
-      "hash": "b5f8bee10180532a04f6d3846ff19637eee7cae515700d226dd6a0337049a4c2",
+      "hash": "ef917e7af733fc5a773ee9f2b19f406f4cba4763e02a0df9e3258aa7776980b2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:05.038Z",
+      "checked_at": "2026-12-07T22:22:42.166Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "94971dba043198bf7345801c4e01a20a621152a7d39603d01b5a6fb522edc9df",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

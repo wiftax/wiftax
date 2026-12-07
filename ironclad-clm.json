@@ -1,12 +1,12 @@
 {
   "card": "ironclad-clm",
-  "updated_at": "2026-11-30T22:04:33.033Z",
+  "updated_at": "2026-12-07T22:34:29.615Z",
   "urls": {
     "https://developer.ironcladapp.com/reference/client-credentials-grant.md": {
       "hash": "01890aeda7d6f4bfcb7d81926abf6fc3a2ce97ad080b7ca051e915186a4a6765",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:39.886Z",
+      "checked_at": "2026-12-07T22:25:22.989Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "cd2747f75adcfa76cc5286718e969488c901dd736212fb5162d01ef9352d4677",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:40.891Z",
+      "checked_at": "2026-12-07T22:25:23.989Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "e0f066a5e75d75e56c08434ddf7941c046685256ce0e209d05130015e3a3576f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:41.890Z",
+      "checked_at": "2026-12-07T22:25:25.013Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -30,7 +30,7 @@
       "hash": "e0190608be4a04e234f8a69b27e982fda89fca7c46dc660a43774c9042535074",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:42.891Z",
+      "checked_at": "2026-12-07T22:25:26.012Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -39,8 +39,8 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
-      "checked_at": "2026-11-30T21:55:41.200Z",
+      "fail_streak": 3,
+      "checked_at": "2026-12-07T22:25:24.247Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -49,8 +49,8 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
-      "checked_at": "2026-11-30T21:55:42.200Z",
+      "fail_streak": 3,
+      "checked_at": "2026-12-07T22:25:25.247Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -59,8 +59,8 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
-      "checked_at": "2026-11-30T21:55:43.201Z",
+      "fail_streak": 3,
+      "checked_at": "2026-12-07T22:25:26.247Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -68,15 +68,15 @@
       "hash": "f7734a827ea71b1939d3661fa6adbc00a9e6aa113458699a60970dc843130369",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:43.890Z",
+      "checked_at": "2026-12-07T22:25:27.013Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developer.ironcladapp.com/reference/webhook-verification.md": {
-      "hash": "a86209b8a8eaf66a45a678db94b54bf4d88aea2d1e9805a26fb0aa14eb63fa8a",
+      "hash": "f176b07ff79bc5a94ccbe72349ff7e23a86e5f91a0b893b11d02d6266557b914",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:44.930Z",
+      "checked_at": "2026-12-07T22:25:28.053Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -85,18 +85,23 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
-      "checked_at": "2026-11-30T21:55:44.201Z",
+      "fail_streak": 3,
+      "checked_at": "2026-12-07T22:25:27.247Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "4a08a57bca5a0b34e8f67bc33205d25f50fcf91ea67d36658b8026c49cb36281",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

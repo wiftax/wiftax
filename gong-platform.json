@@ -1,78 +1,84 @@
 {
   "card": "gong-platform",
-  "updated_at": "2026-11-30T22:04:31.878Z",
+  "updated_at": "2026-12-07T22:34:28.185Z",
   "urls": {
     "https://help.gong.io/apidocs.md": {
-      "hash": "296170dae029121313f53297dafd67432fcdb124eabb64b72a1394eb4d61b1b5",
+      "hash": "8b6d5bb09f1e56ca8b4e0c67cccd6a64340808bd31eca570046c23818c085b74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:03.089Z",
-      "quotes_found": 2,
+      "checked_at": "2026-12-07T22:24:46.114Z",
+      "quotes_found": 0,
       "quotes_total": 2
     },
     "https://help.gong.io/docs/create-an-app-for-gong.md": {
-      "hash": "9719282ca1f243168db392aeeafc277637aaf6697c3f6e3b60af36c35a95e543",
+      "hash": "034acaae268fc0c93807b94be19433b5008a5f13d95b1a5e8b1d221c822f410a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:04.089Z",
+      "checked_at": "2026-12-07T22:24:47.114Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://help.gong.io/docs/what-the-gong-api-provides.md": {
-      "hash": "21cce34cdbf826fe552d6b1322b4ad45015edcdd4e97140084a7e4007269c5fc",
+      "hash": "004c2ba97643d1f342049fab0d34c7bca745a5cef9146da199155d05ebac1244",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:05.090Z",
+      "checked_at": "2026-12-07T22:24:48.114Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.gong.io/docs/connect-google-workspace-company-wide.md": {
-      "hash": "22f2d9341a91cbaa8fdb8ae5645bb5d99e138a02cc72e85c47486c006f3533dc",
+      "hash": "5fe3f01653229e0ee32505afab1b6b5ab1aa07b07fa90d2e1429f19d0e422229",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:06.090Z",
+      "checked_at": "2026-12-07T22:24:49.114Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.gong.io/docs/connect-gong-to-salesforce.md": {
-      "hash": "d07c1b9837a69023074848285a000af7bc2b123a314aadffa1d6948a5e758065",
+      "hash": "243c87d5a88a402bfa2794b9f18dff3abd4d526754a1a85565ca1f47f0dccb72",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:07.091Z",
+      "checked_at": "2026-12-07T22:24:50.114Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.gong.io/docs/what-you-need-from-your-telephony-provider.md": {
-      "hash": "aee8d2574d9baa7ee556ec5177518835c62062228f8cb0ed95c96f5b4cb7b5f3",
+      "hash": "d1c929dc5948a826adb56b3906363ca43093c8aa203b19e849dd1f1df7734d1d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:08.091Z",
+      "checked_at": "2026-12-07T22:24:51.114Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://help.gong.io/docs/receive-access-to-the-api.md": {
-      "hash": "2246035439b70c37afcb966707b80c056a7abd687441e9c26e8a5427f6c17983",
+      "hash": "34875707d4a5810ab0348899b6a979b994ee43bdda9e5898e458212aabbc5b71",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:09.093Z",
+      "checked_at": "2026-12-07T22:24:52.114Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://help.gong.io/docs/generate-an-api-and-mcp-usage-report.md": {
-      "hash": "39df5b3d882bf33cbb80d34987c5670c9da5fb7a2cf67af7ea68208e83b14545",
+      "hash": "56fbf4fcd7ca223badf2aa32d7a4b485df325244d378b7b642e6ef275ef67c80",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:10.093Z",
+      "checked_at": "2026-12-07T22:24:53.114Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "5a70c1439090dd4aa8df73d49e9726ba351b98784eec20b0ab2ec1190a8bcff8",
+    "outcome": "refresh",
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/101"
   }
 }

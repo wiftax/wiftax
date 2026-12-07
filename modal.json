@@ -1,68 +1,68 @@
 {
   "card": "modal",
-  "updated_at": "2026-11-30T22:04:33.503Z",
+  "updated_at": "2026-12-07T22:34:30.186Z",
   "urls": {
     "https://modal.com/docs/reference/modal.config": {
-      "hash": "e900e5d24b92657a6e950672a4b98568bf1e012aed671db0c3cc667291fb87dd",
+      "hash": "a976007c5fab1a18ac12fa84c7c376168d4c5265b3139f6c43679fc2707a8929",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:33.522Z",
+      "checked_at": "2026-12-07T22:26:17.613Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://modal.com/docs/sdk/py/latest/Client.md": {
-      "hash": "c4246ef7b2472ac1298a2a3df082b15328a6784b71a0c868cd970642a2b4d5f5",
+      "hash": "2ef705dba85d841c218435a7e09216d026a4609733ba568921997e5cfc1bd8fd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:34.523Z",
+      "checked_at": "2026-12-07T22:26:18.614Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/service-users": {
-      "hash": "f8a57fdfb1e214f5c8b77b2aadb94aa679dfe87a059a12a116604e4cb8669f60",
+      "hash": "861b6a84d4dacb1ff7e6cf19228dc3c8e0fce496c814bda51ccda9c9875b6525",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:35.522Z",
-      "quotes_found": 6,
+      "checked_at": "2026-12-07T22:26:19.615Z",
+      "quotes_found": 5,
       "quotes_total": 6
     },
     "https://modal.com/docs/guide/continuous-deployment": {
-      "hash": "01d314c4605f28337d1fd7c744e9e4a6fd492f9f35b30bc8dcbb1e6891bccd97",
+      "hash": "2c1e8457752a15f8d58907b1931e2d6d9be103524ce1ff4735c01ed9d9f88940",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:36.523Z",
+      "checked_at": "2026-12-07T22:26:20.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/workspaces": {
-      "hash": "32ac4c243bcce42309745fcc8b130a6742b1ed61865de3e0c28e14160d0f4c76",
+      "hash": "bcf9ba05e4a82b1dca861a12a340a331a1917a914cee1d30d51456907ddf042c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:37.523Z",
+      "checked_at": "2026-12-07T22:26:21.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/cli/latest/workspace.md": {
-      "hash": "92fc27449c490bd19af2c27119cb10c6fa36cd23b085b26874b4a34c9ed807c8",
+      "hash": "7b01ebcdeb1a7d38cdcd6c6e54ddb8d9ec3a323eeeb03df0efa9acdf4970b182",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:38.523Z",
-      "quotes_found": 2,
+      "checked_at": "2026-12-07T22:26:22.616Z",
+      "quotes_found": 1,
       "quotes_total": 2
     },
     "https://modal.com/docs/guide/oidc-integration": {
-      "hash": "10c3978b4a5cce712e6993bc639c3b95f455c2212fcedc6ca2e0c8f8b6c17603",
+      "hash": "2d9ecaf2699e300f5594777c74baa72cb51c67ae0f96b88e1d05afcc3287e5a2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:39.523Z",
+      "checked_at": "2026-12-07T22:26:23.616Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://modal.com/docs/guide/cloud-bucket-mounts": {
-      "hash": "e4aea9f8cdee5661f39281d6f4e91662c892bc2311b6eff387909a294f095afa",
+      "hash": "74f1eb366177917211c66af8c8640f2384d577aa6831fffd55366cf8840eba39",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:40.523Z",
+      "checked_at": "2026-12-07T22:26:24.615Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,39 +70,39 @@
       "hash": "70255553c47e9e211040eb2a07e46cbfcda35cd17be305c8b2be0b13c87f4e21",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:41.524Z",
+      "checked_at": "2026-12-07T22:26:25.616Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/private-registries": {
-      "hash": "8fbd5a926104a7c20b86384fc5a50adba135e293ede3fcafd3382920c29031fe",
+      "hash": "23ffd533ed5a4cbc1f514d73f4c482a52a2fa97e85c4980c4551da2473d458d3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:42.524Z",
+      "checked_at": "2026-12-07T22:26:26.616Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://modal.com/docs/sdk/py/latest/Image.md": {
-      "hash": "c1e016777253adc5e6b335ff7071d3643ba294d13afe8d64b8d131da2d2bc32f",
+      "hash": "6c2236612e2cbf12a7f3c6360cf8a87e93e2e15f7ded86f8c4dd1ca3755e2ca1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:43.524Z",
+      "checked_at": "2026-12-07T22:26:27.616Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/datadog-integration": {
-      "hash": "cff544f2fcfd0c4bf4565e9824fbf3d01abe99086662331ecd7fd986941ffd6d",
+      "hash": "bdcf3892bc9a91a39c829d269f1ddf245cffafd4ecf5cdcec75e4ec3bd297686",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:44.524Z",
+      "checked_at": "2026-12-07T22:26:28.616Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/otel-integration": {
-      "hash": "90dc6f1299de0876302e73b8e2cb9327c555919ea674c03f87c09b132aac0d01",
+      "hash": "0f852785d133c22c8160c54850c4430ab2fc5a9f649f6f618015110e260cc769",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:45.524Z",
+      "checked_at": "2026-12-07T22:26:29.616Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,54 +110,55 @@
       "hash": "9fc0e38a81b6f4e8ad4b3f75bfd383935131b2c57ee51d35f0dda355381d7b64",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:46.524Z",
+      "checked_at": "2026-12-07T22:26:30.616Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/audit-logs": {
-      "hash": "0d5ad9e8bd6c3ad2faedf461c18b5c89f4362c969e81e4db583bef4435dc1db8",
+      "hash": "f76f6772e7b1df7715f2bcef3baa14d70ef8de5c36b574a8af26978b96c1cf1d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:47.524Z",
+      "checked_at": "2026-12-07T22:26:31.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/guide/rbac": {
-      "hash": "571ba8716a388a74a6a3dffbd7ae816cdffbeba5db51b6857dce4053ffc16365",
+      "hash": "1ab878b301e9bb1eef227e09e0b9307714fd199a18c7d281e9f0141d702ed5f4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:54.555Z",
+      "checked_at": "2026-12-07T22:26:39.916Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://modal.com/docs/sdk/py/latest/types.md": {
-      "hash": "24e3590dbd19565acb9e39761b8debbbb64b5e4c68843d0440544ac693140774",
+      "hash": "853757eafb9873610f627c02a12799bc991b270ffa89893468bc49c825e9d135",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:55.555Z",
+      "checked_at": "2026-12-07T22:26:40.917Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://modal.com/docs/sdk/py/latest/Workspace.md": {
-      "hash": "3f4064423844d1fb2d26d80ac193e6e869f77ba2f719e4f0fd5b04f0435d649c",
+      "hash": "1f0ba862a6baab6d5642bc7e71077c1bb61ca450402ba04c834da88b029b5b89",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:56.555Z",
+      "checked_at": "2026-12-07T22:26:41.917Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "c56148763075024623ce05fa42a74cba5f426d309bc3795c41483629b228abd3",
-    "outcome": "no_change",
-    "at": "2026-11-30T21:48:17.037Z"
+    "fingerprint": "b46e9cdf55b7d3903398da6c65ca4f8aa0c2e7cbe2a4a76906ec6f9b20b1572d",
+    "outcome": "refresh",
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/101"
   }
 }

@@ -1,12 +1,12 @@
 {
   "card": "nebius-ai-cloud",
-  "updated_at": "2026-11-30T22:04:34.549Z",
+  "updated_at": "2026-12-07T22:34:31.559Z",
   "urls": {
     "https://docs.nebius.com/cli/reference/iam/federated-credentials/create": {
-      "hash": "ab785265e49d1564fc81799f5ee4defd765ea1d099bc79923279f73ce12daefd",
+      "hash": "d4182e1f86634a6f6ee8e5cbd5ec06b0f7c0de6d760a7e03f80d94a355691a48",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:54.553Z",
+      "checked_at": "2026-12-07T22:26:32.099Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "ee9698f488a5839bb3eea4dfe0bfa31df83e8eb46c79924be7a30855c2eb47a7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:55.554Z",
+      "checked_at": "2026-12-07T22:26:39.917Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,15 +22,15 @@
       "hash": "3c3758f1f8fa49bcc9caa080f9757a006caa891f3ed30ae4ec50a3a26d42ff9f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:54.676Z",
+      "checked_at": "2026-12-07T22:26:40.000Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/iam/wif": {
-      "hash": "6e5d46f35aeefb7f021ae12f6a59a0889740d2f4e8c5fdcf1c40966b2cdfd7af",
+      "hash": "6645b8a9b177656bd173b32e54b0bc9fb5559e7ca52c3f8fbb5a7cd772c3ec94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:56.554Z",
+      "checked_at": "2026-12-07T22:26:40.919Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -38,127 +38,127 @@
       "hash": "65322cb48d691d4cbb7064ed26303045af1388ec2166319b522c221c84fb564f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:55.677Z",
+      "checked_at": "2026-12-07T22:26:41.000Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/cli/reference/profile/create": {
-      "hash": "89a5ca532052e54aea5968120adfb76cf230bae2b6b615355823a9498a1afac9",
+      "hash": "89a6e23f4bbff1c76668f5d70bcc5e5fe93173acc74aa7dfd61a0abee279662f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:57.553Z",
+      "checked_at": "2026-12-07T22:26:41.919Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/iam/overview": {
-      "hash": "e1146fe05bb202fb4444b8652b51f5e12114c082bddd8d30b19bffaf486e3c8b",
+      "hash": "bb55ba85b1e17a2d54999be6d30d8c777f26bc703a2a7fe8da229fcbb4e44917",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:58.553Z",
+      "checked_at": "2026-12-07T22:26:42.919Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.nebius.com/container-registry/authentication": {
-      "hash": "677fe80aa4d6a94dca9d8c4e0e74b188c35ab2a08a4914ef5983074302f4bd95",
+      "hash": "f85312976fa1417eefceaaf155d4aa0dc86db640a1d01862eaace10ec16ca2fc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:59.554Z",
+      "checked_at": "2026-12-07T22:26:43.919Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.nebius.com/iam/service-accounts/access-keys": {
-      "hash": "5c224f0e3ddd88da17e1970b04b8e34dfce1b89b434f2975a60e2e063c524b4d",
+      "hash": "40c7b7d61e605d45007754503284aa8d3b1accef8d672cb0a36d1076f2e8252f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:00.553Z",
+      "checked_at": "2026-12-07T22:26:44.919Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.nebius.com/object-storage/http-access": {
-      "hash": "35c0b90c571c5f0383141ad9f30ff3cc5480a35b138665d271791b4cf7758e2a",
+      "hash": "b1c97be26dcf1201a7bd54b466eb923b3540b6aa721044ff8f4aa9c644866a64",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:01.553Z",
+      "checked_at": "2026-12-07T22:26:45.919Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/iam/wif/configure": {
-      "hash": "acc78b436061b20981b9393311914b98947994913b88cbff104611e6a5d080a0",
+      "hash": "ed803e49e100a7e52dd809e4d57aafcb6dc9d9ede777d9d7511a1e9741ace576",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:02.553Z",
+      "checked_at": "2026-12-07T22:26:46.919Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/kubernetes/networking/oidc-public-endpoint": {
-      "hash": "0c29d3727984292fd2e8210ceb0b55d3c5b8cabf295a2aaa812325a8e0b5e445",
+      "hash": "72e723c280cb1c5ac4617f9aad091bd2a88dd82595da1b8b9950f1563af18deb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:03.554Z",
+      "checked_at": "2026-12-07T22:26:47.920Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/object-storage/transfer/access": {
-      "hash": "aa9ab492412ec4289c20e2672c2e14d9bfcf0d6617ba682149fe840ceb0d9963",
+      "hash": "33d20b10cb128b9ea8b2de95d454b265c4f0620f23e4d58151c5c06acd838105",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:04.554Z",
+      "checked_at": "2026-12-07T22:26:48.920Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.nebius.com/serverless/jobs/manage": {
-      "hash": "224a589467854e3ac650be03bed515150a21b3365f3b3897e57145234e4c7f5b",
+      "hash": "8862f5e5d3a19464a09a05a0e54f6ea9795a511304c1f68f4f2b33f4f09b20b3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:05.555Z",
+      "checked_at": "2026-12-07T22:26:49.920Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/iam/service-accounts/authorized-keys": {
-      "hash": "863a37efbfdbf77e1a15375a2fa1178485ca6d0199e21cff94fa5db1bafd9719",
+      "hash": "c5bff24ffd2d45f0fb5188ba31c0d4ee2a14ba5832512f9296785be6be931462",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:06.556Z",
+      "checked_at": "2026-12-07T22:26:50.921Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/rest-api/iam/v2/access-keys/delete": {
-      "hash": "e32fdbf535ad46d6b49d14509ad873332288d9054456c4750ea82b31cdeb0db9",
+      "hash": "069f639a0a2b84b4ff6af5245986faf89e9608925c350e19d36c3b92f31b4522",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:07.557Z",
+      "checked_at": "2026-12-07T22:26:51.921Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/rest-api/iam/v1/auth-public-keys/delete": {
-      "hash": "e3fa70786fa360dc23c9e514150745bf2c8deed15125da2b06bd2a82b49aacef",
+      "hash": "50fd6b2780f23fb84ddeada429c392f6a7597dea799537acac5da34afa660a1e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:08.558Z",
+      "checked_at": "2026-12-07T22:26:52.921Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/rest-api/iam/v1/static-keys/revoke": {
-      "hash": "a091a9ce81d6feaaaf5c0ab84f15d01f478de4a1e67bdabd5f78406aa8c7f7ad",
+      "hash": "ab7a6d11284f94ad3fee631b9d997d344343d03e73ce74206e6bc044ff993bd1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:09.558Z",
+      "checked_at": "2026-12-07T22:26:53.921Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/iam/authorization/roles": {
-      "hash": "94e9c4b0478a08d95407936ffdba8a0cfff9f9f371ecf6d9c3d337cb6af2c44b",
+      "hash": "5e51e57c338541a1d4b9f4b80a0dd3912aa43d2c00548b0c4ee91bafde15f183",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:10.560Z",
+      "checked_at": "2026-12-07T22:26:54.922Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nebius.com/iam/authorization/static-keys": {
-      "hash": "894a14c95283e1e37b1b179e3d6c8097d447895a9059841be80f002e666f32ff",
+      "hash": "d75532de88829958c48ff39221108982306c3bf46e2511dc9ce2d6a9931c6323",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:11.561Z",
+      "checked_at": "2026-12-07T22:26:55.923Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -166,7 +166,7 @@
       "hash": "e3b2c25b802edffbff41ea2d5d8f912996f49b6c721ac5de2e50444dbc995a57",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:04.683Z",
+      "checked_at": "2026-12-07T22:26:49.073Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -174,22 +174,22 @@
       "hash": "3e67541c63762fbe26d111ab1bc398053a7d653adc59945e9909b0794a8433f6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:05.771Z",
+      "checked_at": "2026-12-07T22:26:50.073Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "77e84039337134eaabd3914c04dc62c49d51223c505149e1bc43dc66c4c7b39e",
+    "fingerprint": "c876b6c57194fec4766c95cd8e79e2ceaa17f9fb88b61563e23557046bca9f31",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

@@ -1,12 +1,12 @@
 {
   "card": "secoda",
-  "updated_at": "2026-11-30T22:04:35.429Z",
+  "updated_at": "2026-12-07T22:34:32.544Z",
   "urls": {
     "https://docs.secoda.co/api/authentication.md": {
       "hash": "0a82139eadfe9f4548e7a916a1f787b76cc17ee53ee8e460324cbd4372271e43",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:04.835Z",
+      "checked_at": "2026-12-07T22:29:54.363Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -14,7 +14,7 @@
       "hash": "1b5d7e4d94d0262c9f892863a5da034972fdb9780794f19b46cb2ced48076896",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:05.835Z",
+      "checked_at": "2026-12-07T22:29:55.364Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "e61123825e77c5720515307eb0ad57d1ee26c760c38aa7f6d6fccc9f18cfcdcc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:06.834Z",
+      "checked_at": "2026-12-07T22:29:56.364Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "e1dfb8b29446ca3c51ed699d634499ee6250052191d68f778a60faf16ef0a8a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:07.835Z",
+      "checked_at": "2026-12-07T22:29:57.364Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "2d399bcdc856910acef75bca56c762ef4fb7c415dd7c916e7c33c402ec9d80a8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:08.836Z",
+      "checked_at": "2026-12-07T22:29:58.364Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "511c087f8bd04a3b6ca73b6089201c66df4c304236c3ac5f829ee4a466fbc15e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:09.838Z",
+      "checked_at": "2026-12-07T22:29:59.364Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "3dba500cefa6fca20609e213fd0532cf4bf4a20d16ec942470206fe8cd2a05de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:10.837Z",
+      "checked_at": "2026-12-07T22:30:00.364Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,25 +62,30 @@
       "hash": "240723fac01e207b9c53189788c97988898a8b9d891091a8680781160a4fa431",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:11.838Z",
+      "checked_at": "2026-12-07T22:30:01.364Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.secoda.co/llms.txt": {
-      "hash": "220cb4c9b1670f21e021803864e91ac373f0231fde7c8c08bf7edea1bbcd6d80",
+      "hash": "80da1cfedac0ffb6730011e5b6d51f0dbbac9170906b8f07daebadf29fa480e1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:12.838Z",
+      "checked_at": "2026-12-07T22:30:02.364Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "53f0a9ab4bb7e9d96cd70329125dc1ac948f7591b687e0e5bf81f1e1d98d890c",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

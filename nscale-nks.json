@@ -1,20 +1,20 @@
 {
   "card": "nscale-nks",
-  "updated_at": "2026-11-30T22:04:34.598Z",
+  "updated_at": "2026-12-07T22:34:31.621Z",
   "urls": {
     "https://docs.nscale.com/docs/platform-services/managed-kubernetes.md": {
-      "hash": "a90414bf53347656bcaa14e44e40fd956f5b0b902bbec5a6d6c4885bf8102f4d",
+      "hash": "58ff22b215b4ddf6282403e33c3634baf77b9e31cf539ea55f498ed470794aab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:20.075Z",
+      "checked_at": "2026-12-07T22:27:05.011Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
     "https://raw.githubusercontent.com/nscaledev/openapi/main/nks-core/main/openapi.yaml": {
-      "hash": "cf74686da13d536aaad48af1057a63bea2af5b926d9376b96ec2be00ba20aa74",
+      "hash": "231ff84accd780d78a94d46a0181c502ab7f139063adce20b832f58de678a8a7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:20.431Z",
+      "checked_at": "2026-12-07T22:27:05.330Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "879d4cdbd1cceacf3dfec15c036403a45a9d97abf6d188d34ca75bd26cc8bccb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:21.075Z",
+      "checked_at": "2026-12-07T22:27:06.011Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "d9070a227ab4d6ae269562c47cb662c8c13ff609d53ee5783e6974c09598ce07",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:21.431Z",
+      "checked_at": "2026-12-07T22:27:06.331Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "b6b4cfea0a5757a8d72fb9a6e654e344982cffc8c1a8a8faa0205bbe4ef5420c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:22.431Z",
+      "checked_at": "2026-12-07T22:27:07.331Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "e485084c5e8db1d2bda8caf23435f3a18ddf937ef2ceb11a08ad04a61487db40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:22.076Z",
+      "checked_at": "2026-12-07T22:27:07.011Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,22 +54,22 @@
       "hash": "667ea2f9fa8bc9ff790360ab0ef463b4c6a3496e05be8095f85840ab1ee70ce6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:57:23.076Z",
+      "checked_at": "2026-12-07T22:27:08.010Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "12b3504770cf5dc0349919aab8aa002ee83f6e40c94cd7f8f9661c2f9e6fc7be",
+    "fingerprint": "e7c6bcd0ad803de35bbf73963db4eddf6367fbdde22b49ee410f42b0700aa346",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

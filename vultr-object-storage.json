@@ -1,12 +1,12 @@
 {
   "card": "vultr-object-storage",
-  "updated_at": "2026-11-30T22:04:42.494Z",
+  "updated_at": "2026-12-07T22:34:40.938Z",
   "urls": {
     "https://docs.vultr.com/products/storage/object-storage/management/manage-credentials.md": {
       "hash": "b18a8678ed0ac1ba487e013d64b3f1280648f6dac32e8d3872731477c12e25ed",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:45.176Z",
+      "checked_at": "2026-12-07T22:33:36.587Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "528bd88c9bf6e715c96070fef77f675ec6c1c5d9b8133e144dc5111ae6ee406b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:46.177Z",
+      "checked_at": "2026-12-07T22:33:37.589Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -23,8 +23,8 @@
       "status": 403,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 5,
-      "checked_at": "2026-11-30T22:03:30.116Z",
+      "fail_streak": 6,
+      "checked_at": "2026-12-07T22:33:21.418Z",
       "quotes_found": 0,
       "quotes_total": 4
     },
@@ -32,30 +32,30 @@
       "hash": "61cb683806980c47c5608082ae0e1d15019646d4f0c2f1296e8e793651278e27",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:47.179Z",
+      "checked_at": "2026-12-07T22:33:38.644Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vultr.com/how-to-migrate-amazon-s3-storage-to-vultr-object-storage.md": {
-      "hash": "8df8b417c905bbf4836ef269deccb79b1dd43e9efc23b5f89614d9c902df57a6",
+      "hash": "0b85679f5af2fa5267a230d2f91aeef599404df2b692915505079ecbfb66cf84",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:48.178Z",
+      "checked_at": "2026-12-07T22:33:39.644Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "7e6f4ed15b8d0a55077c003f3dd7ec50f524e846a50a5d0ddf1c084f3183e114",
+    "fingerprint": "8477622fb553fb4e5a0772e45a81ef3f318ff55ba1d781184219fa25ca5edede",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

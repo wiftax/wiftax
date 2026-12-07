@@ -1,116 +1,115 @@
 {
   "card": "keycard-agent-identity",
-  "updated_at": "2026-11-30T22:04:33.069Z",
+  "updated_at": "2026-12-07T22:34:29.660Z",
   "urls": {
     "https://docs.keycard.ai/guides/authenticate-deployed-workloads/": {
-      "hash": "6beed1ec9bbeb710e8ad1f35a4d439da1373dfa3a2307f04b789a68115ec7632",
+      "hash": "fad6a887d8804962b46807b66fde9970c59af8895c20a4eb6d68041514d5fadc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:48.572Z",
-      "quotes_found": 0,
-      "quotes_total": 3
+      "checked_at": "2026-12-07T22:25:31.875Z",
+      "quotes_found": 4,
+      "quotes_total": 4
     },
     "https://docs.keycard.ai/use-cases/agent-with-its-own-identity/": {
-      "hash": "7a4a52e0a208d58fbfd04f061952b27b5ac996cd5f1aac9e86666aa1527853be",
+      "hash": "943872171f4887314c5b9c23c601b803d442b08b764473aff4fc55b40f7911e8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:49.571Z",
+      "checked_at": "2026-12-07T22:25:32.875Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/reference/standards/": {
-      "hash": "080e5e986aab635645b5a2768600d422163d541edb3ca68113ff94d1492e88b1",
+      "hash": "68b03d1d86abd5ee3c9889a931cf56bcf9e862b84b82c7b7b956efe21f7b1b3c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:50.572Z",
+      "checked_at": "2026-12-07T22:25:33.876Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/admin/service-accounts/": {
-      "hash": "3b36ecd41d7a540c736922de83dd12e558f06041873425a5f427a35a67644551",
+      "hash": "27935dc1d9b30039c5220b5097b4f0ec80f1a9d95756f526ea83f827e5667ed9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:51.571Z",
+      "checked_at": "2026-12-07T22:25:34.875Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.keycard.ai/admin/configure-provider-apis/overview/": {
-      "hash": "ed774ab9d6bd7d0ad3d6c454e421aae1cadb80804363c0a0fdece14a00f3db77",
+      "hash": "4b4114f1f4ac93cab48c6dbfd7f51b8b48c48d9961cb8033b8002a145c99bd0e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:52.572Z",
+      "checked_at": "2026-12-07T22:25:35.876Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/guides/access-snowflake/": {
-      "hash": "1a25b875b2bedbfec677a53d9e515b664e3038c3f1004f00558c1493b675c104",
+      "hash": "203e03a3bdf5dbc78d9e9cfc074a1ce12c8b90fc2b6502bbb5eb8bc78bec3adc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:53.572Z",
+      "checked_at": "2026-12-07T22:25:36.876Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/admin/audit-log-export/": {
-      "hash": "9b67b52ba8260ad012a27541bef862f82168b20e94454c64ab19ecdeb029097b",
+      "hash": "3c4a592f3dd9e2f006d55e45d94d432fa1d8d5a096a9077c9b8b83f8d57fb245",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:54.572Z",
+      "checked_at": "2026-12-07T22:25:37.877Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/admin/catalog/": {
-      "hash": "cc17c073c40bc0b1f88aa58a95588d53881c958658b507b4d057dc6fc994a347",
+      "hash": "6e4898fe4f2a4c289454a19de24fd7162f5ba822b571aadd292793f8ed27d26c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:55.572Z",
+      "checked_at": "2026-12-07T22:25:38.877Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.keycard.ai/guides/delegated-access/github/": {
-      "hash": "2622fb3fc702bb156082b2a0cf284edcb377c92c16e825694f3c064d2f08d658",
+      "hash": "391c4fe47fa6660a143def4d81afaec4ef125ec1883f05c2b180289cc20532fb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:56.573Z",
+      "checked_at": "2026-12-07T22:25:39.877Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/guides/delegated-access/google/": {
-      "hash": "ee4a4abea32c5f7a114c963aaee8e42acaea9b0fcec7486416e5e519f931515a",
+      "hash": "cda88859ad7c94f32d43cb6ae54bc8037f08970b7a425a5ab6dc96d20c5b9b0d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:57.573Z",
+      "checked_at": "2026-12-07T22:25:40.877Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/guides/add-custom-resource/": {
-      "hash": "eced1157fd961cd58c4004c36f3cdef0f05a82c0e6aab103f1a40722afa9c626",
+      "hash": "8d426f877bc8ab4405232e103f2b1a09f2f809b8ae2c414a77658da64d641f6f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:58.573Z",
+      "checked_at": "2026-12-07T22:25:41.877Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/concepts/applications/": {
-      "hash": "f3add17470d6160d4ce0a0bc8ccc3c5c8f375573c887823cad96ca626bf83f41",
+      "hash": "1b8b364124f2aa6feacab7c50cc76b2dc286d9ed79918365fa4ef055db402729",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:59.573Z",
+      "checked_at": "2026-12-07T22:25:42.877Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "1db0f2a377daf3a45f37a05087ad32be27ae41696366a344f9cf4250a59db7ce",
-    "outcome": "refresh",
-    "at": "2026-11-30T21:48:17.037Z",
-    "url": "https://github.com/wiftax/wiftax/pull/94"
+    "fingerprint": "47db3e555db854b6724723d162cc99eb21c792287a1735e27c4b33f0c6d13a19",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

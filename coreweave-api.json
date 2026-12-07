@@ -1,12 +1,12 @@
 {
   "card": "coreweave-api",
-  "updated_at": "2026-11-30T22:04:29.227Z",
+  "updated_at": "2026-12-07T22:34:25.032Z",
   "urls": {
     "https://docs.coreweave.com/docs/products/cks/auth-access/managed-auth/api-access": {
       "hash": "ada54cdf32c172c5f9e8ef9b106433f9f3ec5c4850a98cf2d563b2be2e9cf9e1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:06.013Z",
+      "checked_at": "2026-12-07T22:20:41.545Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "41b61c918e2847fd39e41fa5184310d21e88c27ff59ce33ee7aadb40fd6acc6a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:07.013Z",
+      "checked_at": "2026-12-07T22:20:42.670Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "8aa585bf6527c1439235f7c94d10c6005e674fb56e3e10e69f835f96bb860e8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:08.014Z",
+      "checked_at": "2026-12-07T22:20:43.670Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "62b554897f16227d9d39eb2421424ae4f2dd318ac6e7f1d537ca5c966f6cc3ef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:09.015Z",
+      "checked_at": "2026-12-07T22:20:44.669Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -38,7 +38,7 @@
       "hash": "1cf47034242bc81897dfc59da2ad9fe733a15235b43d7714dbf679c58119394a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:10.015Z",
+      "checked_at": "2026-12-07T22:20:45.669Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,22 +46,22 @@
       "hash": "3de006a4e50652c90e8642a0217c7cb5bd4d1e18b45e12a539aafb71988bde2d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:11.015Z",
+      "checked_at": "2026-12-07T22:20:46.670Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "15e57b80777e18ffc9e50fd1803f3ee2cb147b63d98d8fd6d3903cc3dfae26a9",
+    "fingerprint": "e9571873dbeccb2af83c65399c417e4d032483019b144d73e03982ff7d653abb",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

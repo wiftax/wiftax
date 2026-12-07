@@ -1,28 +1,28 @@
 {
   "card": "atlassian-cloud",
-  "updated_at": "2026-11-30T22:04:28.768Z",
+  "updated_at": "2026-12-07T22:34:24.461Z",
   "urls": {
     "https://support.atlassian.com/user-management/docs/create-oauth-2-0-credential-for-service-accounts/": {
       "hash": "6b4d0abecd2b237eed237607225bbbeec186c0175daa4d70001f9dd6315b1f1c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:11.260Z",
+      "checked_at": "2026-12-07T22:18:47.083Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://developer.atlassian.com/cloud/admin/organization/rest/intro/": {
-      "hash": "15b4f77f62dbf848f985d8068e478c10a04827b3f02a5b3b8cabbc06c0326bbd",
+      "hash": "54b98d1e76fd5c466bda39c2589f97c2fca254e2d3fd33359936c71b0230c539",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:11.340Z",
+      "checked_at": "2026-12-07T22:18:47.248Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/organization-administration/docs/manage-an-organization-with-the-admin-apis/": {
-      "hash": "c4db7906030cade23f6c5c49c7406b3c473e33a060e80e2103ca10aae9052b7f",
+      "hash": "26fe61401e5921cd3d612c4cd48534fa5c4f52bd7ca60e8b6356ee62d092c2eb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:12.261Z",
+      "checked_at": "2026-12-07T22:18:48.084Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,7 +30,7 @@
       "hash": "eaba6ac2001feb2a59f1fa698ca922a5a438524f7edadadcb487a3341da2dc52",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:13.260Z",
+      "checked_at": "2026-12-07T22:18:49.084Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -38,15 +38,15 @@
       "hash": "f9e23bf8bc8e97c03ba3758325fa7325810e06447eda07d3a41a57cf3579dd33",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:14.260Z",
+      "checked_at": "2026-12-07T22:18:50.084Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://support.atlassian.com/jira-cloud-administration/docs/integrate-with-github/": {
-      "hash": "9cabccf154d8554bcff4fa881e9ae119465279ffe7fa6805ec3432bc8ea0a1c8",
+      "hash": "9b29a8fdf1f698410062d7338137c871f9a2ebe5ec84d004d2f3b5844a385a67",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:15.260Z",
+      "checked_at": "2026-12-07T22:18:51.086Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "eb4fced3d5306d60012af97c8a3bb6e83a258e2be8d2cc2bd0f1c53e218423be",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:16.261Z",
+      "checked_at": "2026-12-07T22:18:52.087Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "06d902fb637df7c77bac5d7981a933c38a4024dd2b61ac48566f5415698bf0b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:17.261Z",
+      "checked_at": "2026-12-07T22:18:53.088Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "145b2b412597a083a3abbb5b780513bdb96cc1565abb465b8d5037a2a55ee237",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:18.262Z",
+      "checked_at": "2026-12-07T22:18:54.089Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "b62ca60933b3c3ee668d00e18c9c482f3d1d1bf4a9fe995a3deae2671a933736",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:19.261Z",
+      "checked_at": "2026-12-07T22:18:55.089Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "efaf9e3d39190d451362c74db418c419afd1ed857e55a41228e60be450e853c8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:20.262Z",
+      "checked_at": "2026-12-07T22:18:56.089Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -94,15 +94,15 @@
       "hash": "507a2882beb065dc468fb43ef84c684364184b9b377541d4d1840ff85a7fca7f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:21.262Z",
+      "checked_at": "2026-12-07T22:18:57.090Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

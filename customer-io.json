@@ -1,12 +1,12 @@
 {
   "card": "customer-io",
-  "updated_at": "2026-11-30T22:04:29.291Z",
+  "updated_at": "2026-12-07T22:34:25.121Z",
   "urls": {
     "https://docs.customer.io/accounts-and-workspaces/managing-credentials.md": {
-      "hash": "6e8de21756a3061fc107faf9efa5a9ba46ab21eb54d74230d599e79247f11ee2",
+      "hash": "12aab876bab2b95ee3c890110c9a6223d9726c4e3f9629b569c5fcf6ea6666c4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:44.843Z",
+      "checked_at": "2026-12-07T22:21:21.257Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -14,57 +14,63 @@
       "hash": "c81c62cb96acfb5ee06188a3cdb603dafbac3419d901629eb767c3011678281c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:45.842Z",
+      "checked_at": "2026-12-07T22:21:22.258Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.customer.io/ai/cli/service-accounts.md": {
-      "hash": "dccde73907ad1d4d4416549217ea269285b858704f805eb28f6b5b63d2813055",
+      "hash": "d45bac0c8549752e9f8676a3565be566adadb48cf16a73334be1321cbe85e92d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:46.842Z",
+      "checked_at": "2026-12-07T22:21:23.258Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.customer.io/integrations/data-out/connections/amazon-s3-data-out.md": {
-      "hash": "768a475f28325e61fdf8240924ef74d6fef00c85afc2b1bd84a81f4880f04d68",
+      "hash": "bf1862e85014a47fc594cfa256fd9411a9e2da3fcc306872a2d31b5b3bb75d77",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:47.842Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-07T22:21:24.258Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.customer.io/integrations/data-out/connections/gcs-data-out.md": {
-      "hash": "5bad5e35605be1bc49caaa5e7787423720d9c71ed8ebc7878d1654c226caac14",
+      "hash": "7e3d230d90cd4e39cad5db5f964a575e9eb586ff8b659b039e5c892d1acf98d5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:48.842Z",
+      "checked_at": "2026-12-07T22:21:25.258Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.customer.io/integrations/data-out/connections/ms-azure-data-out.md": {
-      "hash": "4740bb0718c6d549b07d86c9e0f2811b839089cc3578b85cdbddc6b5e840f1fd",
+      "hash": "7e4beccbd287ea3a9b35bbd2378fbda6fa6f25eee0bdcfe8c702334d03e509ca",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:49.843Z",
+      "checked_at": "2026-12-07T22:21:26.258Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.customer.io/integrations/data-in/connections/reverse-etl/snowflake.md": {
-      "hash": "a4de8bd1ffcfd6e5edb258a6a7e33ea6ee787f9ce39ed95fdf854467255c0fb0",
+      "hash": "c9aeb6f5426ffbb8a9ff7ffc1c55b17ce872d1c12635cb3f4bd63acff26493c1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:50.843Z",
+      "checked_at": "2026-12-07T22:21:27.258Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "8456d28872c061190a3d48b902c7be71024c40b9ae837cae1ed6a0567d969a96",
+    "outcome": "notice",
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/100"
   }
 }

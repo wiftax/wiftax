@@ -1,0 +1,94 @@
+{
+  "card": "workato",
+  "updated_at": "2026-12-07T22:34:40.950Z",
+  "urls": {
+    "https://docs.workato.com/en/workato-api.md": {
+      "hash": "c42c3377df74c421c09c72b373ffc536b4483d80adc3f4e1ce5397d5d2ea5b79",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:45.485Z",
+      "quotes_found": 3,
+      "quotes_total": 3
+    },
+    "https://docs.workato.com/en/workato-api/api-clients.md": {
+      "hash": "c19f00639f3d9b8c138d77422ac7f6de76a8cdbf787a01a44b08cdf165437ad6",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:46.486Z",
+      "quotes_found": 3,
+      "quotes_total": 3
+    },
+    "https://docs.workato.com/en/security/data-protection/secrets-management/iam-role-based-authentication-for-aws.md": {
+      "hash": "a3cd24af35a498a4b9d3fa59ea471a00bbfda75c4b1b6d5b8ccb4e118c807ed9",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:47.486Z",
+      "quotes_found": 2,
+      "quotes_total": 2
+    },
+    "https://docs.workato.com/en/connectors/s3.md": {
+      "hash": "b0a6c94c7806a9083db50d10605b3d212ab8c87ff0983230e26dd4917616c84b",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:48.486Z",
+      "quotes_found": 1,
+      "quotes_total": 1
+    },
+    "https://docs.workato.com/en/connectors/google_cloud_storage.md": {
+      "hash": "aed16e8f3d7c2ce1d678d9ba0cde078cbfb1aed8fa88df4d3d90d69623a35890",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:49.486Z",
+      "quotes_found": 1,
+      "quotes_total": 1
+    },
+    "https://docs.workato.com/en/connectors/bigquery.md": {
+      "hash": "ab059121463c2841a2c2c1dcb9b36c415a05d062d6cb052b17b3b38e8a0b4308",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:50.486Z",
+      "quotes_found": 1,
+      "quotes_total": 1
+    },
+    "https://docs.workato.com/en/connectors/azure_blob_storage.md": {
+      "hash": "dd140553eb9071b6e6c24dd3d0de996266d96feb98678ca450870b50e65795f1",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:51.487Z",
+      "quotes_found": 1,
+      "quotes_total": 1
+    },
+    "https://docs.workato.com/en/connectors/salesforce.md": {
+      "hash": "727c30fd6ede6a9608bcfcb90de6cfca481165927b1c68102fe3f6cc3a8a3276",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:52.487Z",
+      "quotes_found": 1,
+      "quotes_total": 1
+    },
+    "https://docs.workato.com/en/workato-api/api-client-apis.md": {
+      "hash": "31160080d3ace193de92fdfe7c619296d5cc042ac1d2dcbdcf7210259a8ad5a4",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:53.486Z",
+      "quotes_found": 2,
+      "quotes_total": 2
+    },
+    "https://docs.workato.com/en/workato-api/github-secret-scanning.md": {
+      "hash": "97dc1ae5412b468d0b2114533578ac7eef276b0cd49981cd0b97c8f93e88bcb4",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:33:54.487Z",
+      "quotes_found": 1,
+      "quotes_total": 1
+    },
+    "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "status": 200,
+      "ok": true,
+      "checked_at": "2026-12-07T22:18:00.800Z",
+      "quotes_found": 0,
+      "quotes_total": 0
+    }
+  }
+}

@@ -1,20 +1,20 @@
 {
   "card": "abnormal-security",
-  "updated_at": "2026-11-30T22:04:28.644Z",
+  "updated_at": "2026-12-07T22:34:24.305Z",
   "urls": {
     "https://api.swaggerhub.com/apis/abnormal-security/abx/1.6.0": {
       "hash": "3d072f69a323adf697e985125454c6fa37ed452b0de4df404017be5dcd63da46",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.995Z",
+      "checked_at": "2026-12-07T22:18:01.789Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://abnormal.ai/platform/whats-new/rest-api-self-service-token-flexibility": {
-      "hash": "43b046d9ad628da8fb88492d13e242e61bde72bf215e406ec079cc284572eabd",
+      "hash": "a18cbf4c6ef800480183a6890e265aa0cdb58428cfa1280d676f257d0a00e593",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:27.282Z",
+      "checked_at": "2026-12-07T22:18:02.249Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -22,7 +22,7 @@
       "hash": "a04362f91e9dd38d0840880e7a0ad08d17e5079b382b106eb58f074e316fa42b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:27.321Z",
+      "checked_at": "2026-12-07T22:18:02.691Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,70 +30,70 @@
       "hash": "f6bd8bd08da30b60f6f98e9db40bd4a52c0067cc6594d2691c632daafb25d505",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:27.663Z",
+      "checked_at": "2026-12-07T22:18:02.922Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://abnormal.ai/learning/api-based-email-security-features": {
-      "hash": "716b13a58d43363f18f468661f78da101fdb38f6a9c58e17a98b13809b33fe0f",
+      "hash": "a555aa2ebf5d5611dafa52d7e1b36007e251f44f353fc7256525f9e42d145b14",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:28.282Z",
+      "checked_at": "2026-12-07T22:18:03.264Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://abnormal.ai/resources/data-sheets/for-microsoft-365": {
-      "hash": "0922b7d8d35e09a2224e5dbd249ae057c4239f41540365828350925f7fe915d4",
+      "hash": "4cc972cffdd59f419ba441fe82c9e74cb7e7fc9924df01fa84147c2819296ff9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:29.282Z",
+      "checked_at": "2026-12-07T22:18:04.264Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://abnormal.ai/resources/data-sheets/abnormal-security-for-okta": {
-      "hash": "9c132ef5bb85b3aa251ecebf7e84d489a8355942fe33d319ad6548a1d541119f",
+      "hash": "3a22598a4950e8a338d01cb820af4c5ffff734f428d2d77ae0e7336db5ada566",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:30.284Z",
+      "checked_at": "2026-12-07T22:18:05.265Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://abnormal.ai/resources/data-sheets/cloud-platform-integrations": {
-      "hash": "e341c4092c533e2938dccd5c2ea01ea50ba8fbaeed9a9656acdbf2ef475bf78e",
+      "hash": "45a00c142fdf702b1e42efbc382b3d9771797165b6d9fca1a16c4a6ff95b1271",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:31.283Z",
+      "checked_at": "2026-12-07T22:18:06.266Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://abnormal.ai/resources/data-sheets/account-takeover-protection-google-cloud": {
-      "hash": "7654a716c62364458ff0ba9de2b082298b82fdf1cd1f5b9bef3841c22dae68db",
+      "hash": "e94b51e72a4a6677003ec60274a9635cb40149db09c5073dbb48ed6ce08d2cfe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:32.284Z",
+      "checked_at": "2026-12-07T22:18:07.268Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://abnormal.ai/platform/whats-new/portal-enhancements-abnormal-app-store-deployment-overview-and-platform-integration": {
-      "hash": "7b39e2afd067d962446cec70ebc9c97c6db08689286c41d29294d2bedaa3f077",
+      "hash": "717ccf4e82301ef1e3d597bc5acec197aabd4772e96dbeb97a30143d75ef0e98",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:33.284Z",
+      "checked_at": "2026-12-07T22:18:08.269Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "d03d9ce0926b6a477d2be496cb128346d6f4d9c302734cc43b20933e90ee1800",
+    "fingerprint": "07032266b82b17737d4e2eca4d3b9e4100daf1747a90f478af6d738e447bc3d9",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

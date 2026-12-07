@@ -1,28 +1,28 @@
 {
   "card": "rapid7-insight-platform",
-  "updated_at": "2026-11-30T22:04:35.256Z",
+  "updated_at": "2026-12-07T22:34:32.328Z",
   "urls": {
     "https://docs.rapid7.com/insight/api-overview/": {
-      "hash": "fb5ae97775600def4298b9a31bb181d094a44d373d862601a0e9f3817159c2c2",
+      "hash": "f0bfcf8436f85f094f5dfe6fd64745502ff56044e13110b870fa4bc904ed3864",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:29.428Z",
+      "checked_at": "2026-12-07T22:29:14.047Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insight/managing-platform-api-keys/": {
-      "hash": "9f52fa383749ca7ef6f1a537e580997e820ccb569091ee9b268bb71f4361202f",
+      "hash": "2159ada83e7ef0b88de8e3f1932b0b5de283ea02e50c6d5a2d861197cee8e068",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:30.438Z",
+      "checked_at": "2026-12-07T22:29:15.100Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.rapid7.com/insight/managing-multi-tenant-api-keys/": {
-      "hash": "72b2e43f81d9ce6a0931fef0e0583a496e68ec0761b78aea6034bdb5c75013c4",
+      "hash": "547d4654d7e3ec5859eab6bb232c01498fba5a6caf263105055bdf2076bbf793",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:31.439Z",
+      "checked_at": "2026-12-07T22:29:16.100Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "c8a2e1dd0a174234521cbb916275b809e383f33287950deca0c6775ea5df7104",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:30.437Z",
+      "checked_at": "2026-12-07T22:29:15.157Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -38,7 +38,7 @@
       "hash": "ee0af2c9ce4613d3db898d35d0e53c7e78b71b6bbc383dc8ac5c18241d67214d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:32.443Z",
+      "checked_at": "2026-12-07T22:29:17.101Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,7 +46,7 @@
       "hash": "c1c1f28c1d55742b3dd8d0f1dbeb6d61f60c4b4018310a725468384f68a746d5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:33.444Z",
+      "checked_at": "2026-12-07T22:29:18.101Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "94a37e163845652ccd31c326239ad255b4c6945325042553698bd5a9fa7368a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:34.444Z",
+      "checked_at": "2026-12-07T22:29:19.101Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "e80bee33cdd6e0248cce9d222a9d026bf1f2b4a722cb94f7049d92f741184a56",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:35.445Z",
+      "checked_at": "2026-12-07T22:29:20.101Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "487c6733a8e98f4be1a9c0ba9361c17498df2ebeaaa0a52ba8f3503378b32b3e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:36.445Z",
+      "checked_at": "2026-12-07T22:29:21.101Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "ec6a4294dba1c6e8b145f46bced973ffe2a325bd3e3896f3bba4bb546e668cd7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:37.446Z",
+      "checked_at": "2026-12-07T22:29:22.101Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "135371f26a1c517798b76ad8263e2f52a4660d1aaa12d634289e7412cb881431",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:38.446Z",
+      "checked_at": "2026-12-07T22:29:23.101Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,55 +94,55 @@
       "hash": "a3682e712b8965edd3d9229446a5de4468fd972c04dae08c89a16714268bf822",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:39.447Z",
+      "checked_at": "2026-12-07T22:29:24.101Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/aws-cloudtrail-sqs/": {
-      "hash": "d99ea5d2f216cdfe49ba3ca07c87dd40f6f063284866a80b4070d1bd6c95021a",
+      "hash": "dabb9137e97ba09e3c7f78d81d49c8866996127a288ae40eada183b731eb9121",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:40.448Z",
+      "checked_at": "2026-12-07T22:29:25.101Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/access-aws-resources-with-ec2-iam-roles/": {
-      "hash": "3972c7c432446cdcd3fe9ce8021180d4d6cd74967d9a8c634c915a9a91a0285f",
+      "hash": "22acf7dca7f6091b9c2b5fd9317d17f3dcc6400308c2cc301636aae645e91ac4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:41.449Z",
+      "checked_at": "2026-12-07T22:29:26.105Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/microsoft-azure/": {
-      "hash": "9273b525ade79bb19b92a0b22d69cd125e45ef674fe93278d9ef837b744fa882",
+      "hash": "e2c935b5854bb75dea6ec3f90dcd9e67f58c531f150615b713f3deaa9e564fa2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:42.449Z",
+      "checked_at": "2026-12-07T22:29:27.117Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/microsoft-office-365/": {
-      "hash": "ff1e2e65fbe255eb9d26ae5c5f937c41925a6850cdc22452e05ff7bd49aea6d8",
+      "hash": "32bbca40be130650d5d08d67197e58c6be9248d464b86a88ded569c5325018a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:43.449Z",
+      "checked_at": "2026-12-07T22:29:28.160Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/google-cloud-platform/": {
-      "hash": "1ece9179c5561c330c15be9e7fab7a15ca927cda7ea89f8f9533045884a61766",
+      "hash": "8691dae09b58ad4f0bc28c0e2253990c081868cc63dd681ccefb6f92b6755a80",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:44.449Z",
+      "checked_at": "2026-12-07T22:29:29.159Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.rapid7.com/insightidr/okta/": {
-      "hash": "41d7f78e5ab8d61374c84105879c67dfb157bf8a0feabf560a6c5dd466d069b4",
+      "hash": "b631e5697d3e65ed6ef8793c44cf1cb6ef6dd4f1212a8198f8b243a02ec1e996",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:45.451Z",
+      "checked_at": "2026-12-07T22:29:30.160Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,7 +150,7 @@
       "hash": "80ceaee064470f57edb86a5bb23d51e31b99c9a22d81df96f070b1e8cb13892c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:46.452Z",
+      "checked_at": "2026-12-07T22:29:31.159Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -158,31 +158,30 @@
       "hash": "27f8acf8d679e7c3af32a6b269ea03d3b9ba7a56527d0f3ae5f019f74428ad46",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:47.452Z",
+      "checked_at": "2026-12-07T22:29:32.159Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://discuss.rapid7.com/t/56971.json": {
-      "hash": "e41ddb92314c7187a3c8a60e532b8ee1f2235e190f989cb775e13d92dfc44a36",
+      "hash": "45ad5ae5b6c295a3a528851a63220a923b4af3e6c8a296f3c4486046744f8ee2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:59:41.152Z",
+      "checked_at": "2026-12-07T22:29:26.104Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "594aa9e37c60604a0bf7697cda45d37733701d4df53c29340bd56e393811e862",
-    "outcome": "refresh",
-    "at": "2026-11-23T20:43:16.596Z",
-    "url": "https://github.com/wiftax/wiftax/pull/92"
+    "fingerprint": "79bd7ffe2f23c106820a5754e08ba1f983f71c4f13cf9217830008f7e439a659",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

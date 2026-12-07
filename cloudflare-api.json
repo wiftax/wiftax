@@ -1,20 +1,20 @@
 {
   "card": "cloudflare-api",
-  "updated_at": "2026-11-30T22:04:29.199Z",
+  "updated_at": "2026-12-07T22:34:24.996Z",
   "urls": {
     "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/": {
-      "hash": "428c169698de004d1e5cadb3a6e66706c22311e283e4cd9b0a3153be22e700d8",
+      "hash": "3c907783d8aa1cc36115665b581887ff98839a924bbfabf36784d158688bbe2a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:55.849Z",
+      "checked_at": "2026-12-07T22:20:31.113Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developers.cloudflare.com/fundamentals/api/get-started/account-owned-tokens/": {
-      "hash": "e57fc0bf50ecb2bae399abdc663d550da6ada51118055c3e557c817bde5f208d",
+      "hash": "0c31a8d3b6a8eccd429f06e02c9810128933d434bd6ad5763b42d4cd71a018ee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:56.848Z",
+      "checked_at": "2026-12-07T22:20:32.113Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "9088273da2ec2363f94dff33bd49a74d1fcac168afb5a117d07e940f0436a256",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:57.849Z",
+      "checked_at": "2026-12-07T22:20:33.113Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "a90803dc43da92dfa5dd8ee3587f2ddc7b1dc1cec126048b8d704fca540973a4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:58.849Z",
+      "checked_at": "2026-12-07T22:20:34.114Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "1e97aa731899f52c0bc5938f28375b04f06f6b77be3099de24727f5eb2d82a3e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:59.849Z",
+      "checked_at": "2026-12-07T22:20:35.115Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "2c8370649cd61b2e334fbca23b9f67a0cc59d328416fc51bf348042777dc8ac0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:00.848Z",
+      "checked_at": "2026-12-07T22:20:36.116Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "908d2d7fa5190c44ebc80f23dedfec40eedb6e0f8d5aa2591d53af8b7e615ba0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:01.849Z",
+      "checked_at": "2026-12-07T22:20:37.116Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,47 +62,47 @@
       "hash": "0b146e293e4fa517a69c4de77a4b87b089f478e711502ead8484f4a0a6a29633",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:02.850Z",
+      "checked_at": "2026-12-07T22:20:38.117Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/create/": {
-      "hash": "a35bbfc7af87936c67ac709f5c7d415f7d21208aa7decb4a8c70a4fc0ead7c55",
+      "hash": "fd1603d02ac6b382484e2f6f5eadc9d3eb7b62f59e41d6b9d1e3343c92abdd94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:03.851Z",
+      "checked_at": "2026-12-07T22:20:39.117Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developers.cloudflare.com/api/resources/user/subresources/tokens/methods/create/": {
-      "hash": "6d246814a0c125f52ae63f50a06a3cc96a14b0ce05fb17214881eca31b37497c",
+      "hash": "bdc150d49080e8fef9df36a7493190e8fbd43f6c8a6cb73baafb7cf57936aba0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:04.852Z",
+      "checked_at": "2026-12-07T22:20:40.119Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/api/resources/user/subresources/tokens/methods/delete/": {
-      "hash": "2be8dac967148e6ab3bb64e1a84fe9f24ab07b0bed989e73960f1f427ea76cf6",
+      "hash": "660c0579efa9d20aab8e18ce6c1663b0cccada64dfe7a218ae4037955bfab384",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:05.852Z",
+      "checked_at": "2026-12-07T22:20:41.119Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/api/resources/user/subresources/tokens/methods/list/": {
-      "hash": "24bb01c25dd1723a2a1960bc3294fe3d9a04e08d37fc07907b9c0f9c788cd46a",
+      "hash": "ba5b0505a2e5bf63443a54e93d0c5ced8bb40b10448b29d1e91b3c01066a335a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:06.852Z",
+      "checked_at": "2026-12-07T22:20:42.119Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

@@ -1,20 +1,20 @@
 {
   "card": "zluri-identity-governance",
-  "updated_at": "2026-11-30T22:04:43.386Z",
+  "updated_at": "2026-12-07T22:34:41.915Z",
   "urls": {
     "https://developers.zluri.com/reference/authentication-1": {
       "hash": "e912befe963399bcf8c0d1b4b232b9fd496c2452bf036ff518457ad133ca9cb7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:02.829Z",
+      "checked_at": "2026-12-07T22:33:58.587Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://developers.zluri.com/reference/introduction": {
-      "hash": "4703c6f1f2edc1e280d1dc150440a24aa3cd4d021282253b3d993fde7288f736",
+      "hash": "65e15857a9c4b15e90c4dfbc0d1a48efcc6a10a23f6a0247989dd194f8fef739",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:03.838Z",
+      "checked_at": "2026-12-07T22:33:59.587Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,142 +22,142 @@
       "hash": "f551d30db64ff59b81eaa17a01bd35f1b8e50b4c176b5b9d3dde262ee151911a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:04.839Z",
+      "checked_at": "2026-12-07T22:34:00.586Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://help.zluri.com/docs/connect-microsoft-active-directory-to-zluri": {
-      "hash": "e9116a8dfe5e80a7e0a3e4ab3522deb44743a927d3ce22cb7f1b83bfe44ae844",
+      "hash": "336a03498da23f1f519eac0a72fbe15ad497b6aa8dda153798055e0805ca022d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:03.755Z",
+      "checked_at": "2026-12-07T22:33:59.497Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/windows-agent-deployment-manual": {
-      "hash": "f2f229895fd295d8b38f0aac3dfae537c7a7b64073d7809bd4a3e27137d4aad0",
+      "hash": "66ff70b2a92c0d00959627a410376904109a3a76f0b40915aa836fd179214ea9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:04.756Z",
+      "checked_at": "2026-12-07T22:34:00.496Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/aws-management-console-connect": {
-      "hash": "9df51e87abe9604c5c737c762b8cbe49df8f41f43b61075710f683006f053fa3",
+      "hash": "adcd1214aa3641bec53a04966ea674782b8a625198525826f8be3ca044c44b94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:05.827Z",
+      "checked_at": "2026-12-07T22:34:01.496Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/aws-identity-center-connect": {
-      "hash": "18fe65a3d738c7729eead783d386d6bc4b45b8a25e286b8d5dd5ba90afcb61e3",
+      "hash": "77976a35bcb9a681645400dc6f14351ca965b59bb664c2deb58ae66bc889792c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:06.828Z",
+      "checked_at": "2026-12-07T22:34:02.496Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/gcp-connect": {
-      "hash": "ef59e4e88449709cdd1ef7ef58b8aa48e1f839a7c20243392102dd3db4bab445",
+      "hash": "158a3e9b1cad3a5e5e331ed81d9f9548d572f05ff2eeb92a2c2e6d8a87886ab7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:07.918Z",
+      "checked_at": "2026-12-07T22:34:03.497Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/connect-azure-ad-to-zluri-oauth": {
-      "hash": "ccdbeb22855693686aa971a2d450273576e21bf0c350448b4be74793501d1786",
+      "hash": "74ca426ac4fd5a226414d32215d5c10058d5e15ae7bf46521ec5037ee78708e1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:08.918Z",
+      "checked_at": "2026-12-07T22:34:04.496Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/connect-azure-ad-m2m": {
-      "hash": "2caa9970e3f3267ab4b53611b894f676aeca6d860c256ddd1f361a00ab2446dd",
+      "hash": "22f026c05befbe22a6ab8331103be40f405377074335403099bc0f8d7071b38f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:10.006Z",
+      "checked_at": "2026-12-07T22:34:05.581Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/connect-google-workspace-to-zluri-oauth": {
-      "hash": "95fef9b3f41664abc98c7d25db2093400ec62baadefe07f5656049b42092afec",
+      "hash": "9831b868b3adf72b5cc7a941a3d4edd50e0522d93768e51629b256b5a4d1f174",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:11.005Z",
+      "checked_at": "2026-12-07T22:34:06.581Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/connect-github-to-zluri": {
-      "hash": "b6c412404589cd6091fb43613b41a3566e11d31dacc08073eb191365e8d9fe02",
+      "hash": "87bcfa0a70beb2f2250de056fa3a44bb57a47a5267499682edd55a5ce3f61a06",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:12.005Z",
+      "checked_at": "2026-12-07T22:34:07.581Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/connect-github-enterprise": {
-      "hash": "fd9e6e7250b8ceb9cc58a69a031bd3b2bacf0545b028bc7c6172582118e5c15d",
+      "hash": "857aa8dc4b25f27394fc8c9a894b81899bd657978590eecab67c83f5ca80cf7c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:13.005Z",
+      "checked_at": "2026-12-07T22:34:08.582Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/connecting-okta-to-zluri": {
-      "hash": "4f9ec7e0a690623894c2ae09b3e42334bdd608a1d0909726f4ed3708d374d19d",
+      "hash": "4e0d30d4b1c878c568ebeeda8f918074a9f2ee2fdc059890d143148dc0ebfa57",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:14.005Z",
+      "checked_at": "2026-12-07T22:34:09.582Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/connect-okta-m2m": {
-      "hash": "d06d444d26ed755320d32ead0f455b064875702b06aefc3e3c876380d8f7d587",
+      "hash": "b729e5ca0724caae25ab298a4edf888370888d4764fd806e5addd573d75667a1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:15.005Z",
+      "checked_at": "2026-12-07T22:34:10.583Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/connect-salesforce-form-based-new": {
-      "hash": "5e24cf9f6fd4276733b3d9f473ef2600d5ed05daff28397cbbf58b9ffc535f58",
+      "hash": "9d09216b8cf1d5e48f3a921754d27b2751fd16480aee74648f4b14bc0a184169",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:16.031Z",
+      "checked_at": "2026-12-07T22:34:11.584Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zluri.com/docs/connecting-slack-to-zluri": {
-      "hash": "819bb463c7c857e59c342a379a76b785238ebca3dd065eeec981f964d9841da0",
+      "hash": "37849cdfc354719bf8a3df61f78aa1b1c45347a876a38d4e9b10506433992f64",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:17.031Z",
+      "checked_at": "2026-12-07T22:34:12.585Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.zluri.com/reference/rate-limits": {
-      "hash": "8e42a58c62b1d23de7342d738fdfcf7b79505ac6328d848db81058d17a8321d8",
+      "hash": "01df3cf319f6b26508f06373b386e8e164e9edcd1cf4b9b5ebb4750fbd23b1a2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:11.351Z",
+      "checked_at": "2026-12-07T22:34:06.738Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "263ca8e2315e9fe6a0dcfde35ca627df9d44ec1447879d5b6f9ea24ce0ac2759",
+    "fingerprint": "31661c8b8a79491b790f635ee663a641ec067c7acc3a74aac1f0679c3343feb3",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

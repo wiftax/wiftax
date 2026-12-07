@@ -1,12 +1,12 @@
 {
   "card": "cisco-catalyst-sd-wan-manager",
-  "updated_at": "2026-11-30T22:04:28.973Z",
+  "updated_at": "2026-12-07T22:34:24.720Z",
   "urls": {
     "https://developer.cisco.com/docs/sdwan/authentication/": {
       "hash": "a43e66a610ba3d197f2052f30fcc20f5c0b70a3154714b999efaaa2a4a2ae36f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:35.782Z",
+      "checked_at": "2026-12-07T22:20:11.965Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "c1d94a9e6a8a2a80dd5a6062d1f60f17e9e464ac5c8a9bc1169b839d33afa898",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:36.783Z",
+      "checked_at": "2026-12-07T22:20:12.965Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "aa11242de7b9d37561a6e46501a3c489d5745fd565a321a47e7c730531509a94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:37.783Z",
+      "checked_at": "2026-12-07T22:20:13.966Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "a1df40480e21dd08f599d2c11040018083ef33730901580d1242dcbc2e093ab2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:38.783Z",
+      "checked_at": "2026-12-07T22:20:14.965Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "c3b79d2e1391a52b4d1090f8919b0aecacbf19c1e8c95fc10823a992e75a9290",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:39.783Z",
+      "checked_at": "2026-12-07T22:20:15.965Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "e958a9579093e358cff8940325ece38a93a7eee093f7b1f0228c24dbe213781d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:40.783Z",
+      "checked_at": "2026-12-07T22:20:17.390Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "960e2d0ab3a45b36e2d7b24fa14ba522ee14ba292dce85c5a33597319795034a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:42.379Z",
+      "checked_at": "2026-12-07T22:20:18.390Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "4ea7b2519fe716b4e223e1c2cd4d4055a2e390c31bce8d778697f39ee25f2421",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:43.530Z",
+      "checked_at": "2026-12-07T22:20:19.513Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

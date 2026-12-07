@@ -1,12 +1,12 @@
 {
   "card": "cyera-data-security",
-  "updated_at": "2026-11-30T22:04:29.359Z",
+  "updated_at": "2026-12-07T22:34:25.212Z",
   "urls": {
     "https://docs.delinea.com/online-help/integrations/cyera/cyera-configuration.htm": {
       "hash": "5f8a341bdb15ba4e4567d17c1d471b281c15f09110c66ac75e2de7c8383b2b06",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:12.157Z",
+      "checked_at": "2026-12-07T22:21:48.620Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "88a451d8e9dc074cecddf2e582a83a6a5aed0f5fc9a9191f67543fdd7766e121",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:12.438Z",
+      "checked_at": "2026-12-07T22:21:49.002Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "286b8d20b9575dc5e70f5b16c878ed5427f1441ba5751c8d823e72d4e5c4d8c7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:12.499Z",
+      "checked_at": "2026-12-07T22:21:49.101Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,46 +30,46 @@
       "hash": "a8fadf5f4392ccae514371cf4c6b5a5e0d4f423fe47a08116f53afefd2ad97f1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:12.598Z",
+      "checked_at": "2026-12-07T22:21:49.288Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.cyera.com/partnership/microsoft": {
-      "hash": "7acac88771ae1bd56e847f223c7e4c69760f6c75cc51ac67dba32284b7159aee",
+      "hash": "a9fd6a5f2a50e97a9260a6e856d502fa82cdb6751821cbb597605de0795a3ce8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:13.040Z",
+      "checked_at": "2026-12-07T22:21:49.780Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.cyera.com/partnership/google-cloud-platform": {
-      "hash": "4fefe420989377545834de3059f6dadfa83920e911a7660393c3142d373c663d",
+      "hash": "3864cec6dd7a1e61433c5fbb4c56a5300af9fed37fee995caf08b2b29e7680bb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:14.041Z",
+      "checked_at": "2026-12-07T22:21:50.780Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.cyera.com/blog/reinventing-on-prem-data-discovery-and-classification-cyeras-connectorless-approach": {
-      "hash": "a5bbb6fd0d484dc81ce7a546510a64a5658dce04c2637a28fd2799675831125f",
+      "hash": "27fd90475d2b22bfbb54cf7257452ac9bcb34722c5de17f2ca38cd209d5db0fd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:15.042Z",
+      "checked_at": "2026-12-07T22:21:51.780Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "06d0d504d856d1ac5d6cc0506f8672ad20aced9fcefe88073132a3214d158a21",
+    "fingerprint": "e1c9c9490a43e07224c88399689b2b02d5ee4937bd49e45e96b4fc5a58a1d9dd",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

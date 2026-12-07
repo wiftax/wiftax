@@ -1,20 +1,20 @@
 {
   "card": "paperspace",
-  "updated_at": "2026-11-30T22:04:35.151Z",
+  "updated_at": "2026-12-07T22:34:32.193Z",
   "urls": {
     "https://docs.digitalocean.com/reference/paperspace/api-keys/index.html.md": {
-      "hash": "ee419771319391c4e017b21698b6f4a1f1b253d89136cf19391b62e69b7dfc10",
+      "hash": "a675c3fa9d7fcadfd58831fd7f2cf095079b47d82d739fab9142b083e9190817",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:45.795Z",
+      "checked_at": "2026-12-07T22:28:30.212Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.digitalocean.com/reference/paperspace/api-reference/authentication/index.html.md": {
-      "hash": "769fd3e28f4335999c83dec554df0291839e034d01e1718348592cb7fe8def33",
+      "hash": "432d6cede4ec154eabf0145c86ea785dd71a6041a1efd646ff70ea62d1bc740e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:46.794Z",
+      "checked_at": "2026-12-07T22:28:31.212Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,87 +22,87 @@
       "hash": "d311077504ca11261c866496a3a9752c59a3bc48236899c0d16b8fa4dfadd1bf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:46.724Z",
+      "checked_at": "2026-12-07T22:28:31.275Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/products/paperspace/workflows/how-to/connect-to-github-app/index.html.md": {
-      "hash": "209995ec6a68cd076237374d5c21f4528ecedb0f427895b6f68f05af898e81be",
+      "hash": "4d38aab55f51ffa6408a87edee3de53600fb328b9482ce8483250fce2c686de5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:47.794Z",
+      "checked_at": "2026-12-07T22:28:32.212Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/products/paperspace/notebooks/how-to/add-storage-providers/index.html.md": {
-      "hash": "75e183bfbf99e58a77ff26bd68d1a3f5bddca8cde722ae3b87e9957effd95f1b",
+      "hash": "fc47367dfb3a09d4c8bdfe7ce22ce508a37c1db5e69ef9aa49a99a70fd72b708",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:48.794Z",
+      "checked_at": "2026-12-07T22:28:33.213Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/products/paperspace/notebooks/how-to/connect-data-sources/index.html.md": {
-      "hash": "bca1e52ae68e6e268d9f69211fd791d260f3ac6504af0586a80250fef7e89816",
+      "hash": "56411bfe9975be1f1d726c4a3804f989b801fd08a8cf98e4e543e37dd4b81bf5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:49.795Z",
+      "checked_at": "2026-12-07T22:28:34.214Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/reference/paperspace/api-reference/storage/index.html.md": {
-      "hash": "0875f9af3a69c600c2994305b6d282b055acb2209ba6d157f1279bfbab797ac6",
+      "hash": "624db0a731f0f57ac3537bc8efc4ae4c92d7ca80406a8589a1d038a02ee61fad",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:50.796Z",
+      "checked_at": "2026-12-07T22:28:35.215Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/reference/paperspace/api-reference/container-registries/index.html.md": {
-      "hash": "dcf28eeab3adb7b03b05d1621d1427d560e904adcf27a776ddd0bc65615b1502",
+      "hash": "ae2ec070b1dbd5a7a773879e0034e3ee03b34cb90ed75ccdc00fc24bb3022f94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:51.796Z",
+      "checked_at": "2026-12-07T22:28:36.216Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/reference/paperspace/api-reference/teams/index.html.md": {
-      "hash": "ad9cf796fbb7a780a51c2b48331967a1bec75dd940bf9b9f97f4aa36a1c007b7",
+      "hash": "cd156d04ebaa58c257d0429083e9684fe388542ef0d6bdd902c5064ab1885a1b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:52.796Z",
+      "checked_at": "2026-12-07T22:28:37.216Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.digitalocean.com/products/paperspace/accounts-and-teams/manage-teams/index.html.md": {
-      "hash": "f8d2f24ebc13ec3a9f12d81f204e0fd958d39b2838ca8bea9eff8ebc2f4d088f",
+      "hash": "1f6c71f8a7b18187058e0ff83651d9b92476844d853250a5dba164c8be39e5bb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:53.797Z",
+      "checked_at": "2026-12-07T22:28:38.216Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/reference/paperspace/core/install/index.html.md": {
-      "hash": "c59ae2434654d97736a5506f31f5242712c29fd84e53c0a0691b6c4ab1c8a1b1",
+      "hash": "c12a0f3bfa65a63de5432f98bd97fa3b705bbb851e69ca9e06f08aef35e8174c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:54.796Z",
+      "checked_at": "2026-12-07T22:28:39.216Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "cd293ea749544cf66c19473d0d362ebb93f8f51d22f922165eb5ba17ea7e4ac8",
+    "fingerprint": "6edca799f0b45132a11e92b50a225f5c0dce5ee6c1c5b145fb6a635bcef8104e",
     "outcome": "refresh",
-    "at": "2026-11-30T21:48:17.037Z",
-    "url": "https://github.com/wiftax/wiftax/pull/94"
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/101"
   }
 }

@@ -1,44 +1,44 @@
 {
   "card": "google-cloud-iam",
-  "updated_at": "2026-11-30T22:04:31.882Z",
+  "updated_at": "2026-12-07T22:34:28.190Z",
   "urls": {
     "https://docs.cloud.google.com/iam/docs/workload-identity-federation": {
-      "hash": "f2f239aa576771a5a767eefbec40f6e2668fed7ed49c60d3063f353f3c2a2b28",
+      "hash": "f52701b6938270f66e2ece172bbe0c6611185f54188b232ede693b05eda357ba",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:06.154Z",
+      "checked_at": "2026-12-07T22:24:49.171Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.cloud.google.com/iam/docs/workload-identity-federation-with-other-providers": {
-      "hash": "cc9165d5debd14df19c62660a1eba9953b56ea598625e8cdd04f40151ec4a33c",
+      "hash": "bad0f80d4fd5b06219911cfabd10e2f746e980feeb2bb95ac1fa3f14c85a5fe9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:07.154Z",
+      "checked_at": "2026-12-07T22:24:50.178Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cloud.google.com/docs/authentication/get-id-token": {
-      "hash": "32f5b566f1c737dd6a9289a018980a8d1e5ee4d9d15df563d35d0599fe8f5915",
+      "hash": "578a2fa11a60d604664232ad8b1723556c43547221858d908c3a0df7a0f5966c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:08.154Z",
+      "checked_at": "2026-12-07T22:24:51.178Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cloud.google.com/iam/docs/create-short-lived-credentials-direct": {
-      "hash": "7119ad346b1c672d6293caed6dfdce10574d830841f0f3fff6007ba638dfabd5",
+      "hash": "792746f30f8e1e8df9df9375c654a71f410e7316591ee0c3c664a571087b8169",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:09.155Z",
+      "checked_at": "2026-12-07T22:24:52.179Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cloud.google.com/docs/authentication/token-types": {
-      "hash": "9122d1a00c4eb5cdc3570bcdd71b46d0a402fe372c5ed65e38cd7fe12af7369c",
+      "hash": "f4c55510817047c194e2e8ca702c5980deae8d2b68a1ceb867f0910657a9b089",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:10.156Z",
+      "checked_at": "2026-12-07T22:24:53.179Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,62 +46,62 @@
       "hash": "afcc283b5c58f2fcc147b34a56a98cef21026f2a76883877e1a9c36aae3ff33a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:49:30.373Z",
+      "checked_at": "2026-12-07T22:19:05.599Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cloud.google.com/iam/docs/keys-create-delete": {
-      "hash": "97de0c38277e9870f09907f017ac9a3ffbed751b6eabd992c5682dbfde9dffb5",
+      "hash": "76a5daea5bcb2bd71d3015c1ea0e85a1dd9e05ec23caadc2fdf02a7eeb084134",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:11.157Z",
+      "checked_at": "2026-12-07T22:24:54.179Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cloud.google.com/resource-manager/docs/organization-policy/restricting-service-accounts": {
-      "hash": "779baf3796e7f9d36b6746499a76ec8a7f935561fc962d91265fad3d636196d2",
+      "hash": "6ad91efdb519ef7f75cbf6ccbcd9fea262a094fa6bc063b3c7d6af770d06964b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:12.155Z",
+      "checked_at": "2026-12-07T22:24:55.179Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cloud.google.com/iam/docs/best-practices-for-managing-service-account-keys": {
-      "hash": "fa8fa40f317e12198eb77ebfd22154704e63b8b0a39da867cb8186f705529acd",
+      "hash": "a1e91e14322e049eb64685c4bfae5e018c6c43ae167221e2d965f4f3b43de413",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:13.157Z",
+      "checked_at": "2026-12-07T22:24:56.179Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cloud.google.com/iam/docs/overview": {
-      "hash": "ce319dc59e434052a1b5c84ead708ac77ed543561a27aeb76e77599ce061e4d9",
+      "hash": "44349f428c15691c5ac1daea27f9b1591db2c903074b1105ed06a79638f9251f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:14.156Z",
+      "checked_at": "2026-12-07T22:24:57.179Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cloud.google.com/policy-intelligence/docs/activity-analyzer-service-account-authentication": {
-      "hash": "743255254f74ae3b3a4da7aef0fb14e25d00e4d4feac8ff71742dd4c856d31a7",
+      "hash": "66e625dfc5986a48b99d4d1c64464bc815290208a27a9f571e1cb357c4e17662",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:15.157Z",
+      "checked_at": "2026-12-07T22:24:58.180Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "966302278a7918d93b2041962d12dfcffdbc237d4a1e6ebe90b5e48dfe020d97",
+    "fingerprint": "ebb78aa9c15640956c38eeb70e4946f510f6d5d7e1adc4de9ca2830c26311ef9",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

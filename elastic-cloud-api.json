@@ -1,12 +1,12 @@
 {
   "card": "elastic-cloud-api",
-  "updated_at": "2026-11-30T22:04:30.548Z",
+  "updated_at": "2026-12-07T22:34:26.652Z",
   "urls": {
     "https://www.elastic.co/docs/deploy-manage/api-keys/elastic-cloud-api-keys": {
       "hash": "33c8ba5f82a8fffd5cdc986ef73b98b38b3fda45da51bba132e918f01919e9d7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:38.883Z",
+      "checked_at": "2026-12-07T22:23:15.890Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -15,17 +15,17 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-11-23T20:48:39.317Z",
-      "checked_at": "2026-11-30T21:53:39.883Z",
+      "checked_at": "2026-12-07T22:23:16.891Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://www.elastic.co/docs/api/doc/cloud.json": {
-      "hash": "7ca8d231a06c1f34fc2218e6b1212ea26c5615f1419c3f6c65c423156ec34ed4",
+      "hash": "12330832772ae6fd81280cf428d9864c184f9f0aac9cb3e92bcc0e248374ee99",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:40.884Z",
+      "checked_at": "2026-12-07T22:23:17.891Z",
       "quotes_found": 3,
       "quotes_total": 4
     },
@@ -33,7 +33,7 @@
       "hash": "a81c8f797288c0fe2e8ef511bceb95472af5ce95c4864f1843eae006cf6bec1a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:33.887Z",
+      "checked_at": "2026-12-07T22:23:11.378Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -41,7 +41,7 @@
       "hash": "2e811ef669143f585ec43df4e498eed050ccbed89203434507c26a48e96d0a50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:41.884Z",
+      "checked_at": "2026-12-07T22:23:18.892Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -49,7 +49,7 @@
       "hash": "05dfcf7e491877e824bf8360c833e49fc5c21365bd9e9c05efdbd4987e9ddecb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:42.885Z",
+      "checked_at": "2026-12-07T22:23:19.892Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -57,7 +57,7 @@
       "hash": "9fa57c0970c9e4ed0750f4ca9335ef656d8b4985d1bb1a814d451cabd54860ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:43.886Z",
+      "checked_at": "2026-12-07T22:23:20.892Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -65,7 +65,7 @@
       "hash": "dd024067d43b0026da9594048a985bca1977d44acf400a45c65cc54ee0fde1da",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:44.886Z",
+      "checked_at": "2026-12-07T22:23:21.892Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -73,7 +73,7 @@
       "hash": "09eae688f1b15c8720ebaa60c5a09a1d576b42c718d9e13e44144c32d9a3dbda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:45.887Z",
+      "checked_at": "2026-12-07T22:23:22.892Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -81,7 +81,7 @@
       "hash": "a01768e2eb7bd011923213b18065f87b60e4455548d86c38fa2fdbebdb9c81e8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:46.888Z",
+      "checked_at": "2026-12-07T22:23:23.893Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -89,23 +89,22 @@
       "hash": "4bb309d5b622890c8d79f861f64c9385f54125c88c4f9c399eb619cc436fa161",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:53:47.888Z",
+      "checked_at": "2026-12-07T22:23:24.893Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }
   },
   "last_assessment": {
-    "fingerprint": "a6a9e0e1bfdb569e2a4d6d3be994db6348c336df74c9087919b92d9ed5740853",
-    "outcome": "refresh",
-    "at": "2026-11-30T21:48:17.037Z",
-    "url": "https://github.com/wiftax/wiftax/pull/94"
+    "fingerprint": "f4947fb0f35265cd7eaf4ab5c4e29c62af188301926c778d660f08556792ef84",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

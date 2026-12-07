@@ -1,20 +1,20 @@
 {
   "card": "fortinet-fortigate",
-  "updated_at": "2026-11-30T22:04:30.953Z",
+  "updated_at": "2026-12-07T22:34:27.134Z",
   "urls": {
     "https://docs.fortinet.com/document/fortigate/8.0.2/administration-guide/940602/using-apis": {
-      "hash": "a5ffc3be3a7e6a83f688f5eff2ebbf0a3ffb37d41b73295517bcf5dd64e531da",
+      "hash": "8ef7635e23651921b69766bbcd91613d3ba23799cc415d378f1df9e89ae6f224",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:32.912Z",
+      "checked_at": "2026-12-07T22:24:15.116Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.fortinet.com/document/fortigate/8.0.2/administration-guide/399023/rest-api-administrator": {
-      "hash": "a26c8c2ed10d2c53bc99cae97c49a47c50b7d47dfee2653089dc1114bdcbb74b",
+      "hash": "2121ded0185fa3b01cf6a6d04eae1b6f4c555c301a8f48295c1bdce0ff3ceb77",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:33.911Z",
+      "checked_at": "2026-12-07T22:24:16.116Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -22,95 +22,95 @@
       "hash": "5cc4bcd879447c8b0a70bb215a1e794b032e49288e84e02ba6c48a749630ccf4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:33.796Z",
+      "checked_at": "2026-12-07T22:24:15.929Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.fortinet.com/document/fortigate-public-cloud/7.6.0/aws-administration-guide/619567/configuring-an-aws-sdn-connector-using-iam-roles": {
-      "hash": "d1dbc4da28bf341c30d8869fed995a49f2299e817e94f7a7e952ad6c9f1d1674",
+      "hash": "8ec7503bbf654baaf01132e9d5e0eaaa3db68b1fd93721836f9f7fe12c6260e0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:34.912Z",
+      "checked_at": "2026-12-07T22:24:17.117Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate-public-cloud/7.6.0/aws-administration-guide/374400/sdn-connector-support-for-aws-sts": {
-      "hash": "7ab65fe085fc108785c2de49029ba5985af377a0da58c18b4fa24c0a362966ef",
+      "hash": "07b5a781e8ff2b406965f667d181fc9cd9090ffd03f570b01f7743775d071e56",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:35.912Z",
+      "checked_at": "2026-12-07T22:24:18.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate/7.0.0/new-features/374400": {
-      "hash": "2206f6d1bc4c5213e7805e2c91e05e1e2f662638d373ba3c96c210cf93779168",
+      "hash": "7423794618f33869f1dad56a7f942736a1f866e672d4d0f42d8ea373949ce2d8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:36.913Z",
+      "checked_at": "2026-12-07T22:24:19.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate/8.0.2/administration-guide/642352/aws-sdn-connector-using-access-keys": {
-      "hash": "ef2f8472d938d80bd6f29a80687747d88e3e57fdcdb20c963ee0ac6a9c0df46d",
+      "hash": "d1fc44f958133340cf9f13810d96f6c65dd735003861b35a0e2b5c9980372596",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:37.913Z",
+      "checked_at": "2026-12-07T22:24:20.117Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate-public-cloud/7.6.0/azure-administration-guide/236610/configuring-an-sdn-connector-using-a-managed-identity": {
-      "hash": "d89bb7284c4e3c0a96f83ee0085ca5875e9cdfa22e5d4f6cbde9333ee2773059",
+      "hash": "b17755aaa14096ede0f02338c9cd0758f683ebd48b33883e918650aa2acbfa40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:38.913Z",
+      "checked_at": "2026-12-07T22:24:21.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate/6.4.0/new-features/44446/simplify-azure-fabric-connector-configuration-for-a-fortigate-vm-deployed-on-azure": {
-      "hash": "22019e0bd1f4d8fcfe28f386c66ad50a4cb38ebb00ca8c20a97fd1bb80ed86d8",
+      "hash": "f4d62ff3d6607c9e29604f514591649b13eda7ff1ae262d28c2050c1bf15e42a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:39.913Z",
+      "checked_at": "2026-12-07T22:24:22.119Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate-public-cloud/7.6.0/azure-administration-guide/948968/azure-sdn-connector-service-principal-configuration-requirements": {
-      "hash": "c37491079d16650fb4df1eb5e249166392cee9066fccb380b4c86f3e0e384fcc",
+      "hash": "3b77ff47d2305f731f526f938fe572117effd79e5da0ee94a0b401624d3ec0e5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:41.085Z",
+      "checked_at": "2026-12-07T22:24:23.355Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate-public-cloud/7.6.0/gcp-administration-guide/298652/configuring-gcp-sdn-connector-using-metadata-iam": {
-      "hash": "b933c0dda1e1ef88d7fa82ba1dd5bc7d651067a89cabe59bd0978222f2545a92",
+      "hash": "57f48d4df78b5e1001edea26943798f93c9cf598cf25404d860ac6c4fbad19d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:43.445Z",
+      "checked_at": "2026-12-07T22:24:26.090Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate-public-cloud/7.6.0/gcp-administration-guide/255828/creating-a-gcp-service-account": {
-      "hash": "f2fa4938c5c0d748776fcac28fa56e0a715d58350c8bacb4c70c13613e500333",
+      "hash": "a39486f53b98d4cb7481f7a4034a0637615c6fd50d1150beb735b045201c6a56",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:44.446Z",
+      "checked_at": "2026-12-07T22:24:27.096Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate-public-cloud/7.6.0/oci-administration-guide/562317/configuring-an-oci-sdn-connector-using-iam-roles": {
-      "hash": "eaf672bbba82fa001b85aace2981b8dcf009ec9f1b26d26cc15642904c712c86",
+      "hash": "28334645c59a2068d2afc7cd75ce4f68e1d3878e8f6c6adee84c280f844d60f0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:45.445Z",
+      "checked_at": "2026-12-07T22:24:28.096Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate/8.0.2/administration-guide/480499/oci-sdn-connector-using-certificates": {
-      "hash": "b6e1b10ce67436eb8029001c459cedb597cc3a708c5749b7499f00bd4219d171",
+      "hash": "d4b1f1c1eb158cddc94e4e8b33265b0150bd53f94992203ebc557cddb0ff19b3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:46.446Z",
+      "checked_at": "2026-12-07T22:24:29.096Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,15 +118,15 @@
       "hash": "1ab90d714fed3d2354d34cd023cdc55aa60825364cf0689ff2192003c95b85ee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:38.979Z",
+      "checked_at": "2026-12-07T22:24:21.266Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.fortinet.com/document/fortigate/8.0.2/administration-guide/545113/aws-lambda-action": {
-      "hash": "6f33798aadecd18e6225fad62c483a133b7abce8cc0015e0d7580460b4838403",
+      "hash": "5bcbf478d02bb6bc9aeadb3dd34a4596677fd885724b3b94edf844667fc09af1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:47.446Z",
+      "checked_at": "2026-12-07T22:24:30.096Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,22 +134,22 @@
       "hash": "23ba2a865cdb754508f49b69116b2fc1e57690fc02c1c782e2714118197b6ba1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:39.979Z",
+      "checked_at": "2026-12-07T22:24:22.321Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "1572bc424167c4f349da49023cfe91db29fb2afcc321a5f91985a8d140f21365",
+    "fingerprint": "da1c01175e8975c569a6a24c961c1acd63382faec4fd1c54808073914bc977ff",
     "outcome": "no_change",
-    "at": "2026-11-23T20:43:16.596Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

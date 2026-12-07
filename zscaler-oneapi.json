@@ -1,28 +1,28 @@
 {
   "card": "zscaler-oneapi",
-  "updated_at": "2026-11-30T22:04:43.404Z",
+  "updated_at": "2026-12-07T22:34:41.937Z",
   "urls": {
     "https://automate.zscaler.com/assets/js/ca2fd3e7.fbadb37d.js": {
       "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:15.153Z",
+      "checked_at": "2026-12-07T22:34:10.639Z",
       "quotes_found": 0,
       "quotes_total": 5
     },
     "https://automate.zscaler.com/assets/js/15daa8db.25e2b5cd.js": {
-      "hash": "76624402dcab4d638f59bd4fc349a80616fc6b587bd44bd2445a25e883b8657e",
+      "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:16.153Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-07T22:34:11.639Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/authentication-service/understanding-oneapi-authentication&view_type=full&domain=help&_format=json": {
       "hash": "e0301b498ba299997fef6724834f16b1322b01ee946be4a40b9463b1853980d7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:15.299Z",
+      "checked_at": "2026-12-07T22:34:11.038Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "48468fa8914690fc67049fd22eee87d5f2135c318f02a16d975bfeb562102861",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:15.664Z",
+      "checked_at": "2026-12-07T22:34:11.392Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "9e7f43609f1502df0828908792d057b86c8c42ce1fe74ee492d1de0155bc44e5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:16.300Z",
+      "checked_at": "2026-12-07T22:34:12.038Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "4c97edd24185111e92acff48e99e657063d0b12905a87c0c99d41975a1357213",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:17.300Z",
+      "checked_at": "2026-12-07T22:34:13.037Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "0e62553e52a4be77d6f37e17186cb5db2df1c436fd6f3edc6ee20d412816c056",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:18.301Z",
+      "checked_at": "2026-12-07T22:34:14.038Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "41afab51a54d85805782891feddd944cd264b1ff775360ffb44734e1949189a9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:19.300Z",
+      "checked_at": "2026-12-07T22:34:15.039Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "982085c1a1cadbccfcb8495f11f4f8625196968734de83fad76036404ee6a72c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:20.301Z",
+      "checked_at": "2026-12-07T22:34:16.039Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,7 +78,7 @@
       "hash": "9e48771a0a0070ea27befb776afd00a86f6c5cdbd7683266a5f625f0af1e9f05",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:21.302Z",
+      "checked_at": "2026-12-07T22:34:17.040Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -86,7 +86,7 @@
       "hash": "b96da1ac8aa9207f4956793ab01e11e028d23300cf4ef170183e3c2ee1a850db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:22.303Z",
+      "checked_at": "2026-12-07T22:34:18.041Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,15 +94,15 @@
       "hash": "23abd88bba5c8f7df2aa70589a0cd1341df41e51a802ea86a45e0e874fd8a776",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:23.302Z",
+      "checked_at": "2026-12-07T22:34:19.041Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/zia/integrating-microsoft-cloud-app-security&view_type=full&domain=help&_format=json": {
-      "hash": "c944a1d9050990f4a1d8d49336b8d3cbae5e071251f69edb1b78889d405fbc2f",
+      "hash": "aebc841977cd7a723a97405755bdcc57a1eaf5937736a75a66177f6673f60c12",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:24.302Z",
+      "checked_at": "2026-12-07T22:34:20.041Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "b722813f57461a3fd5fa52b2eda1d0729eddde0cd5e70caf9ebd36e8d11a229a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:25.302Z",
+      "checked_at": "2026-12-07T22:34:21.042Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,7 +118,7 @@
       "hash": "789feb30097abc9eb6b25a0900da9f2a077abddc260a0b50f1ac9304aa85510d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:26.303Z",
+      "checked_at": "2026-12-07T22:34:22.041Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,54 +126,54 @@
       "hash": "a30af91711d62e87efef8d1049ed959a0014d87662ea17433e5f156e2c7679e3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:27.302Z",
+      "checked_at": "2026-12-07T22:34:23.042Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://automate.zscaler.com/assets/js/d42f57dc.c6c24041.js": {
-      "hash": "606271179155358e11ce226410ce5422ca432cda446b6a4bb486056de60356e0",
+      "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:20.619Z",
-      "quotes_found": 2,
+      "checked_at": "2026-12-07T22:34:16.328Z",
+      "quotes_found": 0,
       "quotes_total": 2
     },
     "https://automate.zscaler.com/assets/js/a013a67a.bf6f04a4.js": {
-      "hash": "9474cf380f9a3ce87a7ddee2739ed8787b93ad6a4991acdbf351face82adce79",
+      "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:21.620Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-07T22:34:17.329Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/authentication-service/about-access-tokens&view_type=full&domain=help&_format=json": {
       "hash": "2a545b4a7df76b10bb34cd7b751a2014c5acd05cced9b5b6a09ae0ede4cad0bd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:28.302Z",
+      "checked_at": "2026-12-07T22:34:24.042Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://automate.zscaler.com/assets/js/4cae85f8.07382a8f.js": {
-      "hash": "9ee2041768771ff1c2c3e2c785461d2210849f061ce711b627f4ecdd92e11843",
+      "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:22.620Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-07T22:34:18.329Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "e6e95cf3ac60340a06819804576c28fa1cff814955f31ace75cd409f8843ffcf",
+    "fingerprint": "465a765572e4bae1cb41eed5de38c8ce4d261672d213ac36a1a66a2be28827e7",
     "outcome": "no_change",
-    "at": "2026-11-30T21:48:17.037Z"
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

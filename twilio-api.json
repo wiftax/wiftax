@@ -1,12 +1,12 @@
 {
   "card": "twilio-api",
-  "updated_at": "2026-11-30T22:04:42.393Z",
+  "updated_at": "2026-12-07T22:34:40.810Z",
   "urls": {
     "https://www.twilio.com/en-us/changelog/oauth-public-beta": {
-      "hash": "ad3bf03233a88813168c614b0aa96b6ae50b42a796022b9e0d2401ab60b15780",
+      "hash": "f3a9279a91c3321f2a8fce8ba7ae0aef0c2b472d0ae8628c2fbe704d4c91e1d8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:36.087Z",
+      "checked_at": "2026-12-07T22:32:26.763Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "53df7811aa51e81ea55a1aa2d566d01d971dbedf72d0bfeddebc62b0f0ad81de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:37.087Z",
+      "checked_at": "2026-12-07T22:32:27.762Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "94c57d5f013e55790161b284c1463abf3ff477226b4440e389cbef6b9e5714d4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:38.088Z",
+      "checked_at": "2026-12-07T22:32:28.772Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "d25e695a487b27c58d4083534d70c2c9d43d1d12981cbe42ece9db0ef01ef147",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:39.088Z",
+      "checked_at": "2026-12-07T22:32:29.771Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,15 +38,15 @@
       "hash": "e929fa7b91648e291aad343b0b38c0d2e0c6faae2dac50034720aefe0c2683ae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:40.087Z",
+      "checked_at": "2026-12-07T22:32:30.772Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.twilio.com/docs/video/tutorials/storing-aws-s3": {
-      "hash": "645a2ff0b362c5a1abcf2485f5c4b814f877075040ee6faa6c981be437966e0f",
+      "hash": "54ab6a5f57a039e2b3b12672805c69968743911b0c811ffef90dc7128bfca059",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:41.087Z",
+      "checked_at": "2026-12-07T22:32:31.772Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "9cabe1b5240d975f553772008850b1089089a1b5d8c55e2ada25292308833cf8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:42.087Z",
+      "checked_at": "2026-12-07T22:32:32.771Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,31 +62,31 @@
       "hash": "1b3f98415a7e92a81e0548a945ce5c5354642ae42a37a96cca0a59b2ebf6c6ed",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:43.089Z",
+      "checked_at": "2026-12-07T22:32:33.772Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.twilio.com/en-us/changelog/restricted-api-keys-ga": {
-      "hash": "4a69871f1f7091e5e86b16a45729f4ac2adfaa93b1d425ad9411c4352ee8290d",
+      "hash": "53806e066c0b4a036d18b4e235367f1d92ef723e7246a13562ea4c1b4702ed65",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:44.090Z",
+      "checked_at": "2026-12-07T22:32:34.772Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.twilio.com/docs/iam/api-keys/restricted-api-keys": {
-      "hash": "187771b658d063d125eeb6150559bd7dbf6ff167ca66074a1d51a73872a4d971",
+      "hash": "83038e661463682e2a050333ef662a175e2fd24a785abe5c7405ef4cd756e889",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:45.091Z",
+      "checked_at": "2026-12-07T22:32:35.785Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

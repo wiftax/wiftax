@@ -1,78 +1,83 @@
 {
   "card": "kisi",
-  "updated_at": "2026-11-30T22:04:33.102Z",
+  "updated_at": "2026-12-07T22:34:29.701Z",
   "urls": {
     "https://docs.kisi.io/platform/integrate_kisi/getting_started/generate_api_keys": {
-      "hash": "d578d444068307ca1efdc5ce5526ff7b574413340655aa42bfe824fd2ef76677",
+      "hash": "d4fc2421a1805707a17e4e9c281048ac8abecc4e10281d899755a1150799e0b1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:10.492Z",
+      "checked_at": "2026-12-07T22:25:54.128Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://api.kisi.io/openapi/apps.yaml": {
-      "hash": "dd0288ca7e954e0e12d03eb914b2c530647dc38ad29e0465942c0b0684135216",
+      "hash": "e99633ad0ab8ec507dc0fd6dfac772e6a1f8162f804a5ac3830f0d2c8e061a0b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:10.626Z",
+      "checked_at": "2026-12-07T22:25:54.401Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://docs.kisi.io/marketplace/directories/google_workspace_directory": {
-      "hash": "154e636db7ada30ed647f301d1df44d558ef4c17ea1658582ee9bbf5d1ef1815",
+      "hash": "9b23b29de6ee13282be1afabf4ebd65dd2d6f6386da3ba05cf7af601367392b1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:11.492Z",
+      "checked_at": "2026-12-07T22:25:55.128Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/directories/microsoft_entra_id": {
-      "hash": "232b6b92134b05634f9de742935581459e41b128b41d785a6903851f7d097d5a",
+      "hash": "58268905b61f47d6ebae0cc408c839d5c06164a68e2e5b1ff1e7ea4512882454",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:12.492Z",
+      "checked_at": "2026-12-07T22:25:56.129Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/video_security/cisco_meraki": {
-      "hash": "6b86267ec3e631cf374ac08a652676353773d647d26066074d405da7cb105568",
+      "hash": "2c754fa434f057b63c8f9965d83506b4c9f19785f16533b8222fc34277759f99",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:13.492Z",
+      "checked_at": "2026-12-07T22:25:57.130Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/directories/jumpcloud": {
-      "hash": "576a3f3c17b7b0887a0ff03f1851354a012159dc8da633db3e97c1cca7a18832",
+      "hash": "00965108976fc2653394d5870c67b9fb5973d4a9cf695bc0a9e5057ae721cb11",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:14.493Z",
+      "checked_at": "2026-12-07T22:25:58.129Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/data_analytics/splunk": {
-      "hash": "6a3a42195e21a9033389197da2d8a443e7212f826a41d6ad91c6d156d122c0d1",
+      "hash": "0d5d3ebc8de37cf2124d274ad452c73b1ccb21776c77a3c898c5525c641329c0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:15.494Z",
+      "checked_at": "2026-12-07T22:25:59.130Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/platform/apis/get_started/setup_kisi_account": {
-      "hash": "04476fa7192ceb7ac9bab910c2be95dfc7ff7a73642852522fb0e36ce157848b",
+      "hash": "2799e7ab5f7f0696ffd1cd9efb1b9e1cc22d521292ef4f6d504f2c9f35dc97e2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:16.494Z",
+      "checked_at": "2026-12-07T22:26:00.129Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "4764281283bf1c25a79e09c5b8f086448e62419a467f1ba5e0217ed5dc973d5d",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

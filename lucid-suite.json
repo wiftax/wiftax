@@ -1,12 +1,12 @@
 {
   "card": "lucid-suite",
-  "updated_at": "2026-11-30T22:04:33.483Z",
+  "updated_at": "2026-12-07T22:34:30.161Z",
   "urls": {
     "https://developer.lucid.co/reference/authentication-methods.md": {
       "hash": "4d9c825791302c034dc405db65bbb2370659513611c63d3a77f5ed9077f681f9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:19.858Z",
+      "checked_at": "2026-12-07T22:26:03.600Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "d1ec5498e2c6363dbfe6f775f3457685e52e9b929ecac787f86042d06729aab1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:20.857Z",
+      "checked_at": "2026-12-07T22:26:04.601Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "8403b98c0430591a8663018d3af420c363ced4e7cc71279cc1b1d703e14ed65d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:21.858Z",
+      "checked_at": "2026-12-07T22:26:05.602Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "35fa3b17e44f551e5b9668ebe31e7c4b7e76284d91a693f2fc202bbcc9469888",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:22.858Z",
+      "checked_at": "2026-12-07T22:26:06.602Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "9d448437dc636abdb8382a5efc606ca680316f6dafc56e57cdb4d9374b513c4e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:20.892Z",
+      "checked_at": "2026-12-07T22:26:04.599Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -46,7 +46,7 @@
       "hash": "a3e4bc1dab557995aaa12ca782e59de92be6e058e83975b05aacf4dc7aa1ac07",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:21.893Z",
+      "checked_at": "2026-12-07T22:26:05.600Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "04b6299ef1da72fa4188742d66b696e60433c6657080a879e7249e831984ac83",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:22.893Z",
+      "checked_at": "2026-12-07T22:26:06.600Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "2015c2432a0ff1a980c10aa206fc8743a85126fce02a2ede9e40cf2adb05751f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:23.858Z",
+      "checked_at": "2026-12-07T22:26:07.602Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -70,7 +70,7 @@
       "hash": "d96142b5de2e091e1f81bddaeb04a329e8568db950308dfd2cecaf764a31e7fd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:24.858Z",
+      "checked_at": "2026-12-07T22:26:08.601Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,17 +78,22 @@
       "hash": "0215af901d341a1824fa326a1807b03286bc7b29e10cf5bcdc0cc7260034d2f8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:56:25.858Z",
+      "checked_at": "2026-12-07T22:26:09.602Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "b3ddee104d0136c2a31be6cd60f334dd545ceab713cede0252e861ca930c36b6",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

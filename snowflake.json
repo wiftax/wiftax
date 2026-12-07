@@ -1,52 +1,52 @@
 {
   "card": "snowflake",
-  "updated_at": "2026-11-30T22:04:42.119Z",
+  "updated_at": "2026-12-07T22:34:40.485Z",
   "urls": {
     "https://docs.snowflake.com/en/user-guide/workload-identity-federation": {
-      "hash": "8a7aef0931bce48b0189fcab96da10f30cdda0da4b17db31e05147486b4fc2a0",
+      "hash": "5e7160a8a0956d3da38328c7e38eb5d96a918bb190c7c7f120f3a255b2a6f842",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:24.700Z",
+      "checked_at": "2026-12-07T22:30:14.580Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.snowflake.com/en/user-guide/data-load-s3-config-storage-integration": {
-      "hash": "77bcda52a891a5c6067e60734b9c3b414ff26450c98f3255192d3864dca8f08b",
+      "hash": "f196d3a701103319286a02fc6c16fd5cd10aed7f6e7f8ede2bc434c345bb8013",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:25.700Z",
+      "checked_at": "2026-12-07T22:30:15.581Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snowflake.com/en/user-guide/data-load-gcs-config": {
-      "hash": "d94cb22d4359172c3942f3b95b25723cab970018e4ff9cbaac3150083005514b",
+      "hash": "ccd1cef054649105e8521e3689d7eca53e11ab4f01d29b4a18d0e5d16e81e945",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:26.701Z",
+      "checked_at": "2026-12-07T22:30:16.582Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.snowflake.com/en/user-guide/data-load-azure-config": {
-      "hash": "4f08777a9e73031b0b21eb2f700b7f3cb9cc0dcdc4b64c1c982a27cd174c368d",
+      "hash": "182c7e6f821160e87d622757403fcc0ba9487096d6061c33e198f6250e64618d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:27.701Z",
+      "checked_at": "2026-12-07T22:30:17.581Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snowflake.com/en/user-guide/programmatic-access-tokens": {
-      "hash": "46bbc20bb7b9aa8504574890072829facf7975d7d68e0b623cdbc2a5002eec62",
+      "hash": "f90c977dfc1d5b49f47904d5d84f4417f57fdf8fc06d0b1267312d1ad33fd7b7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:28.701Z",
+      "checked_at": "2026-12-07T22:30:18.582Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.snowflake.com/en/user-guide/key-pair-auth": {
-      "hash": "0ebaaf39626becc0be9bcc4306ad29a40f2d588882421a161fc9c59854346352",
+      "hash": "bae9494f03c846885d9e95fd629a6d2037a05ee55a7e373f0da1f3701741d762",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:29.701Z",
+      "checked_at": "2026-12-07T22:30:19.583Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,23 +54,23 @@
       "hash": "ffcca4411a3f56a81a2ae73512838005181250bf0b0ecc7c5201dc5c0c2c63ae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:30.702Z",
+      "checked_at": "2026-12-07T22:30:20.583Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snowflake.com/en/sql-reference/account-usage/login_history": {
-      "hash": "653c967d97d84bc918cf28d34f8984cb72c5a3b5e278dc8f5aef96b542109403",
+      "hash": "5dda0d447d9ac8cab54c9edf50cd51769911af7bd148a1d070f0b87fdbf47191",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:00:31.703Z",
+      "checked_at": "2026-12-07T22:30:21.583Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

@@ -1,12 +1,12 @@
 {
   "card": "cisco-meraki-dashboard",
-  "updated_at": "2026-11-30T22:04:29.185Z",
+  "updated_at": "2026-12-07T22:34:24.977Z",
   "urls": {
     "https://developer.cisco.com/meraki/api-v1/authorization/": {
       "hash": "9a03514c1549fa3e78b2773595c76ffa88ab7a653fbeb14ef07298685b291e09",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:49.434Z",
+      "checked_at": "2026-12-07T22:20:23.892Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "fced73461dcc6303904031e727356918c3e52fefd2de7f0ad76149cc260ed498",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:50.433Z",
+      "checked_at": "2026-12-07T22:20:24.895Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "e692420f0c5b49bee295d1396002eb49aee4de9dec8e832b7e7f8e3985f66655",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:49.996Z",
+      "checked_at": "2026-12-07T22:20:24.894Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -30,39 +30,39 @@
       "hash": "e467a966f31668ab694b594dbf03f1b38b34f6d34d65a0212a86a5b187ae6568",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:51.339Z",
+      "checked_at": "2026-12-07T22:20:25.894Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://developer.cisco.com/meraki/api-v1/generate-administered-identities-me-api-keys/": {
-      "hash": "86cd11c562c666839929cfe004459b5c3ca955a0882d848e128a8e0d29894a33",
+      "hash": "4bf88d161b07a6d0bebc6c27b405d2bb00c46e9d93be4e4b8ca36baef81b5eea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:51.434Z",
+      "checked_at": "2026-12-07T22:20:25.895Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developer.cisco.com/meraki/api-v1/revoke-administered-identities-me-api-keys/": {
-      "hash": "caba1c02958a5bd5f6ac0502137b5f19062113c252910aa8d1babe9784d3edaf",
+      "hash": "eec5187e61a47807b9aaf39f7de0f07bc2bc7336ddb3677a7c71384ef822d9d3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:52.436Z",
+      "checked_at": "2026-12-07T22:20:26.895Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developer.cisco.com/meraki/api-v1/get-administered-identities-me-api-keys/": {
-      "hash": "6f959dd733853cb6ae40f49fc1dff2243ae1d25607ccd66b5b5649b094b424c1",
+      "hash": "7079913aecbe7c59a208c8d10f0a18f9162ffd75d5e162442083c6f735624223",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:50:53.435Z",
+      "checked_at": "2026-12-07T22:20:27.957Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

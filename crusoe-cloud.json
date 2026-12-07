@@ -1,12 +1,12 @@
 {
   "card": "crusoe-cloud",
-  "updated_at": "2026-11-30T22:04:29.247Z",
+  "updated_at": "2026-12-07T22:34:25.060Z",
   "urls": {
     "https://docs.crusoecloud.com/reference/api.md": {
       "hash": "5d1b0c44fe5c5c3527f5c9790f041a7896c25ba81a6b57ff5c0c44d7d86ca9f6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:30.427Z",
+      "checked_at": "2026-12-07T22:21:06.472Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "8c188522535a077c35007fd94c365a8b1c8358646785a729a5a7654b223149d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:31.426Z",
+      "checked_at": "2026-12-07T22:21:07.473Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "727fb2ef946351f400073d5c337ed38916ad8bc10c1ad6a80872c3ac63a474e9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:32.427Z",
+      "checked_at": "2026-12-07T22:21:08.473Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "11d05baf45415e5313df1638f569e675262b0794419d81bbc75c420e5416e8b3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:33.427Z",
+      "checked_at": "2026-12-07T22:21:09.473Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,15 +38,15 @@
       "hash": "74ecf0bd49d88edc516f19b2c05c51cec15842a4b3e188e5f6e7d206d8c259c4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:31.562Z",
-      "quotes_found": 0,
-      "quotes_total": 1
+      "checked_at": "2026-12-07T22:21:07.718Z",
+      "quotes_found": 3,
+      "quotes_total": 3
     },
     "https://docs.crusoecloud.com/storage/object-storage/overview.md": {
       "hash": "09ddf512a406bedc0e4db002138a62536b0e8cb7534845d6003b7c62af7b89ab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:34.428Z",
+      "checked_at": "2026-12-07T22:21:10.475Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,7 +54,7 @@
       "hash": "588ce9e5683cdb1444375cb4f214f19441dc53f32ed69f50adfc29ee05718dad",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:35.428Z",
+      "checked_at": "2026-12-07T22:21:11.475Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "6689125747a79b90adf08725aba69d0beba65f0cc0c99c87a24a3bd05c4d620d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:36.429Z",
+      "checked_at": "2026-12-07T22:21:12.476Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,15 +70,15 @@
       "hash": "68abbab1522dade8409d0ab938dd0c22c11d4af1d18bbe53d01cbf7d98ea2c03",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:37.430Z",
+      "checked_at": "2026-12-07T22:21:13.475Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.crusoecloud.com/api/v1alpha5/": {
-      "hash": "72f1f2898335bc9077d75d2503cc91872da5e0c5278b25dc40117aba97dcb436",
+      "hash": "c7a2d874c960c3d4fd0b1523ef5b061925f830802b0a08c59b396a43eb33a5fc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:38.431Z",
+      "checked_at": "2026-12-07T22:21:14.477Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "2619fc29b3c060fdc084fe4041f72f43323c325d1fa33cb00cce4f7f0ab6b9fe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:39.431Z",
+      "checked_at": "2026-12-07T22:21:15.791Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -94,7 +94,7 @@
       "hash": "10a7a2a59af5c36ae74951f61287bd452df7eaca9170585b324196b82ba84f20",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:40.431Z",
+      "checked_at": "2026-12-07T22:21:16.791Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -102,7 +102,7 @@
       "hash": "d4353ff22ce54835197dda048eede5f98741da0261af902be7ff3b8bf4391da9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:41.432Z",
+      "checked_at": "2026-12-07T22:21:17.793Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,15 +110,15 @@
       "hash": "f8c2378b0138087dce93896fd1b5f35bb0c6839525ecf335e2d7afd6af074195",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:42.433Z",
+      "checked_at": "2026-12-07T22:21:18.794Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.crusoecloud.com/api/": {
-      "hash": "65b44ea2b137bb3918424a68fb315139abc297bcca7e3a30059c5c3937316ba2",
+      "hash": "532ee20ddc24d1ce81a94a7af7105aa8edf18c42de7a7f574dec13f52aed0e8c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:43.434Z",
+      "checked_at": "2026-12-07T22:21:19.794Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -126,23 +126,22 @@
       "hash": "76eb9c29c5ac95add57608c4154dbb56c607f850d19e7c7186767d81f5b2b437",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:51:44.464Z",
+      "checked_at": "2026-12-07T22:21:21.029Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "0819ceef9ce5456c8e8cd34c9a940ad97a27954526ad7169320a24200ba80bd8",
-    "outcome": "refresh",
-    "at": "2026-11-30T21:48:17.037Z",
-    "url": "https://github.com/wiftax/wiftax/pull/94"
+    "fingerprint": "df2b5ef43d6e2c6d163ee51bd534150abcea8711c7349693dc902f72532ce6df",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

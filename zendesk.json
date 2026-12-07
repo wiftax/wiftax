@@ -1,12 +1,12 @@
 {
   "card": "zendesk",
-  "updated_at": "2026-11-30T22:04:42.541Z",
+  "updated_at": "2026-12-07T22:34:41.002Z",
   "urls": {
     "https://developer.zendesk.com/api-reference/introduction/security-and-auth/": {
       "hash": "09c3d35afdfe6b5b9cfb83d574e20e12fa222a1301360fa4ac4d38bf238f0e77",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:59.262Z",
+      "checked_at": "2026-12-07T22:33:54.483Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "ddea79830735e210449d0b8730a01c398dfb701d65d90bdce8418383ad991ff5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:00.263Z",
+      "checked_at": "2026-12-07T22:33:55.483Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "e0e52631998df1f79813b2322ae0ff9225965d9a5ca33bb3e06c2a1ba0fe856b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:03:59.648Z",
+      "checked_at": "2026-12-07T22:33:54.688Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "dfc0d7b0bcfd2c07a4becdc3f08210744870a41ec5e62690b0ba83c39239b8ac",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:00.648Z",
+      "checked_at": "2026-12-07T22:33:55.688Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "6716cb326308ec0e7888f2b395a2cc7ee9b4cfdfd49358966d57e79a30ce7077",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:01.263Z",
+      "checked_at": "2026-12-07T22:33:56.482Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,33 +46,38 @@
       "hash": "f63330e25108cf4e463d811a82047a2e2d864615827b7359c60261a0738f8f1d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:02.264Z",
+      "checked_at": "2026-12-07T22:33:57.483Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developer.zendesk.com/api-reference/ticketing/oauth/oauth_clients/": {
-      "hash": "6aee25960cd44886a9f81b3d81799e7cb385573727251c2e017cf8ff16064a94",
+      "hash": "7eba49941e3d1b74fc548e6a41f4b6db432b3f4903dd657a007b800f308a58a2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:03.265Z",
+      "checked_at": "2026-12-07T22:33:58.484Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://developer.zendesk.com/api-reference/ticketing/oauth/oauth_tokens/": {
-      "hash": "6e6b6857b1cc90cc5d66d09b54e3ad091b2623375b6b8cdfaa7d9ea1cd3f5390",
+      "hash": "503c9445eb9d1c73fc2e0f5a507aeb7b49395b6d32bde00352ba09f49d58b01c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:04:04.265Z",
+      "checked_at": "2026-12-07T22:33:59.498Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "446511718a8a5585b0cf84d2ec2c84547e047d32d8c7d756b6a942ee91915233",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

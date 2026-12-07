@@ -1,12 +1,12 @@
 {
   "card": "github-api",
-  "updated_at": "2026-11-30T22:04:31.861Z",
+  "updated_at": "2026-12-07T22:34:28.166Z",
   "urls": {
     "https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-an-installation-access-token-for-a-github-app": {
       "hash": "8c55cc4ba5a3cec3f75038fbfbd2ae8368b4e605287b579a4f243056405c96b4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:56.149Z",
+      "checked_at": "2026-12-07T22:24:39.126Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "d02f90a81ba1092d246ba406d3897ee3d40e6f8f8a64c36f2d5bd5d0084fa163",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:57.151Z",
+      "checked_at": "2026-12-07T22:24:40.127Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "0bd403be512247c8e68f3f0deaeae2cbc24f24a5484e2d96da4094aa4aca2a0d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:58.156Z",
+      "checked_at": "2026-12-07T22:24:41.126Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,15 +30,15 @@
       "hash": "94e0fcee98f72b00afac7e2f322e47370642bd3cf389294ac4c6e858bd95d3c5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:54:59.156Z",
+      "checked_at": "2026-12-07T22:24:42.127Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/setting-a-personal-access-token-policy-for-your-organization": {
-      "hash": "2d41fea220541ec2705f8a32d9d563327ccda5dd66bcbc35473f1c8657676585",
+      "hash": "7b98fbd8516c61746ff5a33c09176daa1e3b89421976d8c700ed3fa2f2a0a545",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:00.156Z",
+      "checked_at": "2026-12-07T22:24:43.129Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "d8ce3eb5901bad2ffaca4080c3ac9c973814001341aed1fb44a285828b27d84a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:01.156Z",
+      "checked_at": "2026-12-07T22:24:44.129Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,23 +54,23 @@
       "hash": "185591f3b791e5f46190af3c76211290eeb8092665be30deb0edefc4a70c82d9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:02.165Z",
+      "checked_at": "2026-12-07T22:24:45.128Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation": {
-      "hash": "da4baeb8a3d96fcda59263ef3d0ce81257319ec82c6d326d4a37d558f234512a",
+      "hash": "cbc65c7febfcc437c5c7182e8d64b20b8f22988b3b4f09f139658c34086218c3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:03.165Z",
+      "checked_at": "2026-12-07T22:24:46.129Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

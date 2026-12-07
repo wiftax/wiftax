@@ -1,12 +1,12 @@
 {
   "card": "tensorwave",
-  "updated_at": "2026-11-30T22:04:42.349Z",
+  "updated_at": "2026-12-07T22:34:40.755Z",
   "urls": {
     "https://docs.tensorwave.com/kubernetes/health-overview.md": {
       "hash": "69b854b39ef0bbf798e219c36e4eb1e1bce55fbe705165e6d91480f183e0bbdd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:01:57.067Z",
+      "checked_at": "2026-12-07T22:31:47.310Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "63d5bf132effe2ae1c95fcc1b7024ca535fffa8bb844a796eb8c55531044f7cc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:01:58.067Z",
+      "checked_at": "2026-12-07T22:31:48.310Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "a89efab534c4f543ee29235195c275a1500bfea7ff32f7765723df7606801534",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:01:59.066Z",
+      "checked_at": "2026-12-07T22:31:49.309Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "b5fa6fc8146a7011cc7df02070dd8d4f4c23c65cae79102f2f4d7848a248f8e8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:00.067Z",
+      "checked_at": "2026-12-07T22:31:50.310Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "2d550698ded734f2b7ddf30cfaa7e4152809e8bad43317ccc1813d11041aa2f2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:01:58.234Z",
+      "checked_at": "2026-12-07T22:31:48.700Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "da98167bdf781a1dda707ab6f19c9ad6cd42f4a9fab2c9f92dd724919d3ce9ab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:01.068Z",
+      "checked_at": "2026-12-07T22:31:51.311Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
@@ -54,7 +54,7 @@
       "hash": "997349c777738ad64ff10a28ed12d4bbaf707313b954c8f431f4ca7504d73c74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:02.069Z",
+      "checked_at": "2026-12-07T22:31:52.311Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "a515fd007918d12a2d4bd22d037a706a1b2917f1e6f9ae7c40e0fee89d7e9e8f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:03.070Z",
+      "checked_at": "2026-12-07T22:31:53.311Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "73157bee9518a2a5ba487bfd0ca6a68398f55353bbccf0be5e46c7097c6b7196",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:04.071Z",
+      "checked_at": "2026-12-07T22:31:54.312Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,23 +78,22 @@
       "hash": "7bd94eef5212d47c9e76750d4870324b40effdfdab18c0ddf91bfb56fc73e105",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T22:02:05.072Z",
+      "checked_at": "2026-12-07T22:31:55.313Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
   },
   "last_assessment": {
-    "fingerprint": "372ca46ea3ddaa2d34f2af4aebd873c4b1521547a44abcc466002127ad90c747",
-    "outcome": "refresh",
-    "at": "2026-11-23T20:43:16.596Z",
-    "url": "https://github.com/wiftax/wiftax/pull/92"
+    "fingerprint": "fd1457dd7257f08b62c80088d403f2f6be7899749b5f64b60ab4518b33b4b371",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

@@ -1,12 +1,12 @@
 {
   "card": "outreach",
-  "updated_at": "2026-11-30T22:04:35.104Z",
+  "updated_at": "2026-12-07T22:34:32.132Z",
   "urls": {
     "https://developers.outreach.io/api/s2s-access.md": {
       "hash": "2e7791709fe7e281a71deb372d56d7e7423dae1f9130048e92a9c7f546370a3b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:01.153Z",
+      "checked_at": "2026-12-07T22:27:46.667Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "26094431ab46997f7f58a0cdf3dd40509331b728749e5cd31e4a6903d9520220",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:02.154Z",
+      "checked_at": "2026-12-07T22:27:47.668Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "fae3d3b0ade8caf2d2ccd1372ef57d8ca641f31e48d475d649c204e42a5d4d9f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:03.154Z",
+      "checked_at": "2026-12-07T22:27:48.668Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "cb68532fc51763cb5a55e641004d229c097397a52047a510672912b64740a539",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:01.974Z",
+      "checked_at": "2026-12-07T22:27:47.084Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "5521ff20332e74a43d5a726beef12b7c1182e92f9ff65a1db06f99d7ec8df229",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:02.974Z",
+      "checked_at": "2026-12-07T22:27:48.085Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "3e26cce8948246c69d82f053124a025d3db4c7d6fd8c4136ee8ce9a090b49a1f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:03.975Z",
+      "checked_at": "2026-12-07T22:27:49.085Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "bcc7f2858a40a6d80076bdd49ebe812b53056f6e3eb02026b6fa343811112738",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:04.976Z",
+      "checked_at": "2026-12-07T22:27:50.085Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,17 +62,22 @@
       "hash": "d939297ea1fa4b687aab349b6e89bdfc60608f1360f91cc288f88198360038c0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:58:04.154Z",
+      "checked_at": "2026-12-07T22:27:49.668Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "0b78d49ba18b155d01dd2dd115727bb22799e8b64490da8cd2d84184e8367f9e",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }

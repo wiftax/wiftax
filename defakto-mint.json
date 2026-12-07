@@ -1,28 +1,28 @@
 {
   "card": "defakto-mint",
-  "updated_at": "2026-11-30T22:04:29.840Z",
+  "updated_at": "2026-12-07T22:34:25.785Z",
   "urls": {
     "https://d.defakto.security/iam/service-accounts": {
-      "hash": "f7429697638e16daf9c9b17699caef5dc1c5c395691c83a3182e9f231f0963c1",
+      "hash": "efa9dc991610911c9f670674a225a3b41a351e002d20cdd0b61dde7e4d741ed0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:18.274Z",
+      "checked_at": "2026-12-07T22:21:54.877Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://d.defakto.security/iam/wif-issuers": {
-      "hash": "4fc41d8827a9ca00dbccf869c46218f5c4c069526d89c9e34d59983991214e84",
+      "hash": "686242554273427500dea2f73290b450be62c72eb73e8b3dd88a2c93c1e2554a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:19.275Z",
+      "checked_at": "2026-12-07T22:21:55.878Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://d.defakto.security/iam/terraform-wif": {
-      "hash": "fd63c6ec1fdb9659abc0d6fcc0da8f9a88befb2d9024714b84fccdc6cfb023f6",
+      "hash": "643171d239f9c62e36cd92b099add1db5c526425e559afc5e523263d26ffb1bf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:20.276Z",
+      "checked_at": "2026-12-07T22:21:56.878Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "cb2d2602a2efcf0818ca9adc98c81684cf92366350cc11046421f4191499628e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:21.276Z",
+      "checked_at": "2026-12-07T22:21:57.878Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -38,7 +38,7 @@
       "hash": "5a918632b8f829ef0437d7ef93a50e6339300dd1fefee199db527faefc749f0c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:22.277Z",
+      "checked_at": "2026-12-07T22:21:58.878Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "f18e0640cf428de729f594a4aa59bbb7390c6ea98709c79f5904ee56021ece25",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:23.278Z",
+      "checked_at": "2026-12-07T22:21:59.877Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "096c7895d70b05b8ab87fec86586ecb9821de6095c722c1ff23999058131004e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:24.278Z",
+      "checked_at": "2026-12-07T22:22:00.878Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "5508c064d3e86138f2493f2705f2f9e132f39db0e0465cd3abefb6cf9e25bea5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:25.278Z",
+      "checked_at": "2026-12-07T22:22:01.878Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "6857892a51e8f5dbeba32a75b24dbf23d00cf1b70a8cd8b8933c72244d4a11de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:26.278Z",
+      "checked_at": "2026-12-07T22:22:02.879Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "95abc3faf17168f6754de9bc360bd956e629733a0bdf946ddf5d6d10c6180375",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:27.279Z",
+      "checked_at": "2026-12-07T22:22:03.879Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,31 +86,31 @@
       "hash": "89c91a4df21917d46b203f21c5860ed0239c67c32f739ad11fcfe504450b9138",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:28.278Z",
+      "checked_at": "2026-12-07T22:22:04.879Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://d.defakto.security/iam/roles": {
-      "hash": "0079ba7cb879fd1a74e3c042efb210cb4511161d4df0104219801a912d87ab24",
+      "hash": "8a2e829fc27e20e59a2afd454d033f891f987ac3736345dc5ca9ab21acc5884c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:52:29.278Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-07T22:22:05.879Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 1,
       "quotes_total": 1
     }
   },
   "last_assessment": {
-    "fingerprint": "2d250be33a3761789faf2d80a4a0edfbd2ea2ee0cb24c66e8f41cc1851e68f9c",
+    "fingerprint": "a118fe062af681572460f30d9ae2fa345542c46ab41081cb9c2e5bcc49e6c718",
     "outcome": "refresh",
-    "at": "2026-11-23T20:43:16.596Z",
-    "url": "https://github.com/wiftax/wiftax/pull/92"
+    "at": "2026-12-07T22:17:51.536Z",
+    "url": "https://github.com/wiftax/wiftax/pull/101"
   }
 }

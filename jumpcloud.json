@@ -1,12 +1,12 @@
 {
   "card": "jumpcloud",
-  "updated_at": "2026-11-30T22:04:33.054Z",
+  "updated_at": "2026-12-07T22:34:29.641Z",
   "urls": {
     "https://jumpcloud.com/support/service-account-for-apis": {
       "hash": "a0eaef641e486868aef3b75578fd3cbb1a55a749eaf726768d8fdc1a0b765564",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:44.802Z",
+      "checked_at": "2026-12-07T22:25:28.176Z",
       "quotes_found": 9,
       "quotes_total": 9
     },
@@ -14,7 +14,7 @@
       "hash": "044195dac382f000984238a554ae98ba5f74d5003a023aac5585d44a3f0d53ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:45.801Z",
+      "checked_at": "2026-12-07T22:25:29.176Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "4b40db57f8acbd92ac628459131ca5bc4d8f044502a5933238c5c030997cebe0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:46.801Z",
+      "checked_at": "2026-12-07T22:25:30.176Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,7 +30,7 @@
       "hash": "55ef6345e6e0b8a588d5d8bf715b6145cd1ab742330e720f99937f5dc3696823",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:47.802Z",
+      "checked_at": "2026-12-07T22:25:31.176Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "80922dfb03889e6dfb55b06e6147ccb85bd3e4ac3eefccb9cc52d429639ba736",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:48.802Z",
+      "checked_at": "2026-12-07T22:25:32.176Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,17 +46,22 @@
       "hash": "e3e7b7f2369f198cce373e34ce7961a827b43f5e419b11a8de78f6e39805a84b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:55:49.812Z",
+      "checked_at": "2026-12-07T22:25:33.177Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e08fe4e1091b2faf08b19caef26d0f1e1e7275f074fecec59dae96df5ec29e50",
+      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-11-30T21:48:26.200Z",
+      "checked_at": "2026-12-07T22:18:00.800Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
+  },
+  "last_assessment": {
+    "fingerprint": "024ef94aeca2f864ea8d6dd525fc58d5692973f182d875829912aebbca69e187",
+    "outcome": "no_change",
+    "at": "2026-12-07T22:17:51.536Z"
   }
 }
