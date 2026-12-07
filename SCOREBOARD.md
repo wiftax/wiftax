@@ -15,18 +15,18 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **💀 F** | Cisco | [Meraki Dashboard](data/products/cisco-meraki-dashboard.yaml) | 🟠 C | 💀 F | `✗ ✓ ✗ ✗ ✓` | listed | 2026-11-18 |
 | **💀 F** | ClearFeed | [Helpdesk](data/products/clearfeed.yaml) | 💀 F | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-23 |
 | **💀 F** | CoreWeave | [Cloud API](data/products/coreweave-api.yaml) | 💀 F | — | `✓ ✗ ✗ ✗ ✗` | listed | 2026-10-05 |
-| **💀 F** | CoreWeave | [Forge](data/products/coreweave-forge.yaml) | 💀 F | — | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-16 |
+| **💀 F** | CoreWeave | [Forge](data/products/coreweave-forge.yaml) | 💀 F | — | `✗ ✗ ✓ ✓ ✗` | listed | 2026-12-07 |
 | **💀 F** | Crusoe | [Cloud](data/products/crusoe-cloud.yaml) | 💀 F | 🟡 B | `✗ ✓ ✗ ✓ ✗` | listed | 2026-11-30 |
 | **💀 F** | CUDO Compute | [GPU Cloud](data/products/cudo-compute.yaml) | 💀 F | 💀 F | `✗ ✓ ✗ ✗ ✗` | listed | 2026-10-22 |
 | **💀 F** | Customer.io | [Platform](data/products/customer-io.yaml) | 💀 F | 🔴 D | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-18 |
 | **💀 F** | Cyera | [Data Security Platform](data/products/cyera-data-security.yaml) | 💀 F | 💀 F | `✗ ✗ ✗ ✗ ✗` | listed · docs not public | 2026-11-20 |
 | **💀 F** | Denvr Dataworks | [AI Cloud](data/products/denvr-cloud.yaml) | 💀 F | 💀 F | `✓ ✗ ✓ ✗ ✗` | listed | 2026-10-22 |
 | **💀 F** | Descope | [Platform](data/products/descope-agentic-identity-hub.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
-| **💀 F** | DigitalOcean | [Paperspace](data/products/paperspace.yaml) | 💀 F | 🟡 B | `✗ ✗ ✗ ✗ ✗` | listed | 2026-11-30 |
+| **💀 F** | DigitalOcean | [Paperspace](data/products/paperspace.yaml) | 💀 F | 🟡 B | `✗ ✗ ✗ ✗ ✗` | listed | 2026-12-07 |
 | **💀 F** | Duo | [Admin API](data/products/cisco-duo-admin-api.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-10-22 |
 | **💀 F** | Elastic | [Elastic Agent and Fleet](data/products/elastic-agent-fleet.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-16 |
 | **💀 F** | Elastic | [Cloud API](data/products/elastic-cloud-api.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-30 |
-| **💀 F** | Elastic | [Cloud Enterprise](data/products/elastic-cloud-enterprise.yaml) | 💀 F | 💀 F | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-30 |
+| **💀 F** | Elastic | [Cloud Enterprise](data/products/elastic-cloud-enterprise.yaml) | 💀 F | 💀 F | `✗ ✓ ✓ ✗ ✗` | listed | 2026-12-07 |
 | **💀 F** | Ema | [Platform](data/products/ema.yaml) | 💀 F | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **💀 F** | Everbridge | [Everbridge Suite](data/products/everbridge-suite.yaml) | 🟠 C | 💀 F | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **💀 F** | FloQast | [Platform](data/products/floqast.yaml) | 💀 F | 🟡 B | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-18 |
@@ -49,7 +49,7 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **💀 F** | Metronome | [Billing Platform](data/products/metronome.yaml) | 💀 F | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **💀 F** | Nebius | [Token Factory](data/products/nebius-ai-studio.yaml) | 💀 F | 💀 F | `✗ ✗ ✗ ✗ ✗` | listed | 2026-11-15 |
 | **💀 F** | NetBox Labs | [NetBox Cloud](data/products/netbox-labs-netbox-cloud.yaml) | 🔴 D | 💀 F | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-18 |
-| **💀 F** | Nightfall AI | [DLP](data/products/nightfall-dlp.yaml) | 💀 F | 🟡 B | `✗ ✗ ✗ ✗ ✗` | listed | 2026-11-15 |
+| **💀 F** | Nightfall AI | [DLP](data/products/nightfall-dlp.yaml) | 💀 F | 🟡 B | `✗ ✗ ✗ ✗ ✗` | listed | 2026-12-07 |
 | **💀 F** | Nscale | [Cloud](data/products/nscale.yaml) | 🔴 D | 💀 F | `✓ ✓ ✓ ✗ ✗` | listed | 2026-10-22 |
 | **💀 F** | Nudge Security | [Platform](data/products/nudge-security.yaml) | 💀 F | 🟡 B | `✗ ✗ ✗ ✗ ✗` | listed | 2026-10-13 |
 | **💀 F** | Obsidian Security | [Platform](data/products/obsidian-security.yaml) | 💀 F | 💀 F | `✗ ✗ ✗ ✗ ✗` | listed · docs not public | 2026-11-20 |
@@ -87,22 +87,22 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🔴 D** | Cloudflare | [API](data/products/cloudflare-api.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-11-15 |
 | **🔴 D** | Cognition | [Devin](data/products/cognition-devin.yaml) | 🔴 D | 🟡 B | `✓ ✓ ✓ ✓ ✗` | listed | 2026-11-18 |
 | **🔴 D** | CyberArk | [Secrets Manager SaaS](data/products/cyberark-conjur-cloud.yaml) | 🟢 A | 🔴 D | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-23 |
-| **🔴 D** | Delinea | [Secret Server Cloud](data/products/delinea-secret-server.yaml) | 🟠 C | 🔴 D | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-30 |
-| **🔴 D** | DigitalOcean | [API](data/products/digitalocean-api.yaml) | 🔴 D | 🟡 B | `✗ ✗ ✓ ✓ ✓` | listed | 2026-11-30 |
+| **🔴 D** | Delinea | [Secret Server Cloud](data/products/delinea-secret-server.yaml) | 🟠 C | 🔴 D | `✗ ✓ ✓ ✓ ✗` | listed | 2026-12-07 |
+| **🔴 D** | DigitalOcean | [API](data/products/digitalocean-api.yaml) | 🔴 D | 🟡 B | `✗ ✗ ✓ ✓ ✓` | listed | 2026-12-07 |
 | **🔴 D** | ElevenLabs | [Platform](data/products/elevenlabs.yaml) | 🔴 D | 🟡 B | `✓ ✓ ✓ ✗ ✓` | listed | 2026-11-18 |
 | **🔴 D** | Figma | [Platform](data/products/figma.yaml) | 🔴 D | 🟢 A | `✓ ✗ ✓ ✓ ✓` | listed | 2026-11-18 |
 | **🔴 D** | GitGuardian | [Platform](data/products/gitguardian-platform.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-23 |
 | **🔴 D** | GitLab | [API and CI/CD](data/products/gitlab-api.yaml) | 🔴 D | 🟡 B | `✓ ✓ ✓ ✓ ✗` | listed | 2026-11-18 |
 | **🔴 D** | Lambda | [Cloud](data/products/lambda-cloud.yaml) | 🔴 D | — | `✗ ✓ ✓ ✓ ✗` | listed | 2026-10-22 |
-| **🔴 D** | Modal | [Platform](data/products/modal.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-10-22 |
+| **🔴 D** | Modal | [Platform](data/products/modal.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-12-07 |
 | **🔴 D** | Notion | [Notion](data/products/notion.yaml) | 🔴 D | 🟡 B | `✓ ✗ ✓ ✓ ✓` | listed | 2026-11-18 |
-| **🔴 D** | Opal Security | [Platform](data/products/opal-security.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-30 |
+| **🔴 D** | Opal Security | [Platform](data/products/opal-security.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-12-07 |
 | **🔴 D** | OpenAI | [ChatGPT Enterprise](data/products/openai-chatgpt-enterprise.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-11-18 |
 | **🔴 D** | Oracle | [NetSuite](data/products/oracle-netsuite.yaml) | 🟠 C | 🔴 D | `✓ ✓ ✓ ✗ ✗` | listed | 2026-11-18 |
-| **🔴 D** | Panther | [SIEM](data/products/panther-siem.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-23 |
+| **🔴 D** | Panther | [SIEM](data/products/panther-siem.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-12-07 |
 | **🔴 D** | Runpod | [GPU Cloud](data/products/runpod.yaml) | 🔴 D | 🟡 B | `✗ ✗ ✓ ✓ ✓` | listed | 2026-11-15 |
-| **🔴 D** | SF Compute | [GPU Cloud](data/products/sf-compute.yaml) | 🔴 D | — | `✗ ✓ ✓ ✓ ✗` | listed | 2026-10-22 |
-| **🔴 D** | Socket | [Platform](data/products/socket-dev.yaml) | 🔴 D | 🟢 A | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
+| **🔴 D** | SF Compute | [GPU Cloud](data/products/sf-compute.yaml) | 🔴 D | — | `✗ ✓ ✓ ✓ ✗` | listed | 2026-12-07 |
+| **🔴 D** | Socket | [Platform](data/products/socket-dev.yaml) | 🔴 D | 🟢 A | `✗ ✓ ✓ ✓ ✗` | listed | 2026-12-07 |
 | **🔴 D** | Statsig | [Platform](data/products/statsig.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-23 |
 | **🔴 D** | Temporal | [Platform](data/products/temporal.yaml) | 🔴 D | 🟢 A | `✓ ✓ ✓ ✗ ✓` | listed | 2026-10-20 |
 | **🔴 D** | Tenable | [Vulnerability Management](data/products/tenable-vulnerability-management.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
@@ -110,8 +110,8 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🔴 D** | Twilio | [SendGrid](data/products/twilio-sendgrid.yaml) | 🔴 D | — | `✗ ✓ ✓ ✗ ✓` | listed | 2026-11-18 |
 | **🔴 D** | Veza | [Access Graph](data/products/veza.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
 | **🔴 D** | Workato | [Platform](data/products/workato.yaml) | 🔴 D | 🟡 B | `✗ ✓ ✓ ✗ ✓` | listed | 2026-11-30 |
-| **🟠 C** | Anecdotes | [Platform](data/products/anecdotes.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-18 |
-| **🟠 C** | Anthropic | [Claude API](data/products/anthropic-api.yaml) | 🟢 A | 🟠 C | `✓ ✗ ✓ ✗ ✓` | listed | 2026-11-30 |
+| **🟠 C** | Anecdotes | [Platform](data/products/anecdotes.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-12-07 |
+| **🟠 C** | Anthropic | [Claude API](data/products/anthropic-api.yaml) | 🟢 A | 🟠 C | `✓ ✗ ✓ ✗ ✓` | listed | 2026-12-07 |
 | **🟠 C** | Apple | [Apple Business](data/products/apple-business-manager.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **🟠 C** | Atlassian | [Cloud](data/products/atlassian-cloud.yaml) | 🟠 C | 🟡 B | `✓ ✗ ✓ ✓ ✓` | listed | 2026-11-18 |
 | **🟠 C** | Bynder | [Digital Asset Management](data/products/bynder.yaml) | 🟠 C | — | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
@@ -125,7 +125,7 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🟠 C** | Elastic | [Kibana](data/products/kibana.yaml) | 🟢 A | 🟠 C | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-30 |
 | **🟠 C** | Freshworks | [Freshservice](data/products/freshworks-freshservice.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
 | **🟠 C** | GitHub | [API and Actions](data/products/github-api.yaml) | 🟠 C | 🟢 A | `✓ ✗ ✓ ✓ ✓` | listed | 2026-09-16 |
-| **🟠 C** | Gong | [Platform](data/products/gong-platform.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✗ ✓ ✗` | listed | 2026-11-18 |
+| **🟠 C** | Gong | [Platform](data/products/gong-platform.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✗ ✓ ✗` | listed | 2026-12-07 |
 | **🟠 C** | Greenhouse | [Recruiting](data/products/greenhouse-recruiting.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✓ ✗` | listed | 2026-11-18 |
 | **🟠 C** | HubSpot | [Platform](data/products/hubspot-platform.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✓ ✓` | listed | 2026-11-18 |
 | **🟠 C** | Ironclad | [CLM](data/products/ironclad-clm.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-11-18 |
@@ -153,7 +153,7 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🟠 C** | Vanta | [Platform](data/products/vanta.yaml) | 🟠 C | 🟡 B | `✗ ✗ ✓ ✗ ✗` | listed | 2026-10-22 |
 | **🟠 C** | Vultr | [Cloud](data/products/vultr-cloud.yaml) | 🟠 C | — | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
 | **🟠 C** | Wiz | [Platform](data/products/wiz-platform.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-10-22 |
-| **🟠 C** | Zapier | [Platform](data/products/zapier.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-18 |
+| **🟠 C** | Zapier | [Platform](data/products/zapier.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-12-07 |
 | **🟠 C** | Zendesk | [Suite](data/products/zendesk.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-18 |
 | **🟠 C** | Zoom | [Zoom API](data/products/zoom-api.yaml) | 🟠 C | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-18 |
 | **🟠 C** | Zscaler | [OneAPI](data/products/zscaler-oneapi.yaml) | 🟠 C | 🟡 B | `✓ ✓ ✓ ✓ ✗` | listed | 2026-10-22 |
@@ -162,9 +162,9 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🟡 B** | Britive | [Cloud PAM](data/products/britive-cloud-pam.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-15 |
 | **🟡 B** | C1 | [Identity Platform](data/products/c1-identity-platform.yaml) | 🟢 A | 🟡 B | `✓ ✓ ✓ ✓ ✗` | listed | 2026-10-13 |
 | **🟡 B** | Datadog | [API](data/products/datadog-api.yaml) | 🟡 B | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-09-16 |
-| **🟡 B** | Doppler | [SecretOps Platform](data/products/doppler-secrets.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-11-30 |
+| **🟡 B** | Doppler | [SecretOps Platform](data/products/doppler-secrets.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✓` | listed | 2026-12-07 |
 | **🟡 B** | Elastic | [Elasticsearch](data/products/elasticsearch.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
-| **🟡 B** | Flagsmith | [Platform](data/products/flagsmith.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-30 |
+| **🟡 B** | Flagsmith | [Platform](data/products/flagsmith.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✗ ✗` | listed | 2026-12-07 |
 | **🟡 B** | HashiCorp | [Vault](data/products/hashicorp-vault.yaml) | 🟢 A | 🟡 B | `✓ ✓ ✓ ✗ ✗` | listed | 2026-09-16 |
 | **🟡 B** | Infisical | [Cloud](data/products/infisical-secrets.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-30 |
 | **🟡 B** | Keycard | [Agent Identity](data/products/keycard-agent-identity.yaml) | 🟢 A | 🟡 B | `✗ ✓ ✓ ✓ ✗` | listed | 2026-11-30 |
@@ -174,10 +174,10 @@ Hygiene columns: expiry · rotation API · scoping · last-used · leak revocati
 | **🟢 A** | AWS | [IAM and STS](data/products/aws-iam.yaml) | 🟢 A | 🟢 A | `✗ ✓ ✓ ✓ ✓` | listed | 2026-11-23 |
 | **🟢 A** | Chainguard | [Platform](data/products/chainguard-platform.yaml) | 🟢 A | 🟢 A | `✓ ✓ ✓ ✗ ✗` | listed | 2026-11-15 |
 | **🟢 A** | CoreWeave | [Kubernetes Service](data/products/coreweave-cks.yaml) | 🟢 A | 🟢 A | `✓ ✗ ✗ ✗ ✗` | listed | 2026-10-05 |
-| **🟢 A** | CoreWeave | [AI Object Storage](data/products/coreweave-object-storage.yaml) | 🟢 A | — | `✗ ✓ ✗ ✗ ✗` | listed | 2026-11-30 |
-| **🟢 A** | Defakto | [Mint](data/products/defakto-mint.yaml) | 🟢 A | 🟢 A | `✗ ✓ ✓ ✗ ✗` | listed | 2026-11-23 |
+| **🟢 A** | CoreWeave | [AI Object Storage](data/products/coreweave-object-storage.yaml) | 🟢 A | — | `✗ ✓ ✗ ✗ ✗` | listed | 2026-12-07 |
+| **🟢 A** | Defakto | [Mint](data/products/defakto-mint.yaml) | 🟢 A | 🟢 A | `✗ ✓ ✓ ✗ ✗` | listed | 2026-12-07 |
 | **🟢 A** | Google Cloud | [IAM](data/products/google-cloud-iam.yaml) | 🟢 A | 🟢 A | `✓ ✓ ✓ ✓ ✓` | listed | 2026-11-15 |
-| **🟢 A** | Microsoft Azure | [Entra Workload ID](data/products/azure-entra-workload-identity.yaml) | 🟢 A | 🟢 A | `✓ ✓ ✓ ✓ ✓` | listed | 2026-10-05 |
+| **🟢 A** | Microsoft Azure | [Entra Workload ID](data/products/azure-entra-workload-identity.yaml) | 🟢 A | 🟢 A | `✓ ✓ ✓ ✓ ✓` | listed | 2026-12-07 |
 | **🟢 A** | Nscale | [Kubernetes Service](data/products/nscale-nks.yaml) | 🟢 A | 🟢 A | `✓ ✓ ✓ ✗ ✗` | listed | 2026-10-22 |
 | **🟢 A** | Snowflake | [Data Cloud](data/products/snowflake.yaml) | 🟢 A | 🟢 A | `✓ ✓ ✓ ✓ ✓` | listed | 2026-09-16 |
 | **🟢 A** | Voltage Park | [Managed Kubernetes](data/products/voltage-park-kubernetes.yaml) | 🟢 A | — | `✗ ✗ ✗ ✗ ✗` | listed | 2026-10-22 |
@@ -262,9 +262,9 @@ This card covers the control plane: the API that creates CKS clusters and VPCs, 
 
 ### 💀 F CoreWeave Forge
 
-To send traces to Weave or call Serverless Inference, your code holds a static Forge API key that never expires. Forge is CoreWeave's rebrand of Weights and Biases. The SDK alone can federate an outside OIDC token, but only as an enterprise preview that skips inference and trace ingestion.
+To send traces to Weave, your code holds a static Forge API key that never expires. Forge is CoreWeave's rebrand of Weights and Biases. Serverless Inference now also accepts a federated access token. The SDK can federate an outside OIDC token, but only as an enterprise preview.
 
-- **Inbound F:** A static Forge API key, sent as a bearer token to the inference endpoint or in a wandb-api-key header to Weave. No federation covers these two paths.
+- **Inbound F:** A static Forge API key, sent as a bearer token to the inference endpoint or in a wandb-api-key header to Weave. The inference endpoint now also accepts a federated access token. No federation covers Weave trace ingestion.
 - **Outbound N/A:** Weave, Traces and Serverless Inference receive data and serve responses. They never reach into customer infrastructure.
 - **Receipts:** [docs.coreweave.com](https://docs.coreweave.com/products/inference/serverless/api-reference.md), [docs.coreweave.com](https://docs.coreweave.com/weave/guides/tracking/otel.md), [docs.coreweave.com](https://docs.coreweave.com/weave/ref-link-service-api), [docs.coreweave.com](https://docs.coreweave.com/products/wandb/quickstart.md), [docs.coreweave.com](https://docs.coreweave.com/products/wandb/platform/hosting/iam/identity_federation.md)
 
@@ -932,10 +932,10 @@ A workload calls the Notion API with a static token. Internal connection tokens 
 
 ### 🔴 D Opal Security Platform
 
-To call the Opal API, Terraform provider or MCP servers, your code needs a static bearer token. Opal reaches AWS with a role, but GCP, Google Workspace, Azure, Okta and most SaaS connectors want a pasted key or secret.
+To call the Opal API, Terraform provider or MCP servers, your code needs a static bearer token. Opal reaches AWS with a role and GCP through workload identity federation, but Google Workspace, Azure, Okta and most SaaS connectors want a pasted key or secret.
 
 - **Inbound D:** A static bearer token, either a personal token with the user's permissions or a service user token scoped by Opal roles. The REST API has no federation.
-- **Outbound B:** AWS uses a cross-account role with External ID and GitHub uses a GitHub App. GCP offers workload identity federation as a limited beta that Opal support must switch on. Otherwise GCP, Google Workspace, Azure and Okta want a service account key, client secret, private key or API token.
+- **Outbound B:** AWS uses a cross-account role with External ID and GitHub uses a GitHub App. GCP now offers self-serve workload identity federation, which Opal recommends, but a JSON key path remains. Google Workspace, Azure and Okta want a service account key, client secret, private key or API token.
 - **Receipts:** [docs.opal.dev](https://docs.opal.dev/reference/authentication), [raw.githubusercontent.com](https://raw.githubusercontent.com/opalsecurity/terraform-provider-opal/main/docs/index.md), [docs.opal.dev](https://docs.opal.dev/docs/mcp/overview), [docs.opal.dev](https://docs.opal.dev/docs/mcp/okta-cross-app-access), [docs.opal.dev](https://docs.opal.dev/integrations/setting-up-your-aws-organization-in-opal), [docs.opal.dev](https://docs.opal.dev/integrations/aws-integration-on-prem-setup), [docs.opal.dev](https://docs.opal.dev/integrations/google-cloud-platform), [docs.opal.dev](https://docs.opal.dev/integrations/google), [docs.opal.dev](https://docs.opal.dev/integrations/azure), [docs.opal.dev](https://docs.opal.dev/integrations/okta), [docs.opal.dev](https://docs.opal.dev/integrations/github), [docs.opal.dev](https://docs.opal.dev/integrations/github-enterprise), [docs.opal.dev](https://docs.opal.dev/integrations/slack), [docs.opal.dev](https://docs.opal.dev/integrations/salesforce)
 
 ### 🔴 D OpenAI ChatGPT Enterprise

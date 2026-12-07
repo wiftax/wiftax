@@ -30,7 +30,7 @@ surfaces:
         checked_by: tehreet
         quote: "For token-based API authentication, you can use the same username and password that you use to log into the Cloud UI."
       - url: https://www.elastic.co/docs/api/doc/cloud-enterprise.json
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "This API supports both key-based and token-based authentication. Key-based is generally the preferred method."
       - url: https://www.elastic.co/docs/reference/ecctl/ecctl-authentication
@@ -99,7 +99,7 @@ hygiene:
         checked_by: tehreet
         quote: "By default, the API key will expire three months after its creation date, but you can set the expiration to Never."
       - url: https://www.elastic.co/docs/api/doc/cloud-enterprise.json
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "The optional expiration for the API key, provided as a duration (ex: '1d', '3h')"
     notes: >-
@@ -109,7 +109,7 @@ hygiene:
     pass: true
     evidence:
       - url: https://www.elastic.co/docs/api/doc/cloud-enterprise.json
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: '"summary":"Create API key","description":"Creates a new API key.","operationId":"create-api-key"'
       - url: https://www.elastic.co/docs/reference/ecctl/ecctl_auth_key_create
@@ -126,7 +126,7 @@ hygiene:
         checked_by: tehreet
         quote: "The API key has the same permissions as the API key owner."
       - url: https://www.elastic.co/docs/api/doc/cloud-enterprise.json
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "The optional roles for the API key. Takes the role of the creator if not specified. Currently unavailable in self-hosted ECE."
       - url: https://www.elastic.co/docs/deploy-manage/users-roles/cloud-enterprise-orchestrator/manage-users-roles
@@ -141,7 +141,7 @@ hygiene:
     pass: false
     evidence:
       - url: https://www.elastic.co/docs/api/doc/cloud-enterprise.json
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "The response model for an API key."
       - url: https://www.elastic.co/docs/deploy-manage/api-keys/elastic-cloud-enterprise-api-keys

@@ -133,8 +133,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://docs.socket.dev/reference/postapitoken.md
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Maximum number of API calls allowed per month"
       - url: https://docs.socket.dev/docs/api-keys.md
         checked_on: 2026-11-15
@@ -155,9 +155,9 @@ hygiene:
         checked_by: tehreet
         quote: "This endpoint requires the following org token scopes: - api-tokens:revoke"
       - url: https://docs.socket.dev/reference/postapitoken.md
-        checked_on: 2026-10-22
-        checked_by: tehreet
-        quote: "The API Token created must use a subset of permissions the API token creating them."
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Create an API token with the requested scopes or one named capability. The caller must be able to grant every scope."
     notes: >-
       The API can create, update, rotate, revoke and list tokens. Rotation keeps the token's name
       and scopes.
@@ -196,8 +196,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
     notes: >-
       Socket is not in GitHub's secret-scanning table, and no other leak-revocation program is
       documented.

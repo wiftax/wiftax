@@ -96,9 +96,9 @@ surfaces:
           You can then exchange the managed identity token for an access token that can access
           Microsoft Entra protected resources without needing to use or manage App secrets.
       - url: https://docs.cloud.google.com/iam/docs/workload-identity-federation-with-other-clouds
-        checked_on: 2026-09-16
-        checked_by: tehreet
-        quote: can use managed identities to obtain Azure access tokens.
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "To let an application obtain access tokens for the Microsoft Entra ID application, you can use managed identities:"
     notes: >-
       Google Cloud workload identity federation accepts these tokens, and AWS accepts them through
       an IAM OIDC provider. Two catches. The audience must be an app ID URI registered in your
@@ -186,7 +186,7 @@ hygiene:
     evidence:
       - url: >-
           https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-10-05
+        checked_on: 2026-12-07
         checked_by: sisyphus
       - url: https://learn.microsoft.com/en-us/entra/id-protection/concept-workload-identity-risk
         checked_on: 2026-09-16

@@ -67,8 +67,8 @@ surfaces:
         checked_by: tehreet
         quote: "Upload a raw disk image with `sf images upload`."
       - url: https://docs.sfcompute.com/llms.txt
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
     notes: >-
       Every docs page was checked. Dataset imports run rclone on your machine, and images are
       uploaded from the CLI. No bucket, registry or Hugging Face integration exists. Instance
@@ -152,8 +152,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
     notes: >-
       SF Compute is not in GitHub's secret-scanning patterns, despite its greppable sk_live_ prefix.
 

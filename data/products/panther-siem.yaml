@@ -66,9 +66,9 @@ surfaces:
         quote: "The CloudFormation stack will create an AWS IAM role with the minimum required permissions
           to read objects from your source."
       - url: "https://docs.panther.com/cloud-scanning.md"
-        checked_on: "2026-10-22"
-        checked_by: "tehreet"
-        quote: "This works by using an assumable IAM Role with ReadOnly permissions."
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Panther uses an assumable IAM role with read-only permissions to run a baseline scan of supported resources when you add an AWS account, then scans the account daily."
       - url: "https://docs.panther.com/data-onboarding/data-transports/google/cloud-storage.md"
         checked_on: "2026-11-15"
         checked_by: "sisyphus"
@@ -182,7 +182,7 @@ hygiene:
     evidence:
       - url: "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanni\
           ng-patterns"
-        checked_on: "2026-11-23"
+        checked_on: 2026-12-07
         checked_by: "sisyphus"
     notes: "Panther is not in GitHub's secret-scanning patterns, so a leaked token is neither detected
       nor reported."
