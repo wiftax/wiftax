@@ -36,16 +36,16 @@ surfaces:
         checked_by: tehreet
         quote: "Constructor based on OAuth credentials; useful for managing Modal on behalf of third-party users."
       - url: https://modal.com/docs/guide/service-users
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Service users are programmatic accounts that allow automated systems to interact with Modal."
       - url: https://modal.com/docs/guide/service-users
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Because service user tokens are long-lived and used in automated environments, it's important to limit their access to only what's necessary"
       - url: https://modal.com/docs/guide/service-users
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Service users are available on the Team and Enterprise plans."
       - url: https://modal.com/docs/guide/continuous-deployment
         checked_on: 2026-10-22
@@ -56,8 +56,8 @@ surfaces:
         checked_by: tehreet
         quote: "To interact with a Workspace's resources programmatically, you need to add an API token for that Workspace."
       - url: https://modal.com/docs/cli/latest/workspace.md
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Proxy tokens provide authentication to Modal Endpoints, Servers, and Web Functions."
     notes: >-
       One API covers the control and data planes, so there is no weaker side path. The GitHub
@@ -110,8 +110,8 @@ surfaces:
         checked_by: tehreet
         quote: "Modal doesn't have native Azure support, but you can pull images from a private ACR using"
       - url: https://modal.com/docs/sdk/py/latest/Image.md
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Secret containing ``SERVICE_ACCOUNT_JSON`` for registry authentication."
       - url: https://modal.com/docs/guide/datadog-integration
         checked_on: 2026-10-22
@@ -134,9 +134,9 @@ hygiene:
     pass: false
     evidence:
       - url: https://modal.com/docs/cli/latest/workspace.md
-        checked_on: 2026-10-22
-        checked_by: tehreet
-        quote: "the newly created Service User will never expire."
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Create a Service User named test-1, which never expires:"
       - url: https://modal.com/docs/cli/latest/token.md
         checked_on: 2026-10-22
         checked_by: tehreet
@@ -153,22 +153,30 @@ hygiene:
     pass: true
     evidence:
       - url: https://modal.com/docs/guide/service-users
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Finally, you can also create a new Service User directly from Python:"
       - url: https://modal.com/docs/guide/service-users
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Deleting a Service User will immediately revoke the credentials associated with that Service User."
+      - url: https://modal.com/docs/cli/latest/workspace.md
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Rotate the credentials of the specified Service Users."
+      - url: https://modal.com/docs/cli/latest/workspace.md
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "This operation will create new credentials paired with the Service Users, while also invalidating"
     notes: >-
-      The SDK and CLI create and delete service users without a browser. Each holds one token, so
-      rotation means replacing the service user and re-granting its roles.
+      The SDK and CLI create and delete service users without a browser. A rotate command issues new
+      credentials for a service user and invalidates the old ones, with an optional grace period.
   scoping:
     pass: true
     evidence:
       - url: https://modal.com/docs/guide/service-users
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "For enhanced security, by default a Service User has no access to any of the Environments in the Workspace."
       - url: https://modal.com/docs/guide/rbac
         checked_on: 2026-10-22
@@ -200,8 +208,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-10-22
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
     notes: >-
       Modal is not on GitHub's secret-scanning list, though its tokens carry greppable prefixes.
 

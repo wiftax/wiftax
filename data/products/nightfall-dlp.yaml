@@ -44,17 +44,17 @@ surfaces:
       credential, and installs consented apps for SaaS. Claude Enterprise needs a pasted key.
     evidence:
       - url: https://help.nightfall.ai/data-exfiltration-prevention/exfiltration_endpoint/policies/advanced_settings/automated_action/session-replay-and-bring-your-own-bucket
-        checked_on: 2026-10-13
-        checked_by: tehreet
-        quote: "Nightfall accesses the bucket with a cross-account IAM role. No long-lived access keys are stored."
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Nightfall accesses the bucket with a cross-account Identity and Access Management (IAM) role and an external ID. Nightfall stores no long-lived access keys."
       - url: https://help.nightfall.ai/data-exfiltration-prevention/exfiltration_endpoint/policies/advanced_settings/automated_action/session-replay-and-bring-your-own-bucket
-        checked_on: 2026-10-13
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Nightfall accesses the bucket by impersonating a service account in your Google Cloud project."
       - url: https://help.nightfall.ai/data-exfiltration-prevention/exfiltration_endpoint/policies/advanced_settings/automated_action/session-replay-and-bring-your-own-bucket
-        checked_on: 2026-10-13
-        checked_by: tehreet
-        quote: "Nightfall accesses the container with federated identity. No long-lived secrets are exchanged."
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Nightfall accesses the container through a user-assigned managed identity with a federated credential. Nightfall exchanges no long-lived secrets."
       - url: https://help.nightfall.ai/nightfall_integrations/saas-apps-authorization-authentication-and-best-practices
         checked_on: 2026-11-15
         checked_by: sisyphus
@@ -132,8 +132,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-10-13
-        checked_by: tehreet
+        checked_on: 2026-12-07
+        checked_by: sisyphus
     notes: >-
       Nightfall is not in GitHub's secret-scanning patterns list.
 

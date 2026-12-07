@@ -21,9 +21,9 @@ surfaces:
       lasts one hour.
     evidence:
       - url: https://help.anecdotes.ai/api/identity/token-exchange.md
-        checked_on: 2026-11-18
-        checked_by: erikng
-        quote: "Exchange an API key created in the Anecdotes platform for a short-lived JWT (valid for 1 hour)."
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Exchange your API key for a short-lived JWT (1 hour)."
       - url: https://help.anecdotes.ai/api/getting-started.md
         checked_on: 2026-11-18
         checked_by: erikng
@@ -81,8 +81,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://help.anecdotes.ai/api/identity/api-keys.md
-        checked_on: 2026-11-18
-        checked_by: erikng
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Omit for a key that never expires."
       - url: https://help.anecdotes.ai/technical-setup/api/create-an-api-token.md
         checked_on: 2026-11-18
@@ -95,12 +95,12 @@ hygiene:
     pass: true
     evidence:
       - url: https://help.anecdotes.ai/api/identity/api-keys.md
-        checked_on: 2026-11-18
-        checked_by: erikng
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Creates a general-purpose API key."
       - url: https://help.anecdotes.ai/api/identity/api-keys.md
-        checked_on: 2026-11-18
-        checked_by: erikng
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: "Deletes a general-purpose API key."
     notes: >-
       The Identity API creates, lists and deletes API keys, so rotation can run without a browser.
@@ -122,8 +122,8 @@ hygiene:
     pass: true
     evidence:
       - url: https://help.anecdotes.ai/api/identity/api-keys.md
-        checked_on: 2026-11-18
-        checked_by: erikng
+        checked_on: 2026-12-07
+        checked_by: sisyphus
         quote: '"last_used_date":{"type":"string","format":"date-time","nullable":true}'
     notes: >-
       The List API keys response carries a last-used date for each key.
@@ -131,8 +131,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-11-18
-        checked_by: erikng
+        checked_on: 2026-12-07
+        checked_by: sisyphus
     notes: Anecdotes does not appear in GitHub's supported secret-scanning patterns, partner or user.
 
 notes: >-

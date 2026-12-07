@@ -55,7 +55,7 @@ surfaces:
         checked_by: sisyphus
         quote: "Integer between 60 and 86400 (1 minute to 24 hours). Default 3600. Anthropic rejects values outside this range at request time."
       - url: https://platform.claude.com/docs/en/manage-claude/authentication
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "Workload Identity Federation (WIF) lets code in CI, on a server, or in a cluster call the API without a stored secret."
     notes: >-
@@ -127,13 +127,13 @@ hygiene:
     pass: true
     evidence:
       - url: https://platform.claude.com/docs/en/manage-claude/authentication
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: >-
           If your organization has a maximum expiration policy, the Console limits presets and
           custom durations to the policy maximum
       - url: https://platform.claude.com/docs/en/get-api-key
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "Expires: how long the key lasts. You can’t change it later (see Key expiration on the Developer API keys page)."
       - url: https://platform.claude.com/docs/en/api/beta/organization/api_keys/list
@@ -155,7 +155,7 @@ hygiene:
           No. You create API keys in the Claude Console. The Admin API can only read, rename, and
           change the status of existing keys.
       - url: https://platform.claude.com/docs/en/get-api-key
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: The Admin API can't recover a lost key or give you a key to call the Claude API with.
     notes: >-
@@ -165,15 +165,15 @@ hygiene:
     pass: true
     evidence:
       - url: https://platform.claude.com/docs/en/manage-claude/authentication
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "With Workload Identity Federation, your code acts as a service account: a named identity in your organization that isn’t a person."
       - url: https://platform.claude.com/docs/en/get-api-key
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "A service account, for a service account key."
       - url: https://platform.claude.com/docs/en/get-api-key
-        checked_on: 2026-11-30
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "Scope: the workspace the key works in."
       - url: https://platform.claude.com/docs/en/manage-claude/admin-api-keys

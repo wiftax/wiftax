@@ -39,9 +39,13 @@ surfaces:
         checked_by: erikng
         quote: "Exchange client ID and secret for a Bearer token with 36,000s expiration."
       - url: https://docs.zapier.com/api-reference/overview.md
-        checked_on: 2026-11-18
-        checked_by: erikng
-        quote: "Most use OAuth 2.0: pass your access token in the `Authorization: Bearer <token>` header on every request."
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "All Zapier public APIs are served from https://api.zapier.com and use OAuth 2.0."
+      - url: https://docs.zapier.com/api-reference/overview.md
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "The response includes an access_token and its lifetime in seconds in expires_in (currently 36000, or 10 hours)."
       - url: https://docs.zapier.com/mcp/overview/how-connections-work.md
         checked_on: 2026-11-18
         checked_by: erikng
@@ -52,8 +56,8 @@ surfaces:
         quote: "Zapier validates the signature using the public keys from your registered JWKS URL."
     notes: >-
       Graded C because the access token is short-lived but the client secret is a static root. The
-      10-hour lifetime is documented for Workflow API tokens. The SDK docs do not state a token
-      lifetime. Zapier MCP for custom code uses a long-lived connection token, which is a static
+      10-hour lifetime is documented for Workflow API tokens and for tokens exchanged from client
+      credentials. Zapier MCP for custom code uses a long-lived connection token, which is a static
       key. White Label partners can exchange their own signed JWT for a token. That path is set up
       with Zapier during partner onboarding and still needs a client secret, so it does not lift the
       grade.
@@ -154,8 +158,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-11-18
-        checked_by: erikng
+        checked_on: 2026-12-07
+        checked_by: sisyphus
     notes: >-
       Zapier does not appear in GitHub's supported secret-scanning patterns, so a leaked secret is
       not reported to Zapier.

@@ -23,13 +23,13 @@ surfaces:
       lasts one day by default. Static access keys with a secret are the other option.
     evidence:
       - url: https://help.gong.io/apidocs.md
-        checked_on: 2026-11-18
-        checked_by: erikng
-        quote: "There are two ways to retrieve credentials to the Gong Public API:"
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "The API accepts two kinds of credentials."
       - url: https://help.gong.io/apidocs.md
-        checked_on: 2026-11-18
-        checked_by: erikng
-        quote: "To create the basic token, combine the Access Key and the Access Key Secret with colon (:) and then encode in Base64 as following:"
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "A tech admin creates the key in Gong, on the API page, and gets an access key and an access key secret."
       - url: https://help.gong.io/docs/create-an-app-for-gong.md
         checked_on: 2026-11-18
         checked_by: erikng
@@ -133,8 +133,8 @@ hygiene:
     pass: false
     evidence:
       - url: https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns
-        checked_on: 2026-11-18
-        checked_by: erikng
+        checked_on: 2026-12-07
+        checked_by: sisyphus
     notes: Gong does not appear in GitHub's supported secret-scanning patterns.
 
 notes: >-

@@ -8,26 +8,31 @@ docs: https://docs.coreweave.com/products/inference/serverless
 category: cloud
 status: listed
 summary: >-
-  To send traces to Weave or call Serverless Inference, your code holds a static Forge API key that
-  never expires. Forge is CoreWeave's rebrand of Weights and Biases. The SDK alone can federate an
-  outside OIDC token, but only as an enterprise preview that skips inference and trace ingestion.
+  To send traces to Weave, your code holds a static Forge API key that never expires. Forge is
+  CoreWeave's rebrand of Weights and Biases. Serverless Inference now also accepts a federated
+  access token. The SDK can federate an outside OIDC token, but only as an enterprise preview.
 
 surfaces:
   inbound:
     grade: F
     mechanism: >-
       A static Forge API key, sent as a bearer token to the inference endpoint or in a wandb-api-key
-      header to Weave. No federation covers these two paths.
+      header to Weave. The inference endpoint now also accepts a federated access token. No
+      federation covers Weave trace ingestion.
     issuers: []
     evidence:
       - url: https://docs.coreweave.com/products/inference/serverless/api-reference.md
-        checked_on: 2026-11-16
+        checked_on: 2026-12-07
         checked_by: sisyphus
-        quote: "All API requests require authentication using your CoreWeave Forge API key. Create an API key at forge.coreweave.com/settings."
+        quote: "Authenticate with a Forge API key or a federated access token."
       - url: https://docs.coreweave.com/products/inference/serverless/api-reference.md
-        checked_on: 2026-11-16
+        checked_on: 2026-12-07
         checked_by: sisyphus
-        quote: "For direct API calls, use Authorization: Bearer [YOUR-API-KEY]."
+        quote: "Create an API key in Forge settings. For the OpenAI Python client, set the api_key parameter. For direct API calls, send Authorization: Bearer API_KEY."
+      - url: https://docs.coreweave.com/products/inference/serverless/api-reference.md
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "To exchange your application's existing identity token for a bearer credential, see Authenticate serverless inference with workload identity federation."
       - url: https://docs.coreweave.com/weave/guides/tracking/otel.md
         checked_on: 2026-11-14
         checked_by: tehreet
@@ -64,14 +69,16 @@ surfaces:
       The default across every service is a static Forge API key, which is a Weights and Biases key
       under a new name. The SDK and CLI can instead exchange an outside OIDC token for a short-lived
       access token, which is a true bring-your-own-issuer path. That federation is an enterprise
-      preview, and the docs scope the exchanged token to logging runs and artifacts. Neither
-      Serverless Inference nor Weave trace ingestion documents it, so both still take a static key.
+      preview, and the docs scope the exchanged token to logging runs and artifacts. The Serverless
+      Inference reference now links a workload identity federation page for exchanging an identity
+      token. That page was not read for this card, so its issuers and tier are not recorded. Weave
+      trace ingestion documents no federation and still takes a static key.
   outbound:
     grade: N/A
     mechanism: Weave, Traces and Serverless Inference receive data and serve responses. They never reach into customer infrastructure.
     evidence:
       - url: https://docs.coreweave.com/products/inference/serverless/api-reference.md
-        checked_on: 2026-11-16
+        checked_on: 2026-12-07
         checked_by: sisyphus
         quote: "This reference describes the Serverless Inference REST API, which lets you call foundation models programmatically from your own applications."
     notes: >-
@@ -157,6 +164,5 @@ hygiene:
 notes: >-
   Forge folds the former Weights and Biases into CoreWeave. The old documentation now redirects to
   the CoreWeave domain, and keys are minted in the Forge console. The three other CoreWeave cards
-  cover the cloud control plane, not this AI platform. The grade moves to A if the SDK federation
-  leaves preview and reaches the inference endpoint and trace ingestion, so no service needs a
-  static key.
+  cover the cloud control plane, not this AI platform. The grade can rise once federation leaves
+  preview and reaches Weave trace ingestion, so no service needs a static key.

@@ -131,9 +131,9 @@ hygiene:
         checked_by: tehreet
         quote: "Any Defakto user can create a service account with a role no greater than their own."
       - url: https://d.defakto.security/iam/roles
-        checked_on: 2026-10-13
-        checked_by: tehreet
-        quote: "Organization roles grant permissions across all trust domains and realms. Realm-specific roles (like Realm Admin) grant permissions only within assigned realms."
+        checked_on: 2026-12-07
+        checked_by: sisyphus
+        quote: "Organization roles grant permissions across all Trust Domains and realms. Trust Domain roles (like Trust Domain Admin) and realm roles (like Realm Admin) grant permissions on the Trust Domain or realm they're granted on and on every resource below it."
     notes: >-
       Keys belong to a service account with its own role and realm assignments. Roles are coarse,
       with no per-key scopes.

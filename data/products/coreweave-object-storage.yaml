@@ -84,11 +84,12 @@ hygiene:
         checked_by: "tehreet"
         quote: "POST https://api.coreweave.com/v1/cwobject/access-key"
       - url: "https://docs.coreweave.com/llms.txt"
-        checked_on: "2026-11-30"
+        checked_on: "2026-12-07"
         checked_by: "sisyphus"
+        quote: "coreweave_object_storage_access_key (Resource)"
     notes: "Keys can be created and revoked through the API, but the create call uses the static
-      control-plane token. A human should cite the revocation page directly, since the old index
-      line is gone."
+      control-plane token. The docs index now lists a Terraform resource for object storage access
+      keys. A human should still cite the revocation page directly."
   scoping:
     pass: false
     evidence:
@@ -113,7 +114,7 @@ hygiene:
     evidence:
       - url: "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanni\
           ng-patterns"
-        checked_on: "2026-10-05"
+        checked_on: "2026-12-07"
         checked_by: "sisyphus"
     notes: "CoreWeave is not on GitHub's secret-scanning list."
 notes: "Home team, graded on the same rubric. The A is real and the docs push production users to
