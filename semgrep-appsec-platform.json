@@ -1,44 +1,44 @@
 {
   "card": "semgrep-appsec-platform",
-  "updated_at": "2026-12-07T22:34:32.547Z",
+  "updated_at": "2026-12-15T06:11:25.764Z",
   "urls": {
     "https://docs.semgrep.dev/deployment/tokens.md": {
-      "hash": "b2a857f53a54a2c51b3212f1118ba75e4b38e9ddec9482172ac94acbfafdbec6",
+      "hash": "1fbba440ca977001845073856e1acc1d4d1381a90690e406224376def9d5c7ba",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:57.184Z",
+      "checked_at": "2026-12-15T06:06:44.318Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://semgrep.dev/docs/semgrep-ci/ci-environment-variables": {
-      "hash": "437bb2b257c3d88b70bbaa17082579ab0fb5d4b0e324b1887c530e6b7d290205",
+      "hash": "cd08d68080c7a438189969827f83865b5211158bcc1214da63aebf5aff5c3e81",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:57.668Z",
+      "checked_at": "2026-12-15T06:06:44.457Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/deployment/add-semgrep-to-ci.md": {
-      "hash": "27f71ec3fe99703419dade210331f17b27b9e1654eafdbf26e789fabe0550681",
+      "hash": "4ac80f675ee2fd2cc1e989c7171887a8ccd85ac23e0ebc0123990ea7b5e5f4e3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:58.185Z",
+      "checked_at": "2026-12-15T06:06:45.328Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/semgrep-ci/sample-ci-configs.md": {
-      "hash": "4155fc847b0b9dc6e101b3adcb9d533a54de6ffc7bca0d8317bcb3c7146ea122",
+      "hash": "71c43700d853d787f95f4ed3900c57d13f5e175c1c0909d2e767ea66c85f30fb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:59.185Z",
+      "checked_at": "2026-12-15T06:06:46.327Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/api-reference/v1/Authentication.md": {
-      "hash": "89d89242fc277529371746074847ca4b33715e05303ba2386870b4f32734f285",
+      "hash": "379d9872de1a9d098be78bf16a031ca92c487c3e865e532c77e6b025c6e41275",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:00.186Z",
+      "checked_at": "2026-12-15T06:06:47.328Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,111 +46,111 @@
       "hash": "cdaa1044bb5ba17574bee19bff4be9a50493d96858ce1e46a4a2b37db062bfbd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:58.669Z",
+      "checked_at": "2026-12-15T06:06:45.457Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/deployment/sso.md": {
-      "hash": "0300d4e0dde33faa4bf0b721b1c7d01f3272fa88a663d8d65e001fe9901fa378",
+      "hash": "d8feb74ef7b86a46d17be0449f2028df4226f5f5705cadccba3fa444883cf448",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:01.187Z",
+      "checked_at": "2026-12-15T06:06:48.328Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/deployment/connect-scm.md": {
-      "hash": "f524a598f2cfe661fbcac5c45b13156b5a345797d11f1efbfba4664718ca8124",
+      "hash": "d5a92350eca01aaca44192cddef753be98e2d7addd13b16c2de573e2e0083902",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:02.188Z",
+      "checked_at": "2026-12-15T06:06:49.328Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.semgrep.dev/deployment/prepare/scm-permissions.md": {
-      "hash": "e417e6edcd1fcd5271510b3eee9f36cd7f02f41bb4954a8b0978e4e802b5e36e",
+      "hash": "871b2ce2066f2b4e4b77fde7c442ee4573065a6a42123846d9f2c9ef6109084f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:03.187Z",
+      "checked_at": "2026-12-15T06:06:50.328Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/kb/semgrep-supply-chain/connect-aws-codeartifact.md": {
-      "hash": "521febd8fab4d0615d0671f47cae6cf48e6cdfcbd4ce30e30973f0d40c78985d",
+      "hash": "89aa5d4ba1eebd7c500f8434c18949f307fbc95684c908da82bb7a2b0bb0b623",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:04.188Z",
+      "checked_at": "2026-12-15T06:06:51.328Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/semgrep-appsec-platform/jira.md": {
-      "hash": "75f47774106f6b342903efb388e218e7f049a59d8e7ac1c88f813559799b9419",
+      "hash": "f2af6a1fae9990576282029e9c612ec1eb2e7abcb470472bf8fc26ad2d217c2d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:05.188Z",
+      "checked_at": "2026-12-15T06:06:52.329Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/deployment/managed-scanning/gitlab.md": {
-      "hash": "02b1cc955cb67db9e7f20311420d1cbdaded5df9a0ed2dfc5417b8a3ade38834",
+      "hash": "d59089af5bfaf0ad8620d4eaecce6caa08bd164acde60b12875954f2c00ad033",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:06.188Z",
+      "checked_at": "2026-12-15T06:06:53.330Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/deployment/managed-scanning/bitbucket.md": {
-      "hash": "11afd5938b179c67316beb03be33a374a503d616785e13963bb300586a67d5e5",
+      "hash": "ac91cc32ea0ce076949a91eac86cd6f4172d1d2d0e6cfb7dc5d3dac881851d04",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:07.187Z",
+      "checked_at": "2026-12-15T06:06:54.330Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/deployment/managed-scanning/azure.md": {
-      "hash": "86bc0260cd9747d9a53aade75defd148c5425e40841da8ff18e1859c395a4f61",
+      "hash": "d87dfc8f902f59dcc4e0382be639ac4f109a2aaafdb785f6406cad170af3ff77",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:08.188Z",
+      "checked_at": "2026-12-15T06:06:55.330Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/public_v2.openapi.yaml": {
-      "hash": "6843a00387149e6014c716bd0b229f65aa5cd689ac44da7a8026bdfe65f48200",
+      "hash": "d6c0715c3d356508afd68bd5c5c0201870d95fac5b9e7818fa61892f9f1f0aa0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:09.188Z",
+      "checked_at": "2026-12-15T06:06:56.331Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.semgrep.dev/kb/semgrep-supply-chain/connect-a-private-registry.md": {
-      "hash": "b99847046213bef9b8cb5a1dfaba0802fdcaf3db982ce68b19df7bd16f8095de",
+      "hash": "92d32a2836bb299cbffd50fadf8d23672d132bc20ba27c9f87acdb2c89641109",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:10.189Z",
+      "checked_at": "2026-12-15T06:06:57.332Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/semgrep-appsec-platform/wiz.md": {
-      "hash": "a11b5e6fe8429ac644dc0b2360b2bf8c725e621aed4b24d52dc12599ba777811",
+      "hash": "f78198d645721dc29605978e599213d086d3f1fae23f425c2a138a8de0650449",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:11.189Z",
+      "checked_at": "2026-12-15T06:06:58.332Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.semgrep.dev/kb/semgrep-appsec-platform/api-404-token-scope.md": {
-      "hash": "631953ff763224524ea2af087db7f5aeb11cf599e18622d085b8776ede5de955",
+      "hash": "0fd4c4aad60415c2a9e1d86d12a288efd53348665adb43cda0c3df374292ca3b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:12.189Z",
+      "checked_at": "2026-12-15T06:06:59.333Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

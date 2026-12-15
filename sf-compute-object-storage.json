@@ -1,20 +1,20 @@
 {
   "card": "sf-compute-object-storage",
-  "updated_at": "2026-12-07T22:34:40.431Z",
+  "updated_at": "2026-12-15T06:11:34.887Z",
   "urls": {
     "https://docs.sfcompute.com/preview/object-storage.md": {
-      "hash": "ccf51768257488fd2a65f17ce8bed20703b9e238d61c88957421e85f69d3d9d3",
+      "hash": "666c4c37c37000f5e4d395b0f0f6fd283e9c2fb45981b79f001efd7009aeb496",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:09.583Z",
+      "checked_at": "2026-12-15T06:06:56.612Z",
       "quotes_found": 11,
       "quotes_total": 11
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

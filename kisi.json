@@ -1,76 +1,76 @@
 {
   "card": "kisi",
-  "updated_at": "2026-12-07T22:34:29.701Z",
+  "updated_at": "2026-12-15T06:11:22.703Z",
   "urls": {
     "https://docs.kisi.io/platform/integrate_kisi/getting_started/generate_api_keys": {
-      "hash": "d4fc2421a1805707a17e4e9c281048ac8abecc4e10281d899755a1150799e0b1",
+      "hash": "c72c20c328010257bfb4b54d7daf1bc70290e888dc23f01b7ea92608e16f53c6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:54.128Z",
+      "checked_at": "2026-12-15T06:02:37.984Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://api.kisi.io/openapi/apps.yaml": {
-      "hash": "e99633ad0ab8ec507dc0fd6dfac772e6a1f8162f804a5ac3830f0d2c8e061a0b",
+      "hash": "077dff74f38c8f3ec1892a3d042aeb688ded319c2d2b66f70d5792b65610cc2b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:54.401Z",
+      "checked_at": "2026-12-15T06:02:38.153Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://docs.kisi.io/marketplace/directories/google_workspace_directory": {
-      "hash": "9b23b29de6ee13282be1afabf4ebd65dd2d6f6386da3ba05cf7af601367392b1",
+      "hash": "6161482b5e61136effe4f2f46790354868925c241742fd2bb11e792e00a71068",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:55.128Z",
+      "checked_at": "2026-12-15T06:02:38.984Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/directories/microsoft_entra_id": {
-      "hash": "58268905b61f47d6ebae0cc408c839d5c06164a68e2e5b1ff1e7ea4512882454",
+      "hash": "405baac39a9efa17add50ff5bba9f323629bb1ed305a67e016a6bf7a6d131786",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:56.129Z",
+      "checked_at": "2026-12-15T06:02:39.984Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/video_security/cisco_meraki": {
-      "hash": "2c754fa434f057b63c8f9965d83506b4c9f19785f16533b8222fc34277759f99",
+      "hash": "391bb77a90bf2333d08aa663662768feb6ba4e0810ff3ca71bcbfa927d611de0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:57.130Z",
+      "checked_at": "2026-12-15T06:02:40.985Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/directories/jumpcloud": {
-      "hash": "00965108976fc2653394d5870c67b9fb5973d4a9cf695bc0a9e5057ae721cb11",
+      "hash": "4b5c7dd05f2039a2cf20404c1276fd73360545407dcd92d3421072305d301773",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:58.129Z",
+      "checked_at": "2026-12-15T06:02:41.985Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/data_analytics/splunk": {
-      "hash": "0d5d3ebc8de37cf2124d274ad452c73b1ccb21776c77a3c898c5525c641329c0",
+      "hash": "6945de74d31a8d9509184ca9c6ee8f2fa2c787732379706c47b206d4e32a5324",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:59.130Z",
+      "checked_at": "2026-12-15T06:02:42.985Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/platform/apis/get_started/setup_kisi_account": {
-      "hash": "2799e7ab5f7f0696ffd1cd9efb1b9e1cc22d521292ef4f6d504f2c9f35dc97e2",
+      "hash": "e0ed4b5a18f3f28d17e3c509ed9a87f2ed446c7651c8d5e5ce312d0da8a8cf53",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:00.129Z",
+      "checked_at": "2026-12-15T06:02:43.986Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

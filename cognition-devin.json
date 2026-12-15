@@ -1,100 +1,100 @@
 {
   "card": "cognition-devin",
-  "updated_at": "2026-12-07T22:34:25.027Z",
+  "updated_at": "2026-12-15T06:11:17.470Z",
   "urls": {
     "https://docs.devin.ai/api-reference/authentication.md": {
-      "hash": "37f4db41ffcdd6f44385309b4d94ba1574a22f109351212635ddc42a03bce8fd",
+      "hash": "48ca4c3f4801b47d80073d85f6a6482d7d86a2d5b149c170081d7f2c835213c4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:36.207Z",
+      "checked_at": "2026-12-15T05:57:19.443Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.devin.ai/api-reference/v3/audit-logs/enterprise-audit-logs.md": {
-      "hash": "55376ef846ee88c690742f5d01ff4d0a6f7fd59e2db1667c64f7bb1640fa3fcc",
+      "hash": "a1b22a0585ffb23d27b40afd8fa1d611ea744f2f31711c811ea468665cd54d6b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:37.206Z",
+      "checked_at": "2026-12-15T05:57:20.448Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.devin.ai/product-guides/oidc.md": {
-      "hash": "5ad697fbf4573f07a6d9da39049935e5f0fe1fc2f72333120464ce99ef2dec5e",
+      "hash": "e4e432d85da69d268937d72ec68e838950c72d72137796c7b5e89d7e56f5cfe4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:38.207Z",
+      "checked_at": "2026-12-15T05:57:21.458Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.devin.ai/integrations/gh.md": {
-      "hash": "ce5f8c9178a1bb5b9cb620ccb1fb41a0c03da6088f2709dbb70994b939e9cf9a",
+      "hash": "36268c2759e413401a0d32191a8ebc77c2f0606ecaddd0f468da4bb9bbfcc469",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:39.208Z",
+      "checked_at": "2026-12-15T05:57:22.458Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.devin.ai/integrations/gitlab.md": {
-      "hash": "e8c12dbc658b6c7abc9760356713a1c431df662211aad6a0e1a87d4e1b84f47c",
+      "hash": "5b0833e92cb08e735c517d155c3c48dbf92af684d2054cf39d75d2e778d94d49",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:40.208Z",
+      "checked_at": "2026-12-15T05:57:23.460Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.devin.ai/integrations/bitbucket.md": {
-      "hash": "e80dbeb3690035ba0e5d14169ab45fe20693fbce106dccb33c916c08d0d76a03",
+      "hash": "382d4e3d7ec8a9f4fb03bbceec24e5410c08b91f3d9a66b7b7ef005a8ec01f1b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:41.209Z",
+      "checked_at": "2026-12-15T05:57:24.461Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.devin.ai/product-guides/secrets.md": {
-      "hash": "ac9e6f89f2e445cef4ccd64dd5eea865f0399811185e596bd1233b5141656812",
+      "hash": "3d9fb0d5bb659adf1e622cf74529fa531ee4a3fa18cca338d37a2ebd1b45dd1c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:42.209Z",
+      "checked_at": "2026-12-15T05:57:25.462Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.devin.ai/api-reference/personal-access-tokens.md": {
-      "hash": "2e321c894d1009b9645a04a292e721501a82f4d1505c21edcc1457e65c4ed236",
+      "hash": "0ad67cb96c0b29c694034897a7e3e0be31b8c58437c2e1f7659f92892cb875b1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:43.209Z",
+      "checked_at": "2026-12-15T05:57:26.462Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.devin.ai/api-reference/v3/service-users/post-enterprise-service-user-api-keys.md": {
-      "hash": "d8d090c883e57dd3a13e6c25ee1ec579b7bfe65c89bee2cf6e5a9739ed75198c",
+      "hash": "95a90acd37af7efb15977d2abe659cd3feed8a66783e44d81f5382445c2a0a07",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:44.209Z",
+      "checked_at": "2026-12-15T05:57:27.483Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.devin.ai/api-reference/v3/service-users/rotate-enterprise-service-user-api-key.md": {
-      "hash": "ce2dd56020c9342847d28e6ce2e45c302b6bfa334079c8103f4539b4b433e393",
+      "hash": "3a7de74e48176678170543976c6fa541c8a99c55bb22fdbe2f40cc31d9c6efee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:45.208Z",
+      "checked_at": "2026-12-15T05:57:28.484Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.devin.ai/api-reference/v3/service-users/get-enterprise-service-user-api-keys.md": {
-      "hash": "49cb10cce3a53f283454521ffd233d6bddb46e97a804f9db18cfc7d385b4abd9",
+      "hash": "3b67635fcbd207e6ab3c2ccd0dda6a876f276e6aa2d7099db73d4deba360661c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:46.209Z",
+      "checked_at": "2026-12-15T05:57:29.485Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

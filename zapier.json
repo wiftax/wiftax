@@ -1,84 +1,84 @@
 {
   "card": "zapier",
-  "updated_at": "2026-12-07T22:34:40.960Z",
+  "updated_at": "2026-12-15T06:11:35.473Z",
   "urls": {
     "https://docs.zapier.com/sdk/deploy.md": {
-      "hash": "3e5240e9ca8f626f45e175123f87553b642a08c9f95deb50772718ab46bd9c51",
+      "hash": "961c00c953c24f768816d8e27bbc00f6d72065ed0fe6b2203df2af234d8d7c2b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:52.368Z",
+      "checked_at": "2026-12-15T06:10:44.693Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.zapier.com/white-label/trigger-inbox/trigger-inbox-quickstart.md": {
-      "hash": "0a4bef27f5ef3a2fc7f396c5dc44eb0f48792fb96ec345f885ba2fd563a3da30",
+      "hash": "0469037d76c7bdf7b6bbe312994ab3f175b0dd67f6fffb778381a563b77f0ebf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:53.368Z",
+      "checked_at": "2026-12-15T06:10:45.694Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.zapier.com/powered-by-zapier/authentication/methods/app-access-token.md": {
-      "hash": "637e4c879ff030145366d37a24d5bd601580b738ab98c91fcdf8fd66ce6ed8a3",
+      "hash": "f48fc1bb91b3f36a3ccb8d313f447f5a6aa0bf4d61b22db63d9aa77236dc6573",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:54.368Z",
+      "checked_at": "2026-12-15T06:10:46.694Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.zapier.com/api-reference/overview.md": {
-      "hash": "b41d9d514ca2fab52d3d8e716061b081f0e84ea0299167cd13e233e2fc421565",
+      "hash": "10f3ea35a11595fd827fbd97518da76c6e52030b88843f82295625efa74d62bc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:55.369Z",
+      "checked_at": "2026-12-15T06:10:47.694Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.zapier.com/mcp/overview/how-connections-work.md": {
-      "hash": "f64ba6e7291276f4fb6c08483ed2cc3af73b29787363d090e5e0cee673325f3b",
+      "hash": "251f8def3949852abc7336ffbdbd44b702362671d2933a9ad7f5b178aa8d9c11",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:56.369Z",
+      "checked_at": "2026-12-15T06:10:48.695Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.zapier.com/white-label/implementation/token-exchange.md": {
-      "hash": "58bee7e6b3ea2287b7d2ac374b6c8194d55521c7c4e881cebc9925f4ea3eaf0d",
+      "hash": "0e449584d18a22c1be54ccefc32dd038ddf613c8f98889b98b5b2597ecbed9f6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:57.369Z",
+      "checked_at": "2026-12-15T06:10:49.696Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.zapier.com/integrations/build/auth.md": {
-      "hash": "8fe21044ffc06c47a6f9fd036e4f8f699c38bf380189ed420d76e2ea23c572a7",
+      "hash": "9d5e327428d9f81efb82f02c79638c9be948d9d6e3e545309f5b8ec109081f8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:58.368Z",
+      "checked_at": "2026-12-15T06:10:50.697Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://help.zapier.com/hc/en-us/articles/8495975749005": {
-      "hash": "8a0abe2ec10e26a7298ad3f5254adc922a4c4d72bc6aa39595d312877ce13561",
+      "hash": "f8b341ea64dfc389d4701e375aeab465377c9ead01a38fac49cea6d1af6a696b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:53.664Z",
+      "checked_at": "2026-12-15T06:10:46.061Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.zapier.com/sdk/reference.md": {
-      "hash": "0cfbe83b755cfe99f643992a2f7acd1b117f9ebfa88ca810696b3933ff8cde62",
+      "hash": "ebdac833edc1a9457cf6d476d8209033ffd68a3b431e7e87525237a015a0f31e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:59.368Z",
+      "checked_at": "2026-12-15T06:10:51.698Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

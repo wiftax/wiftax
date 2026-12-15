@@ -1,12 +1,12 @@
 {
   "card": "hackerone",
-  "updated_at": "2026-12-07T22:34:28.237Z",
+  "updated_at": "2026-12-15T06:11:21.100Z",
   "urls": {
     "https://api.hackerone.com/getting-started/": {
-      "hash": "66c00407cd9aa5a6ab88acf75309b0417ad54f71d054f4f16ba51c622af3b0a9",
+      "hash": "b0c7a1708d82f4f50d4ebb81fa8596733151d1c33dc03e34d0286c95def90a8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:01.871Z",
+      "checked_at": "2026-12-15T06:01:45.890Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "27ae6bee46d4997c0ddd0dcd785d7ef00dbe30b54384a9619ad8d893534b703f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:01.997Z",
+      "checked_at": "2026-12-15T06:01:46.063Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -22,7 +22,7 @@
       "hash": "2231062f62b26388c9fb570f37c0bf5c251c8d2471dd2fb9ad92d2abaff718b5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:03.005Z",
+      "checked_at": "2026-12-15T06:01:47.062Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "ce4b16ba86914541b2fba6264f53b38f21961ea41bc0ffa4447dc3c59a407146",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:04.004Z",
+      "checked_at": "2026-12-15T06:01:48.062Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "e30c1dc27bc60109485ea9c92cc1de5a00a27e41baed0705bcd4f66c9444d519",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:05.062Z",
+      "checked_at": "2026-12-15T06:01:49.062Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "41509213dde986a2335a98969c77730840530d8bbb9cc0e07a41418bf1a72a8d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:06.062Z",
+      "checked_at": "2026-12-15T06:01:50.077Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "b5eccc4b29f6cb30b5e19c378ae317617dd75045bd9d89ffdf3fa6e8216af0ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:07.068Z",
+      "checked_at": "2026-12-15T06:01:51.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

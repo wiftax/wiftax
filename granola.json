@@ -1,92 +1,92 @@
 {
   "card": "granola",
-  "updated_at": "2026-12-07T22:34:28.225Z",
+  "updated_at": "2026-12-15T06:11:21.086Z",
   "urls": {
     "https://docs.granola.ai/introduction.md": {
-      "hash": "654009cfffbd231ac7134f4c8d87615e0ed954c1c4e03da5417980a20ed9dfcc",
+      "hash": "139f85f1430f5ee6b539afef60cd5527c1fc2a16daac6ee8fb118eb07164868e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:56.681Z",
+      "checked_at": "2026-12-15T06:01:40.834Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.granola.ai/help-center/sharing/integrations/granola-api.md": {
-      "hash": "a5cd35879d15533deca47e8e4a27365b58a77b5f3ea51374c0e1b57921a55337",
+      "hash": "8a8fca8d82384cfdd06ee4b0f3c25181df835dbe7e5fbfc13048fb45103c3761",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:57.681Z",
+      "checked_at": "2026-12-15T06:01:41.835Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.granola.ai/audit.md": {
-      "hash": "1b382a6b852daa13783986dfec10f48f94fc594323b980d999c0d51d168852cc",
+      "hash": "8bffbd469e505f0c1a8e553e2db2dd582993f37cd5d317490ebe8b84513f0075",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:58.682Z",
+      "checked_at": "2026-12-15T06:01:42.834Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.granola.ai/help-center/sharing/integrations/mcp.md": {
-      "hash": "e9ae4f7f1cf760928bc309ba6060fd2a77ccbe1abd2708942b8d1e798ac8ec7a",
+      "hash": "3714fdaeeb5d8f41238bd7ffa090f79eb2a02d1eae9f55d20b11c1b2685329df",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:59.683Z",
+      "checked_at": "2026-12-15T06:01:43.835Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.granola.ai/help-center/sharing/integrations/slack.md": {
-      "hash": "982db2a3d87c1576554746c1f46cf8e7bd61b414b358ee534ea3da9f8ef24c14",
+      "hash": "22c3cbe94fec8b85a55143d4418093d5dd4349487b9baf021d7bee1cd0083204",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:00.684Z",
+      "checked_at": "2026-12-15T06:01:44.835Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.granola.ai/help-center/sharing/notion.md": {
-      "hash": "4e0ab488bb17c39c3d66e503ceab685dbfa211f9e700f0ce4381edbbdbbe80fb",
+      "hash": "6ab8a34fb47f75879c38e3d910ce767eb18426862ab2df80632b34d752aaa6cb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:01.684Z",
+      "checked_at": "2026-12-15T06:01:45.835Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.granola.ai/help-center/sharing/integrations/hub-spot.md": {
-      "hash": "328921337e061d8ad7d9188b175eaa4445529437fca4280e1608f658477aebb1",
+      "hash": "979c1ef9dc1130c81f7c9c9c1a2e7a9fded5b4d59ca776f5b7c6be4735c1bfe1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:02.685Z",
+      "checked_at": "2026-12-15T06:01:46.836Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.granola.ai/help-center/sharing/integrations/affinity.md": {
-      "hash": "a5ba540f817192e8aede5f79e14a392557d6e81256367bfd1f89a5514b599904",
+      "hash": "85339373839d6fbd674d9a8c47859437781620a3b5e6a1cb433beb2f61d2bef5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:03.685Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-15T06:01:47.836Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.granola.ai/llms.txt": {
-      "hash": "22d9571e64144b116207e905ff4369e0be2fffa373bd1e40fa7e559f4b9584a5",
+      "hash": "d49649aad75758d9e19e62d8c79ba3015b0550faa434a48a465aef15ad2f87ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:04.685Z",
+      "checked_at": "2026-12-15T06:01:48.837Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.granola.ai/audit-events.md": {
-      "hash": "dc9142d2ce6ca2953420814dd94f7c53602b1ad4dcd9f6815fc84a0f61bf998c",
+      "hash": "a5e406a8448b5e8624403a73ac9b10cd5a99745ad8933efd4f9ea311b21ea6d8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:05.685Z",
+      "checked_at": "2026-12-15T06:01:49.838Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

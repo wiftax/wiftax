@@ -1,60 +1,60 @@
 {
   "card": "metronome",
-  "updated_at": "2026-12-07T22:34:30.181Z",
+  "updated_at": "2026-12-15T06:11:23.192Z",
   "urls": {
     "https://docs.metronome.com/api-reference/authentication.md": {
-      "hash": "4510b3b5926585638c856c3c9b3b257e5293dddf32157a6bfa048fe1ed99fceb",
+      "hash": "587c83f838190befe77d27daa8b5397926d3abf7d4b8d821becb781ea8ef57de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:15.288Z",
+      "checked_at": "2026-12-15T06:02:58.755Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
     "https://docs.metronome.com/integrations/marketplace-integrations/aws.md": {
-      "hash": "6d8b438a410c5045b0bc57232c70593cc7fb12866e3b5c5da362d3008f3e97ae",
+      "hash": "a3278935cd499b339aca2d22ba56c423acaa9fb7224c9b36aabfc9b1266fd09f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:16.308Z",
+      "checked_at": "2026-12-15T06:02:59.754Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.metronome.com/integrations/marketplace-integrations/gcp.md": {
-      "hash": "4fd3a1d4769a884709bf68578d4961b4d1c6ddd3f1a976febde538468c64f96e",
+      "hash": "c996b79071e6b18bff5f87d8641920663b71ecf5d31957a419f4e8114f2d7dab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:17.309Z",
+      "checked_at": "2026-12-15T06:03:00.755Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.metronome.com/integrations/marketplace-integrations/azure.md": {
-      "hash": "1fcb9510cd6bb317bc40ccfdd42e439418bb7af2a49999129feabcd8f8231d8f",
+      "hash": "11d24fb82e8bfbdf2afe8a885353a6d884f709eb12ad65a258bce1e5ca6b4e6d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:18.309Z",
+      "checked_at": "2026-12-15T06:03:01.756Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.metronome.com/integrations/invoice-integrations/stripe.md": {
-      "hash": "fd6eeabfa2a8989ed242b4ffcb945b18aaa6490cb63e1af20b9782cbb4623da5",
+      "hash": "658b35dd5fdbefbfc18eb3b004a51be91be951e79b72c969037182f6ef4068aa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:19.388Z",
+      "checked_at": "2026-12-15T06:03:02.757Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.metronome.com/integrations/invoice-integrations/netsuite.md": {
-      "hash": "1885fa7fb45ac4079047df0084a6ccbdb819c795101c632fa559ec8cd1d2ded3",
+      "hash": "f6a57deebf4c07c412909d45947491764895277437a735f824ee4f1bc0f99928",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:20.421Z",
+      "checked_at": "2026-12-15T06:03:03.771Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "date": "2026-12-07",
-  "started_at": "2026-12-07T22:17:51.536Z",
-  "finished_at": "2026-12-07T22:51:47.184Z",
-  "duration_s": 2036,
+  "date": "2026-12-15",
+  "started_at": "2026-12-15T05:54:36.585Z",
+  "finished_at": "2026-12-15T06:15:13.995Z",
+  "duration_s": 1237,
   "dry_run": false,
   "partial": false,
   "sisyphus": {
@@ -11,12 +11,12 @@
   },
   "model": "claude-opus-5-5",
   "usage": {
-    "calls": 142,
-    "input_tokens": 1483673,
-    "output_tokens": 180368,
-    "cache_read_tokens": 705180,
-    "cache_write_tokens": 20440,
-    "cost_usd": 9.79,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0,
     "unpriced_models": []
   },
   "moved_pages": [
@@ -28,198 +28,185 @@
     {
       "card": "upwind",
       "from": "https://docs.upwind.io/assets/js/e5ce9b41.59127648.js",
-      "to": "https://docs.upwind.io/assets/js/e5ce9b41.bdda2988.js"
+      "to": "https://docs.upwind.io/assets/js/e5ce9b41.007732e9.js"
     },
     {
       "card": "upwind",
       "from": "https://docs.upwind.io/assets/js/3e73ea36.6344a959.js",
-      "to": "https://docs.upwind.io/assets/js/3e73ea36.821d7342.js"
+      "to": "https://docs.upwind.io/assets/js/3e73ea36.c1b82ec2.js"
+    },
+    {
+      "card": "upwind",
+      "from": "https://docs.upwind.io/assets/js/783173e9.fbe447f9.js",
+      "to": "https://docs.upwind.io/assets/js/783173e9.fa447171.js"
     },
     {
       "card": "upwind",
       "from": "https://docs.upwind.io/assets/js/8894b7aa.d9394f14.js",
       "to": "https://docs.upwind.io/assets/js/8894b7aa.c39c66f8.js"
+    },
+    {
+      "card": "vultr-cloud",
+      "from": "https://docs.vultr.com/platform/other/api/other-user/rotate-api-key.md",
+      "to": "https://docs.vultr.com/platform/api/other-user/rotate-api-key"
     }
   ],
   "cards": 175,
-  "urls": 2138,
-  "urls_ok": 2073,
+  "urls": 2140,
+  "urls_ok": 2045,
   "receipts": 3759,
-  "receipts_found": 3590,
+  "receipts_found": 3496,
   "drift": {
-    "cards": 143,
-    "urls": 181
+    "cards": 147,
+    "urls": 209
   },
   "unreachable": {
-    "urls": 65,
+    "urls": 95,
     "hosts": [
+      {
+        "host": "web.archive.org",
+        "urls": 27,
+        "failure": "blocked",
+        "max_streak": 1
+      },
       {
         "host": "docs.cudocompute.com",
         "urls": 15,
         "failure": "blocked",
-        "max_streak": 6
+        "max_streak": 7
       },
       {
         "host": "docs.splunk.com",
         "urls": 11,
-        "failure": "blocked",
-        "max_streak": 6
+        "failure": "server",
+        "max_streak": 7
       },
       {
         "host": "support.lumos.com",
         "urls": 9,
         "failure": "gone",
-        "max_streak": 2
+        "max_streak": 3
       },
       {
         "host": "help.splunk.com",
         "urls": 5,
         "failure": "blocked",
-        "max_streak": 6
+        "max_streak": 7
       },
       {
         "host": "docs.coupa.com",
         "urls": 4,
         "failure": "empty",
-        "max_streak": 3
+        "max_streak": 4
       },
       {
         "host": "support.ironcladapp.com",
         "urls": 4,
         "failure": "gone",
+        "max_streak": 4
+      },
+      {
+        "host": "docs.upwind.io",
+        "urls": 2,
+        "failure": "empty",
         "max_streak": 3
       },
       {
         "host": "www.sentinelone.com",
         "urls": 2,
         "failure": "blocked",
-        "max_streak": 6
+        "max_streak": 7
       },
       {
         "host": "blog.51sec.org",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 6
+        "max_streak": 7
       },
       {
         "host": "chatgpt.com",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 1
+        "max_streak": 2
       },
       {
-        "host": "docs.arcade.dev",
+        "host": "compass.coupa.com",
         "urls": 1,
-        "failure": "gone",
+        "failure": "blocked",
         "max_streak": 1
       },
       {
-        "host": "docs.upwind.io",
+        "host": "docs.blinkops.com",
         "urls": 1,
         "failure": "empty",
-        "max_streak": 2
+        "max_streak": 1
       },
       {
         "host": "graphql-spec.runpod.io",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 6
+        "max_streak": 7
       },
       {
         "host": "raw.githubusercontent.com",
         "urls": 1,
         "failure": "gone",
-        "max_streak": 3
+        "max_streak": 4
       },
       {
         "host": "readme.reco.ai",
         "urls": 1,
         "failure": "empty",
-        "max_streak": 5
-      },
-      {
-        "host": "sfcompute.com",
-        "urls": 1,
-        "failure": "empty",
-        "max_streak": 5
+        "max_streak": 6
       },
       {
         "host": "support.expel.io",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 6
+        "max_streak": 7
       },
       {
         "host": "www.elastic.co",
         "urls": 1,
         "failure": "gone",
-        "max_streak": 2
+        "max_streak": 3
       },
       {
         "host": "www.vultr.com",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 6
+        "max_streak": 7
       }
     ]
   },
-  "assessed": 142,
-  "notices": [
-    {
-      "card": "customer-io",
-      "title": "Notice of Assessment: Customer.io Platform",
-      "url": "https://github.com/wiftax/wiftax/pull/100",
-      "direction": "same"
-    }
-  ],
-  "refresh": {
-    "url": "https://github.com/wiftax/wiftax/pull/101",
-    "cards": [
-      "anecdotes",
-      "anthropic-api",
-      "azure-entra-workload-identity",
-      "coreweave-forge",
-      "coreweave-object-storage",
-      "defakto-mint",
-      "delinea-secret-server",
-      "digitalocean-api",
-      "doppler-secrets",
-      "elastic-cloud-enterprise",
-      "flagsmith",
-      "gong-platform",
-      "modal",
-      "nightfall-dlp",
-      "opal-security",
-      "panther-siem",
-      "paperspace",
-      "sf-compute",
-      "socket-dev",
-      "zapier"
-    ]
-  },
+  "assessed": 144,
+  "notices": [],
+  "refresh": null,
   "issues": [],
   "unreachable_issues": {
     "opened": [
-      "https://github.com/wiftax/wiftax/issues/102",
-      "https://github.com/wiftax/wiftax/issues/103",
-      "https://github.com/wiftax/wiftax/issues/104"
+      "https://github.com/wiftax/wiftax/issues/106"
     ],
     "updated": [
       "https://github.com/wiftax/wiftax/issues/61",
       "https://github.com/wiftax/wiftax/issues/62",
+      "https://github.com/wiftax/wiftax/issues/102",
       "https://github.com/wiftax/wiftax/issues/63",
       "https://github.com/wiftax/wiftax/issues/95",
       "https://github.com/wiftax/wiftax/issues/96",
+      "https://github.com/wiftax/wiftax/issues/103",
       "https://github.com/wiftax/wiftax/issues/66",
       "https://github.com/wiftax/wiftax/issues/67",
       "https://github.com/wiftax/wiftax/issues/68",
       "https://github.com/wiftax/wiftax/issues/97",
       "https://github.com/wiftax/wiftax/issues/85",
-      "https://github.com/wiftax/wiftax/issues/86",
       "https://github.com/wiftax/wiftax/issues/70",
+      "https://github.com/wiftax/wiftax/issues/104",
       "https://github.com/wiftax/wiftax/issues/74"
     ],
-    "closed": []
+    "closed": [
+      "https://github.com/wiftax/wiftax/issues/86"
+    ]
   },
   "outcomes": [
     {
@@ -279,10 +266,10 @@
       "error": false
     },
     {
-      "id": "datadog-api",
-      "drifted": 0,
+      "id": "customer-io",
+      "drifted": 2,
       "unreachable": 0,
-      "action": "no drift",
+      "action": "skipped: a notice for this card is already open",
       "error": false
     },
     {
@@ -290,6 +277,13 @@
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
+      "error": false
+    },
+    {
+      "id": "elastic-cloud-api",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "skipped: same drift already assessed on 2026-12-07 (no change)",
       "error": false
     },
     {
@@ -336,13 +330,6 @@
     },
     {
       "id": "hubspot-platform",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "kibana",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -426,13 +413,6 @@
       "error": false
     },
     {
-      "id": "twilio-api",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "twilio-segment",
       "drifted": 0,
       "unreachable": 0,
@@ -447,1005 +427,1012 @@
       "error": false
     },
     {
-      "id": "workato",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "abnormal-security",
       "drifted": 1,
       "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328a1TqaE7AH2F2Asdx\"}",
+      "error": true
     },
     {
       "id": "aembit-workload-iam",
       "drifted": 1,
       "unreachable": 0,
-      "action": "drift noted, no change proposed: The secret-scanning page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scann",
-      "error": false
-    },
-    {
-      "id": "apple-business-manager",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
-      "error": false
-    },
-    {
-      "id": "arcade-dev",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "aws-iam",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported-patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
-      "error": false
-    },
-    {
-      "id": "axonius",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
-      "error": false
-    },
-    {
-      "id": "baseten",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited in support of the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introdu",
-      "error": false
-    },
-    {
-      "id": "beyondtrust-password-safe",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub secret scanning patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/s",
-      "error": false
-    },
-    {
-      "id": "britive-cloud-pam",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "bynder",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "c1-identity-platform",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://www.c1.ai/docs/developer/c1-api, cited in support of the inbound notes, now serves the Baton SDK API",
-      "error": false
-    },
-    {
-      "id": "chainguard-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "checkpoint-infinity",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns was",
-      "error": false
-    },
-    {
-      "id": "cisco-duo-admin-api",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "cisco-webex",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check changed (https://docs.github.com/en/code-security/secret-scanning/introduct",
-      "error": false
-    },
-    {
-      "id": "clearfeed",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "coreweave-api",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "coreweave-cks",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
-      "error": false
-    },
-    {
-      "id": "coupa-core-platform",
-      "drifted": 1,
-      "unreachable": 4,
-      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
-      "error": false
-    },
-    {
-      "id": "crowdstrike-falcon-api",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "crusoe-cloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "cudo-compute",
-      "drifted": 1,
-      "unreachable": 15,
-      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
-      "error": false
-    },
-    {
-      "id": "cyberark-conjur-cloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited in support of the leak_revocation check changed: https://docs.github.com/en/code-security/secret-scanning",
-      "error": false
-    },
-    {
-      "id": "cyberark-identity-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
-      "error": false
-    },
-    {
-      "id": "cyera-data-security",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduct",
-      "error": false
-    },
-    {
-      "id": "denvr-cloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported-patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
-      "error": false
-    },
-    {
-      "id": "descope-agentic-identity-hub",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported-patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-",
-      "error": false
-    },
-    {
-      "id": "docontrol",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns was",
-      "error": false
-    },
-    {
-      "id": "docusign-esignature",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The supplied text of https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-pat",
-      "error": false
-    },
-    {
-      "id": "drata",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
-      "error": false
-    },
-    {
-      "id": "elastic-cloud-api",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The page cited in support of the inbound grade, https://www.elastic.co/docs/api/doc/cloud.json (checked 2026-12-07), no ",
-      "error": false
-    },
-    {
-      "id": "elevenlabs",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
-      "error": false
-    },
-    {
-      "id": "ema",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check changed at https://docs.github.com/en/code-security/secret-scanning/introdu",
-      "error": false
-    },
-    {
-      "id": "everbridge-suite",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check changed, at https://docs.github.com/en/code-security/secret-scanning",
-      "error": false
-    },
-    {
-      "id": "floqast",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported-patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-",
-      "error": false
-    },
-    {
-      "id": "fluidstack",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "fortinet-fortigate",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
-      "error": false
-    },
-    {
-      "id": "freshworks-freshdesk",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "freshworks-freshservice",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
-      "error": false
-    },
-    {
-      "id": "genesis-cloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "google-cloud-iam",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-se",
-      "error": false
-    },
-    {
-      "id": "google-threat-intelligence",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
-      "error": false
-    },
-    {
-      "id": "granola",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: Two pages changed, but no cited quote was lost and nothing seen alters a grade or check, so the card stands. At https://",
-      "error": false
-    },
-    {
-      "id": "greenhouse-recruiting",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The only drifted page is GitHub's list of supported secret-scanning patterns at https://docs.github.com/en/code-security",
-      "error": false
-    },
-    {
-      "id": "hackerone",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "hot-aisle",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The sentence cited for the inbound grade, \"Please enter in the word 'Token', a space, and then paste in your token.\", no",
-      "error": false
-    },
-    {
-      "id": "hyperbolic",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
-      "error": false
-    },
-    {
-      "id": "infisical-secrets",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check at https://docs.github.com/en/code-security/secret-scanning/introduc",
-      "error": false
-    },
-    {
-      "id": "ironclad-clm",
-      "drifted": 1,
-      "unreachable": 4,
-      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduct",
-      "error": false
-    },
-    {
-      "id": "island-enterprise-browser",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "jumpcloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "kentik-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "keycard-agent-identity",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "kisi",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
-      "error": false
-    },
-    {
-      "id": "knowbe4-ksat",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check changed, and the excerpt supplied for https://docs.github.com/en/code-secur",
-      "error": false
-    },
-    {
-      "id": "kyriba",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
-      "error": false
-    },
-    {
-      "id": "lambda-cloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check changed at https://docs.github.com/en/code-security/secret-scanning/",
-      "error": false
-    },
-    {
-      "id": "lucid-suite",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "lumos-identity-platform",
-      "drifted": 1,
-      "unreachable": 9,
-      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supporte",
-      "error": false
-    },
-    {
-      "id": "material-security",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "metronome",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
-      "error": false
-    },
-    {
-      "id": "monte-carlo",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check changed, but the supplied excerpt is truncated before the provider list, so",
-      "error": false
-    },
-    {
-      "id": "nebius-ai-cloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/s",
-      "error": false
-    },
-    {
-      "id": "nebius-ai-studio",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns cha",
-      "error": false
-    },
-    {
-      "id": "netbox-labs-netbox-cloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check at https://docs.github.com/en/code-security/secret-scanning/introduction/su",
-      "error": false
-    },
-    {
-      "id": "ninjaone-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check at https://docs.github.com/en/code-security/secret-scanning/introduction/su",
-      "error": false
-    },
-    {
-      "id": "nscale-nks",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "nscale",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
-      "error": false
-    },
-    {
-      "id": "nudge-security",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
-      "error": false
-    },
-    {
-      "id": "obsidian-security",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "okta-management-api",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "oracle-netsuite",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
-      "error": false
-    },
-    {
-      "id": "orca-security",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "outreach",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
-      "error": false
-    },
-    {
-      "id": "paloalto-cortex-xsiam",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The Office 365 page at https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-so",
-      "error": false
-    },
-    {
-      "id": "paloalto-prisma-cloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The only drifted page is https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning",
-      "error": false
-    },
-    {
-      "id": "parsec",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "pingone-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited in support of the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introdu",
-      "error": false
-    },
-    {
-      "id": "proofpoint-tap",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "pure-storage-pure1",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "push-security",
-      "drifted": 3,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: No grade or hygiene check moves, and no receipt could be refreshed, so the card is left as it stands. The page at https:",
-      "error": false
-    },
-    {
-      "id": "qualys-cloud-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "rapid7-insight-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "reco-saas-security",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "rewind-backups",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page cited for the leak_revocation check (https://docs.github.com/en/code-",
-      "error": false
-    },
-    {
-      "id": "rippling-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
-      "error": false
-    },
-    {
-      "id": "rubrik-security-cloud",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "runpod",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The cited file https://docs.runpod.io/llms-full.txt changed, but no quote was cited on it, and the supplied excerpt was ",
-      "error": false
-    },
-    {
-      "id": "sailpoint-identity-security-cloud",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the Entra ID client secret, https://documentation.sailpoint.com/connectors/saas/msentraid/help/saas_c",
-      "error": false
-    },
-    {
-      "id": "secoda",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: Both drifted pages carry no cited quote, and the supplied excerpts of https://docs.secoda.co/llms.txt and https://docs.g",
-      "error": false
-    },
-    {
-      "id": "semgrep-appsec-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
-      "error": false
-    },
-    {
-      "id": "sentinelone-singularity",
-      "drifted": 1,
-      "unreachable": 2,
-      "action": "drift noted, no change proposed: The GitHub patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/i",
-      "error": false
-    },
-    {
-      "id": "sf-compute-object-storage",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
-      "error": false
-    },
-    {
-      "id": "snyk-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "splunk-cloud-platform",
-      "drifted": 1,
-      "unreachable": 16,
-      "action": "drift noted, no change proposed: The GitHub secret-scanning page at https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secre",
-      "error": false
-    },
-    {
-      "id": "statsig",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "strongdm",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "sysdig-secure",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "teleport",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The only drifted page, https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-p",
-      "error": false
-    },
-    {
-      "id": "tenable-vulnerability-management",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
-      "error": false
-    },
-    {
-      "id": "tensorwave",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
-      "error": false
-    },
-    {
-      "id": "tines",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "together-ai",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: Both drifted pages carry no cited quote. The visible text of https://docs.together.ai/openapi.yaml still declares only b",
-      "error": false
-    },
-    {
-      "id": "torq",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "trendmicro-vision-one",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub secret-scanning patterns page at https://docs.github.com/en/code-security/secret-scanning/introduction/suppor",
-      "error": false
-    },
-    {
-      "id": "upwind",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "vanta",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page at https://developer.vanta.com/llms.txt, checked 2026-12-07, is now a bare index of documentation links. It no ",
-      "error": false
-    },
-    {
-      "id": "vast-ai",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "veza",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "voltage-park-kubernetes",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub secret scanning patterns page cited for the leak_revocation check (https://docs.github.com/en/code-security/s",
-      "error": false
-    },
-    {
-      "id": "voltage-park",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "vultr-cloud",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check, https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "vultr-object-storage",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The GitHub supported patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
-      "error": false
-    },
-    {
-      "id": "webflow",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "wiz-platform",
-      "drifted": 1,
-      "unreachable": 1,
-      "action": "drift noted, no change proposed: The GitHub page of supported secret scanning patterns (https://docs.github.com/en/code-security/secret-scanning/introduc",
-      "error": false
-    },
-    {
-      "id": "workiva-platform",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported-patterns page (https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secr",
-      "error": false
-    },
-    {
-      "id": "zendesk",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub supported secret-scanning patterns page (https://docs.github.com/en/code-security/secret-scanning/introductio",
-      "error": false
-    },
-    {
-      "id": "zenity-ai-agent-security",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: No change is warranted. The release archive at https://get.zenity.io/releases/v0.1.0/zenityctl_0.1.0_darwin_arm64.tar.gz",
-      "error": false
-    },
-    {
-      "id": "zluri-identity-governance",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The GitHub page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introducti",
-      "error": false
-    },
-    {
-      "id": "zoom-api",
-      "drifted": 1,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: The page cited for the leak_revocation check (https://docs.github.com/en/code-security/secret-scanning/introduction/supp",
-      "error": false
-    },
-    {
-      "id": "zscaler-oneapi",
-      "drifted": 6,
-      "unreachable": 0,
-      "action": "drift noted, no change proposed: Five cited asset URLs on automate.zscaler.com no longer serve the cited bundles. These are ca2fd3e7.fbadb37d.js, 15daa8d",
-      "error": false
-    },
-    {
-      "id": "customer-io",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "opened https://github.com/wiftax/wiftax/pull/100",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328a3hHZ6DMfjNh2Pi3\"}",
+      "error": true
     },
     {
       "id": "anecdotes",
       "drifted": 3,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328a1xjELbj5FJMGd64\"}",
+      "error": true
     },
     {
       "id": "anthropic-api",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328a2i1zS5HDzMA5JN1\"}",
+      "error": true
+    },
+    {
+      "id": "apple-business-manager",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328advH5URFhARqUnHn\"}",
+      "error": true
+    },
+    {
+      "id": "arcade-dev",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328adv72xTC6hgc3zN6\"}",
+      "error": true
+    },
+    {
+      "id": "aws-iam",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ah8ws12cs3GzFHYe\"}",
+      "error": true
+    },
+    {
+      "id": "axonius",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ahdsYHVvHdTz75QV\"}",
+      "error": true
     },
     {
       "id": "azure-entra-workload-identity",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328b6Ci2X4xsLKtt87L\"}",
+      "error": true
+    },
+    {
+      "id": "baseten",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328b6heJYKc3mPx5V86\"}",
+      "error": true
+    },
+    {
+      "id": "beyondtrust-password-safe",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328b9BEJe46BkFC9TSu\"}",
+      "error": true
+    },
+    {
+      "id": "britive-cloud-pam",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328bC9wPjL1uVPRktU5\"}",
+      "error": true
+    },
+    {
+      "id": "bynder",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328bZjP4J7vbXFjBd3D\"}",
+      "error": true
+    },
+    {
+      "id": "c1-identity-platform",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328bZEQjEMZCXhdJFxM\"}",
+      "error": true
+    },
+    {
+      "id": "chainguard-platform",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328bqMSkPho2pV3BWJk\"}",
+      "error": true
+    },
+    {
+      "id": "checkpoint-infinity",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328brLe6tCWWprEXmja\"}",
+      "error": true
+    },
+    {
+      "id": "cisco-duo-admin-api",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328c1mBVABqKddz1YT4\"}",
+      "error": true
+    },
+    {
+      "id": "cisco-webex",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328c1X55csoKjkB65BM\"}",
+      "error": true
+    },
+    {
+      "id": "clearfeed",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328cFQETE6ReTkA64fq\"}",
+      "error": true
+    },
+    {
+      "id": "coreweave-api",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328cHtMYA41ispNoHU1\"}",
+      "error": true
+    },
+    {
+      "id": "coreweave-cks",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328cTYwEtGMArF14JAP\"}",
+      "error": true
     },
     {
       "id": "coreweave-forge",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328cW34w8CLVt28LJRR\"}",
+      "error": true
     },
     {
       "id": "coreweave-object-storage",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ceiCoJ8SrjQ7T2yN\"}",
+      "error": true
+    },
+    {
+      "id": "coupa-core-platform",
+      "drifted": 1,
+      "unreachable": 5,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328cjBT6rRNXQMHyJfB\"}",
+      "error": true
+    },
+    {
+      "id": "crowdstrike-falcon-api",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ctbv8fesnY9s9gnf\"}",
+      "error": true
+    },
+    {
+      "id": "crusoe-cloud",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328cv6EhSyuiZXx5VTd\"}",
+      "error": true
+    },
+    {
+      "id": "cudo-compute",
+      "drifted": 1,
+      "unreachable": 15,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328d51vsJfgheEgbt4f\"}",
+      "error": true
+    },
+    {
+      "id": "cyberark-conjur-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328dAyEh1eYGZgScfFE\"}",
+      "error": true
+    },
+    {
+      "id": "cyberark-identity-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328dLtYiTF1nRzigBNy\"}",
+      "error": true
+    },
+    {
+      "id": "cyera-data-security",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328dLe6ahkY6euhp4zZ\"}",
+      "error": true
+    },
+    {
+      "id": "datadog-api",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328dW4MxBv1Yvt7W7Nt\"}",
+      "error": true
     },
     {
       "id": "defakto-mint",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328dcFxcevxrBntoAzz\"}",
+      "error": true
     },
     {
       "id": "delinea-secret-server",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328dnRd7RnXgNByUmrW\"}",
+      "error": true
+    },
+    {
+      "id": "denvr-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328dng9UtQWcxn397kN\"}",
+      "error": true
+    },
+    {
+      "id": "descope-agentic-identity-hub",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ducz1GPnPitCeVsi\"}",
+      "error": true
     },
     {
       "id": "digitalocean-api",
-      "drifted": 3,
+      "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328e34V8gqPBwAE5sQi\"}",
+      "error": true
+    },
+    {
+      "id": "docontrol",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328eEi77eWYjcxDUahe\"}",
+      "error": true
+    },
+    {
+      "id": "docusign-esignature",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328eDyC7zRsS1NNKgmm\"}",
+      "error": true
     },
     {
       "id": "doppler-secrets",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328eKRmqEE2WS5Pxhj5\"}",
+      "error": true
+    },
+    {
+      "id": "drata",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328eTMpGH25mfh2jfuq\"}",
+      "error": true
     },
     {
       "id": "elastic-cloud-enterprise",
       "drifted": 1,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328epgtVXWWkgJAfhiJ\"}",
+      "error": true
+    },
+    {
+      "id": "elevenlabs",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328esAkiuk36aRTpUCz\"}",
+      "error": true
+    },
+    {
+      "id": "ema",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328erRKuT6gyLo2gQi9\"}",
+      "error": true
+    },
+    {
+      "id": "everbridge-suite",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328eteqor4dbqnN8nxf\"}",
+      "error": true
     },
     {
       "id": "flagsmith",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328fFycXBSVhQeGnLi9\"}",
+      "error": true
+    },
+    {
+      "id": "floqast",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328fHDipmmyjqqzUwpt\"}",
+      "error": true
+    },
+    {
+      "id": "fluidstack",
+      "drifted": 1,
+      "unreachable": 11,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328fHxtAWuPVC5XX779\"}",
+      "error": true
+    },
+    {
+      "id": "fortinet-fortigate",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328fLSgJ8DTjpSmJXnQ\"}",
+      "error": true
+    },
+    {
+      "id": "freshworks-freshdesk",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328fg2uvHZ1X6MJQQaW\"}",
+      "error": true
+    },
+    {
+      "id": "freshworks-freshservice",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328fiWbxNFbnmnRTFzm\"}",
+      "error": true
+    },
+    {
+      "id": "genesis-cloud",
+      "drifted": 1,
+      "unreachable": 4,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328fjWA6GNZ2MrwFa6n\"}",
+      "error": true
     },
     {
       "id": "gong-platform",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328fnyKo6jctihQSw2F\"}",
+      "error": true
+    },
+    {
+      "id": "google-cloud-iam",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328g56WCoxgKCfbTRRa\"}",
+      "error": true
+    },
+    {
+      "id": "google-threat-intelligence",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328g7a6k342vSDFzisD\"}",
+      "error": true
+    },
+    {
+      "id": "granola",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328gCHiBwSpTPJq7fpx\"}",
+      "error": true
+    },
+    {
+      "id": "greenhouse-recruiting",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328gEGPEfSbPHmofjtr\"}",
+      "error": true
+    },
+    {
+      "id": "hackerone",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328gWPPn9WJtAvciUDA\"}",
+      "error": true
+    },
+    {
+      "id": "hot-aisle",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328gcqQmX9vygqLo3eS\"}",
+      "error": true
+    },
+    {
+      "id": "hyperbolic",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328geZrLLPPfz7jrSiD\"}",
+      "error": true
+    },
+    {
+      "id": "infisical-secrets",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ggZ6ifF4gZEyMm7C\"}",
+      "error": true
+    },
+    {
+      "id": "ironclad-clm",
+      "drifted": 1,
+      "unreachable": 4,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328gzQsacDDshbnkAPo\"}",
+      "error": true
+    },
+    {
+      "id": "island-enterprise-browser",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328h38qBaEfcXhGfzJ6\"}",
+      "error": true
+    },
+    {
+      "id": "jumpcloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328h6MuxfacTjLt9tAv\"}",
+      "error": true
+    },
+    {
+      "id": "kentik-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328hB4t8svyAxB44yjM\"}",
+      "error": true
+    },
+    {
+      "id": "keycard-agent-identity",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328hSSnfaWA3tDAwkKn\"}",
+      "error": true
+    },
+    {
+      "id": "kibana",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328hUBdZcMuSJVuRGQQ\"}",
+      "error": true
+    },
+    {
+      "id": "kisi",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328hZ99aJTasXhfeib7\"}",
+      "error": true
+    },
+    {
+      "id": "knowbe4-ksat",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328hbsL8tVkk6cGKzSu\"}",
+      "error": true
+    },
+    {
+      "id": "kyriba",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328hr1Kbiuk49nKUXHd\"}",
+      "error": true
+    },
+    {
+      "id": "lambda-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328htV8Fgo63VBFhKyH\"}",
+      "error": true
+    },
+    {
+      "id": "lucid-suite",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328i1BVmAmnXNeUPWrE\"}",
+      "error": true
+    },
+    {
+      "id": "lumos-identity-platform",
+      "drifted": 1,
+      "unreachable": 9,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328i4u3YCz1uqk6tFaP\"}",
+      "error": true
+    },
+    {
+      "id": "material-security",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328iHYiFFepqbLMCtQR\"}",
+      "error": true
+    },
+    {
+      "id": "metronome",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328iGoYMqtQwn2c1Sr1\"}",
+      "error": true
     },
     {
       "id": "modal",
       "drifted": 4,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328iUxCrhMkhZ3oSu1x\"}",
+      "error": true
+    },
+    {
+      "id": "monte-carlo",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328iXBo8wJprx3XywgQ\"}",
+      "error": true
+    },
+    {
+      "id": "nebius-ai-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328iibFx3LDdFrQY2Lg\"}",
+      "error": true
+    },
+    {
+      "id": "nebius-ai-studio",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ijpufTMoTraB96pN\"}",
+      "error": true
+    },
+    {
+      "id": "netbox-labs-netbox-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328itWPdSifSdpWm1DV\"}",
+      "error": true
     },
     {
       "id": "nightfall-dlp",
-      "drifted": 2,
+      "drifted": 4,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ixEAc7zxMk2nTQTo\"}",
+      "error": true
+    },
+    {
+      "id": "ninjaone-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328j7u27hruUEasQ7QC\"}",
+      "error": true
+    },
+    {
+      "id": "nscale-nks",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328jAseDMpvbbxfVVzd\"}",
+      "error": true
+    },
+    {
+      "id": "nscale",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328jLJSw8p7QPRfBQUv\"}",
+      "error": true
+    },
+    {
+      "id": "nudge-security",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328jP2US83uka13RvdZ\"}",
+      "error": true
+    },
+    {
+      "id": "obsidian-security",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328jZC7DuwqVJL1FoaX\"}",
+      "error": true
+    },
+    {
+      "id": "okta-management-api",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328jagcunyCMekPVT9a\"}",
+      "error": true
     },
     {
       "id": "opal-security",
       "drifted": 3,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328jkr5jXTNCkNfWMV7\"}",
+      "error": true
+    },
+    {
+      "id": "oracle-netsuite",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328jq4tJKSu4Uv9r8w2\"}",
+      "error": true
+    },
+    {
+      "id": "orca-security",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328jxzzbk6AnL2d5HnG\"}",
+      "error": true
+    },
+    {
+      "id": "outreach",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328jzjfwPKqaurFfP1N\"}",
+      "error": true
+    },
+    {
+      "id": "paloalto-cortex-xsiam",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328kBQ55d5ndmVgVBkE\"}",
+      "error": true
+    },
+    {
+      "id": "paloalto-prisma-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328kHbhGcF6m8YyP4fd\"}",
+      "error": true
     },
     {
       "id": "panther-siem",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328kQ3QW8w19GNXXQSY\"}",
+      "error": true
     },
     {
       "id": "paperspace",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328kRnCyCNUULweVgE3\"}",
+      "error": true
+    },
+    {
+      "id": "parsec",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328kdS8yUAZy6Ww3NLL\"}",
+      "error": true
+    },
+    {
+      "id": "pingone-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328kitjMppEx1UoWynM\"}",
+      "error": true
+    },
+    {
+      "id": "proofpoint-tap",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ko78chxhuRTvnCM3\"}",
+      "error": true
+    },
+    {
+      "id": "pure-storage-pure1",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328kqLfC9PcE6cV3yMG\"}",
+      "error": true
+    },
+    {
+      "id": "push-security",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328m4EbUqmoxLpNMew9\"}",
+      "error": true
+    },
+    {
+      "id": "qualys-cloud-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328mCAnBCbk8JqyLMkA\"}",
+      "error": true
+    },
+    {
+      "id": "rapid7-insight-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328mDuYAKd4oeDrUJmb\"}",
+      "error": true
+    },
+    {
+      "id": "reco-saas-security",
+      "drifted": 1,
+      "unreachable": 14,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328mGPBgp8JinCdTxBU\"}",
+      "error": true
+    },
+    {
+      "id": "rewind-backups",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328mWmY7hAYrHbD8Qd6\"}",
+      "error": true
+    },
+    {
+      "id": "rippling-platform",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328mcigzExdLkhakJ27\"}",
+      "error": true
+    },
+    {
+      "id": "rubrik-security-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328mdxFxL8QZZsG79v2\"}",
+      "error": true
+    },
+    {
+      "id": "runpod",
+      "drifted": 2,
+      "unreachable": 1,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328n4kwkeBFGyvALfHr\"}",
+      "error": true
+    },
+    {
+      "id": "sailpoint-identity-security-cloud",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328n6EsyfJTjmCMZ1YX\"}",
+      "error": true
+    },
+    {
+      "id": "secoda",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328n7jSNsmQj3r3htdz\"}",
+      "error": true
+    },
+    {
+      "id": "semgrep-appsec-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328n8yFj83GDYxNa1jj\"}",
+      "error": true
+    },
+    {
+      "id": "sentinelone-singularity",
+      "drifted": 1,
+      "unreachable": 2,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328nVoAbwpqomjo3kwY\"}",
+      "error": true
+    },
+    {
+      "id": "sf-compute-object-storage",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328nY2hq3Xg6dCzwFFe\"}",
+      "error": true
     },
     {
       "id": "sf-compute",
       "drifted": 2,
-      "unreachable": 1,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328nYGzZEETp56BjUHa\"}",
+      "error": true
+    },
+    {
+      "id": "snyk-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328na1k25VhdmzozMsb\"}",
+      "error": true
     },
     {
       "id": "socket-dev",
+      "drifted": 3,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328nvrAddFQCkhTudCX\"}",
+      "error": true
+    },
+    {
+      "id": "splunk-cloud-platform",
+      "drifted": 1,
+      "unreachable": 16,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328nxqDrJcE6RfWbD6d\"}",
+      "error": true
+    },
+    {
+      "id": "statsig",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328nypYgsZ4vj4E2LKy\"}",
+      "error": true
+    },
+    {
+      "id": "strongdm",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328o245mp4732A6pjtE\"}",
+      "error": true
+    },
+    {
+      "id": "sysdig-secure",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328oLuJcQwDBnHV4RgN\"}",
+      "error": true
+    },
+    {
+      "id": "teleport",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328oMtT5ALAcN62zTCt\"}",
+      "error": true
+    },
+    {
+      "id": "tenable-vulnerability-management",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328oRMx91TGTcEQusSs\"}",
+      "error": true
+    },
+    {
+      "id": "tensorwave",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328oU6FCpXRsUiqnrfP\"}",
+      "error": true
+    },
+    {
+      "id": "tines",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328okTcbmL8CcCf47P7\"}",
+      "error": true
+    },
+    {
+      "id": "together-ai",
+      "drifted": 6,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ostjusmkhpjEQeKv\"}",
+      "error": true
+    },
+    {
+      "id": "torq",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ovsaF1enKcAoAwZs\"}",
+      "error": true
+    },
+    {
+      "id": "trendmicro-vision-one",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328ovd75SZ2yZ7g7PFB\"}",
+      "error": true
+    },
+    {
+      "id": "twilio-api",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328pT8MuDoMQQ5x5dtN\"}",
+      "error": true
+    },
+    {
+      "id": "upwind",
+      "drifted": 1,
+      "unreachable": 2,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328pNAkTu4Gi2RUZxmt\"}",
+      "error": true
+    },
+    {
+      "id": "vanta",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328pNf9ErGgVi6hnbd2\"}",
+      "error": true
+    },
+    {
+      "id": "vast-ai",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328pqC7r7eRooVCgABU\"}",
+      "error": true
+    },
+    {
+      "id": "veza",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328pqhCLKb4kZpHQALE\"}",
+      "error": true
+    },
+    {
+      "id": "voltage-park-kubernetes",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328q2rPTA1nnwQUWWNB\"}",
+      "error": true
+    },
+    {
+      "id": "voltage-park",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328q4qDmM94S1ew2asN\"}",
+      "error": true
+    },
+    {
+      "id": "vultr-cloud",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328qJyEt8GnPkFz8ygU\"}",
+      "error": true
+    },
+    {
+      "id": "vultr-object-storage",
+      "drifted": 2,
+      "unreachable": 1,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328qGz19VbHcW1F42zv\"}",
+      "error": true
+    },
+    {
+      "id": "webflow",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328qSuMsbnGnSqmsf58\"}",
+      "error": true
+    },
+    {
+      "id": "wiz-platform",
+      "drifted": 1,
+      "unreachable": 1,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328qWNdYg5fYo1zUKMp\"}",
+      "error": true
+    },
+    {
+      "id": "workato",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328qhY5cHEvPawAp2TT\"}",
+      "error": true
+    },
+    {
+      "id": "workiva-platform",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328qkWMZtdsqEceXTvh\"}",
+      "error": true
     },
     {
       "id": "zapier",
       "drifted": 2,
       "unreachable": 0,
-      "action": "in receipts refresh https://github.com/wiftax/wiftax/pull/101",
-      "error": false
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328qsTEBxWbxMqbcfZ7\"}",
+      "error": true
+    },
+    {
+      "id": "zendesk",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328r2NnRwo5s9wE2a5v\"}",
+      "error": true
+    },
+    {
+      "id": "zenity-ai-agent-security",
+      "drifted": 2,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328xUaJvUcWJurt5dVT\"}",
+      "error": true
+    },
+    {
+      "id": "zluri-identity-governance",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328xZHKoEvdyrPuw1eb\"}",
+      "error": true
+    },
+    {
+      "id": "zoom-api",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328xZXmGhgyCXYgoR6S\"}",
+      "error": true
+    },
+    {
+      "id": "zscaler-oneapi",
+      "drifted": 6,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci328xd1Dpv6YP7fkZ8gx\"}",
+      "error": true
     }
   ],
   "open_prs": [
@@ -1518,6 +1505,16 @@
       "notices": 1,
       "refreshed": 20,
       "cost_usd": 9.79
+    },
+    {
+      "date": "2026-12-15",
+      "cards": 175,
+      "urls": 2140,
+      "drift_cards": 147,
+      "unreachable_urls": 95,
+      "notices": 0,
+      "refreshed": 0,
+      "cost_usd": 0
     }
   ]
 }

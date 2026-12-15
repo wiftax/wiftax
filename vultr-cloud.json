@@ -1,54 +1,54 @@
 {
   "card": "vultr-cloud",
-  "updated_at": "2026-12-07T22:34:40.932Z",
+  "updated_at": "2026-12-15T06:11:35.446Z",
   "urls": {
     "https://www.vultr.com/api/": {
       "hash": null,
       "status": 403,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 6,
-      "checked_at": "2026-12-07T22:33:21.418Z",
+      "fail_streak": 7,
+      "checked_at": "2026-12-15T06:10:14.127Z",
       "quotes_found": 0,
       "quotes_total": 7
     },
     "https://docs.vultr.com/platform/iam/service-user/how-to-create-a-service-user.md": {
-      "hash": "d1f9ada60e3886389f34a6b84a52a1185046d3cf402b5b5e917f17f4ca1a9945",
+      "hash": "2891d11e1ffb3a3654177e185cdbb94f76826749c34bfbc3e19ede660c893733",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:21.587Z",
+      "checked_at": "2026-12-15T06:10:14.192Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.vultr.com/platform/iam/roles/assumed-roles/how-to-assume-a-role.md": {
-      "hash": "e4840410b11c1da5c8459908a34aa881a7acb1873f3c08d4eb824861472cc2ef",
+      "hash": "6998ea9dfb1075ab80fa5831579a3058839a4ce3b011683981bdaa4b249658f3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:22.587Z",
+      "checked_at": "2026-12-15T06:10:15.192Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.vultr.com/platform/iam/product-integrations/container-registry-auth/temporary-credentials.md": {
-      "hash": "721bb0b1ed432dd95ebe80c69e5113064f737c4e4031b2a0a533b08bf027fa36",
+      "hash": "fb7778a9352d03412b8e0dbf587b9ab291649e63db0adedcfdb2fdaa12bf9bfc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:23.586Z",
+      "checked_at": "2026-12-15T06:10:16.191Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vultr.com/platform/iam/product-integrations/container-registry-auth/credential-lifecycle.md": {
-      "hash": "2476d89c217a27303ab0b869cf439943d7b0dc84c73261843bf0786122221850",
+      "hash": "fd794ca0dd365f18fdd966773445f9c433c7b2af64e63e8da283d10fa8b0eb5e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:24.586Z",
+      "checked_at": "2026-12-15T06:10:17.191Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vultr.com/platform/iam/product-integrations/container-registry-auth/vke-and-cicd.md": {
-      "hash": "6735583c6f813c4dcbb1d0c686687ce1e0c7713ff6f29c64b07225bc16917d50",
+      "hash": "7acb46d8365d1282c76ea3b274083c5fa864cb1272cbf0f3bf914654a19f7ed9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:25.586Z",
+      "checked_at": "2026-12-15T06:10:18.192Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -56,39 +56,39 @@
       "hash": "5e3e8b485265653b943eb1d074edfa0269f8bc4e42076f3602d8035e56a89de9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:26.587Z",
+      "checked_at": "2026-12-15T06:10:19.193Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vultr.com/platform/iam/oidc/oidc-issuers/how-to-create-an-oidc-issuer.md": {
-      "hash": "ddb9ca42507c3560e96ce25dfc1f78d0a1bd9effc78d05612648fca6d8c565ce",
+      "hash": "db302cc1ddb1b4bbd6743fe4bc8f6487a92737ec3a18bd3e884d1fd954e7c9d7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:27.587Z",
+      "checked_at": "2026-12-15T06:10:20.194Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.vultr.com/platform/iam/roles/assumed-roles/how-to-assume-a-role-using-aws-sts-compatibility.md": {
-      "hash": "6abb703010a4322dccf659a012e8445ecf9fef9d2c09fb1fc21ab965a7e96f92",
+      "hash": "960339ae549b4a8c01622fd78dd4c14102a1709cbd5c8bc2baedc252f0a813f0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:28.587Z",
+      "checked_at": "2026-12-15T06:10:21.195Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vultr.com/platform/iam/roles/role-trusts/how-to-create-a-role-trust.md": {
-      "hash": "483667c80d6ac97c064f48dcd27672bcde13daa3760b10e5a1a2323b688b13fb",
+      "hash": "7f9aeaee07b4ed55c09c1eee478094be73638e32c13d8f6f7747cff815e95786",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:29.587Z",
+      "checked_at": "2026-12-15T06:10:22.196Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.vultr.com/products/compute/kubernetes/management/connection.md": {
-      "hash": "7ba3b2f4c9f978585beb24ab6e6c36852c1a276ff7890cb2cc5f871b32b66965",
+      "hash": "f3497ed53dc26b654e4635d0b0484d92732d889abb8c0da20f25bdf4384b5a91",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:30.586Z",
+      "checked_at": "2026-12-15T06:10:23.197Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -96,47 +96,50 @@
       "hash": "69c22a1a033b84050ab84454de64043445cfe3177dd9f5898d2bf227557a761e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:31.587Z",
+      "checked_at": "2026-12-15T06:10:24.198Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vultr.com/platform/iam/organizations/manage-user-api-access/how-to-create-an-api-key-for-a-user.md": {
-      "hash": "048249a106bb53b913422f62f397c7fe8ba45830bceb07b3458a35d7e95dc4eb",
+      "hash": "8b69294d4ac350597a9b5f0685ccb7ad82b1d76b39b6a766058dde2f35080c52",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:32.587Z",
+      "checked_at": "2026-12-15T06:10:25.198Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vultr.com/platform/release-notes.md": {
-      "hash": "473244b4e0f7754bc83f97d90d4cb0c15395807927cb6566c5623a9ae6c5b6b4",
+      "hash": "e1a9d43485937e981ad7a34ffc2cf816b6c4afc4c9e3c76669b6252d0b11b435",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:33.588Z",
+      "checked_at": "2026-12-15T06:10:26.199Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vultr.com/platform/other/api/other-user/rotate-api-key.md": {
       "hash": "02801483e43fa5731e7faa81960a7cf1bb531a72ed6dd75d86b9c87864a4fbcd",
-      "status": 200,
-      "ok": true,
-      "checked_at": "2026-12-07T22:33:34.588Z",
-      "quotes_found": 1,
+      "status": 404,
+      "ok": false,
+      "failure": "gone",
+      "fail_streak": 1,
+      "last_ok_at": "2026-12-07T22:33:34.588Z",
+      "checked_at": "2026-12-15T06:10:27.200Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.vultr.com/platform/iam/organizations/manage-user-api-access/how-to-manage-vultr-api-access-control-for-users.md": {
-      "hash": "0c6d72be86836ac0846effe6bb224c4650768773f948348f814b783194f7b942",
+      "hash": "9df8fb4fc8cfa35cd8815d190f8805830a1b9d3ab6c9355866f80fd6010e2e5e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:35.588Z",
+      "checked_at": "2026-12-15T06:10:28.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

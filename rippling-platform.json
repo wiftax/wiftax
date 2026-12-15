@@ -1,20 +1,20 @@
 {
   "card": "rippling-platform",
-  "updated_at": "2026-12-07T22:34:32.372Z",
+  "updated_at": "2026-12-15T06:11:25.587Z",
   "urls": {
     "https://developer.rippling.com/documentation/rest-api/essentials/api-tokens.md": {
       "hash": "db95f32b2841af2bbb79e5c60622fe49d0ba2e6e0cf80799686dc66755732a90",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:40.117Z",
+      "checked_at": "2026-12-15T06:06:27.041Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://developer.rippling.com/llms.txt": {
-      "hash": "3f0eb4573e9438a6cefd3bedf4345134dcc14e9e253222ea02cc4b268ccf2332",
+      "hash": "eba7d0c5e929154b908dddb7adc02d729d582969e93f803a401ddc5f6ac37c00",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:41.117Z",
+      "checked_at": "2026-12-15T06:06:28.041Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,31 +22,31 @@
       "hash": "93515ba2e046c1802823c3d8a71e5ad7ff975e578cb6c10b04516022d6b1d910",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:42.116Z",
+      "checked_at": "2026-12-15T06:06:29.042Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developer.rippling.com/documentation/rippling-platform/mcp-gateway/setup.md": {
-      "hash": "e31a1c00be9fe75fd00ea0d7e5a6b6dceb0cf335b6f644dac131b7b8e83853bb",
+      "hash": "8bcf961b080922c217ad1a8f5ddb345bd6e311df42bf936a458a861dbf8c6414",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:43.117Z",
-      "quotes_found": 2,
+      "checked_at": "2026-12-15T06:06:30.042Z",
+      "quotes_found": 0,
       "quotes_total": 2
     },
     "https://developer.rippling.com/documentation/rippling-platform/developer/custom-settings.md": {
       "hash": "ed3a84a33dedf93e98dd309c2555f3b15743da729ff9ddbc6c92f61bb8d2ef12",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:44.117Z",
+      "checked_at": "2026-12-15T06:06:31.042Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

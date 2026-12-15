@@ -1,44 +1,50 @@
 {
   "card": "genesis-cloud",
-  "updated_at": "2026-12-07T22:34:27.564Z",
+  "updated_at": "2026-12-15T06:11:20.368Z",
   "urls": {
     "https://developers.genesiscloud.com/compute-api/": {
       "hash": "54d7df6e4144dabd928da4f63d610607584745a300cb57d6c5624212fee08577",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:27.602Z",
+      "checked_at": "2026-12-15T06:01:11.759Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://web.archive.org/web/20260211062742/https://support.genesiscloud.com/support/solutions/articles/47001126146-how-to-generate-an-api-token-": {
       "hash": "27c73a520f6189d3ddf0e0bb06c86dcfe68899145977436c0f63e85bd3bbdab4",
-      "status": 200,
-      "ok": true,
-      "checked_at": "2026-12-07T22:24:27.904Z",
-      "quotes_found": 5,
+      "status": 429,
+      "ok": false,
+      "failure": "blocked",
+      "fail_streak": 1,
+      "last_ok_at": "2026-12-07T22:24:27.904Z",
+      "checked_at": "2026-12-15T06:01:17.183Z",
+      "quotes_found": 0,
       "quotes_total": 5
     },
     "https://raw.githubusercontent.com/genesiscloud/terraform-provider-genesiscloud/main/docs/index.md": {
       "hash": "9d94358e715325f7008322e45c8f09e0182ecb4077e46f02b28d5d18d519047b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:28.258Z",
+      "checked_at": "2026-12-15T06:01:12.037Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://web.archive.org/web/20250316115632/https://support.genesiscloud.com/support/solutions/articles/47001255868-object-storage": {
       "hash": "de4ae5d4b1e5c429dab703b4a12caae2ccff73012497a2696c428793551a809d",
-      "status": 200,
-      "ok": true,
-      "checked_at": "2026-12-07T22:24:28.905Z",
-      "quotes_found": 1,
+      "status": 429,
+      "ok": false,
+      "failure": "blocked",
+      "fail_streak": 1,
+      "last_ok_at": "2026-12-07T22:24:28.905Z",
+      "checked_at": "2026-12-15T06:01:18.184Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://developers.genesiscloud.com/inference-service-api/": {
       "hash": "172fe52c6c93609bead537ebfb456665f7f2f1d5446be8ef1cb5ede707def89c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:28.618Z",
+      "checked_at": "2026-12-15T06:01:12.773Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,39 +52,45 @@
       "hash": "09411771871e262447c266b02cec4e6539c54139c0c346e0d0c71ebeb95c4b80",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:29.618Z",
+      "checked_at": "2026-12-15T06:01:13.773Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://web.archive.org/web/20260130173913/https://support.genesiscloud.com/support/solutions/articles/47001260907-uploading-custom-images-using-our-api": {
       "hash": "c6d13b6f4aa4cbd68d2c945e3525b9ecc83970579b1403c4c9bcb8c87ce15b18",
-      "status": 200,
-      "ok": true,
-      "checked_at": "2026-12-07T22:24:29.905Z",
-      "quotes_found": 1,
+      "status": 429,
+      "ok": false,
+      "failure": "blocked",
+      "fail_streak": 1,
+      "last_ok_at": "2026-12-07T22:24:29.905Z",
+      "checked_at": "2026-12-15T06:01:19.184Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/genesiscloud/genesiscloud-go/main/client.gen.go": {
       "hash": "d125ed737532ac6cd5bc65cd7485b4a275c8477b658cd047de11cff33fd18bde",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:29.656Z",
+      "checked_at": "2026-12-15T06:01:13.037Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://web.archive.org/web/20230607230619/https://support.genesiscloud.com/support/solutions/articles/47001243575-overview-of-project-roles-and-permissions": {
       "hash": "710610f49f33e7bde74da42abb56c3d025c19f830dc2ee63b067ac8abbc71111",
-      "status": 200,
-      "ok": true,
-      "checked_at": "2026-12-07T22:24:30.905Z",
-      "quotes_found": 1,
+      "status": 429,
+      "ok": false,
+      "failure": "blocked",
+      "fail_streak": 1,
+      "last_ok_at": "2026-12-07T22:24:30.905Z",
+      "checked_at": "2026-12-15T06:01:20.184Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,28 +1,28 @@
 {
   "card": "clearfeed",
-  "updated_at": "2026-12-07T22:34:24.992Z",
+  "updated_at": "2026-12-15T06:11:17.453Z",
   "urls": {
     "https://docs.clearfeed.ai/api/quick-start/authentication-guide.md": {
       "hash": "73f27720096858bcee4347b78b25fb73823ed2c9aff1c521658d56a476bf9d44",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:28.014Z",
+      "checked_at": "2026-12-15T05:57:10.940Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.clearfeed.ai/clearfeed-help-center/account-setup/developer-settings.md": {
-      "hash": "97ad936e721e673aaab2bd080a49d3d747815247c2d3238578a76229f14e1fe5",
+      "hash": "878244f620ec9c267db8fd777baa9db78ef9ebebdc32f686bbd292adcd3b21ef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:29.014Z",
-      "quotes_found": 6,
+      "checked_at": "2026-12-15T05:57:11.940Z",
+      "quotes_found": 5,
       "quotes_total": 6
     },
     "https://docs.clearfeed.ai/clearfeed-help-center/integrations/github.md": {
       "hash": "d7347ea64e33dc5381bf6c9f3e083ba8cfd0be6b0bc02cd0263255a64c41e905",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:30.014Z",
+      "checked_at": "2026-12-15T05:57:13.443Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "284937cce56a903782fd0475d15b7f03ebf1029f58bf483e87d8c617b9715b21",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:31.014Z",
+      "checked_at": "2026-12-15T05:57:14.442Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "853239384b20ff9da4b6bce3efc76d6e9ee19b85719495023ccb08e986868a0f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:32.014Z",
+      "checked_at": "2026-12-15T05:57:15.465Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "5d09d8ada6a52145f50c9005c429fa45c825d2e78d46c459d7816ab3b23c628f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:33.014Z",
+      "checked_at": "2026-12-15T05:57:16.465Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "5713fb69fb0817a04f9a757bbb215e90125e3c52ce0dce653d216d1e2e0f7e2f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:34.015Z",
+      "checked_at": "2026-12-15T05:57:17.465Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,23 +62,23 @@
       "hash": "d7ecdcd4cad66a0abdbef94fd8679669eb80bf48d730379a899f47cfe24e6759",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:35.016Z",
+      "checked_at": "2026-12-15T05:57:18.465Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.clearfeed.ai/api/llms.txt": {
-      "hash": "b98f0390943430760688a54218705d47bdad17ffbd492820a77536bb32068026",
+      "hash": "ec86b2230ba198a43f0a30d07f2e8895ff4345655bfb0de107a71225a60ef39c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:36.017Z",
+      "checked_at": "2026-12-15T05:57:19.466Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

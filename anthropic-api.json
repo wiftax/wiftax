@@ -1,60 +1,60 @@
 {
   "card": "anthropic-api",
-  "updated_at": "2026-12-07T22:34:24.403Z",
+  "updated_at": "2026-12-15T06:11:16.722Z",
   "urls": {
     "https://platform.claude.com/docs/en/manage-claude/workload-identity-federation": {
       "hash": "5c3dac59165d5e172d8c9b2f1100acbadcd2a6ef689923e3e406fd9c9a5e0712",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:29.546Z",
+      "checked_at": "2026-12-15T05:55:13.561Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://platform.claude.com/docs/en/api/beta/organization/federation/issuers/create": {
-      "hash": "30b5bd83257899666e0627c42b29c38e935537356fbe7d3666b8d783d8c6791a",
+      "hash": "d27e2940e86876de20d25f30fd1d587915aed690bb77776045f7a39af655f943",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:30.545Z",
+      "checked_at": "2026-12-15T05:55:14.561Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://platform.claude.com/docs/en/api/beta/organization/federation/rules/create": {
-      "hash": "aa2752407085bace6900ba04d2bd13947de70c6fefb8f63c81ac4ec62847c7e1",
+      "hash": "657d1d9aa2bbeb6343dda8e6c751fce7e6c0b8ebe3af5fb8afe63a2c00f42fba",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:31.581Z",
+      "checked_at": "2026-12-15T05:55:15.562Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://platform.claude.com/docs/en/manage-claude/wif-reference": {
-      "hash": "d46f9c20a82197009854b48907058b5216f67aee78f98f6ffde32501924657d3",
+      "hash": "7e4da1f8983e5c134bb77942fc0c96eee7ffe2dc9de61f4a1c5645e628655be5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:32.582Z",
+      "checked_at": "2026-12-15T05:55:16.563Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://platform.claude.com/docs/en/manage-claude/authentication": {
-      "hash": "953d77a341eb8d195299c04724f9c9053b4eaa669d88c1fee52b75efd2e0ee70",
+      "hash": "b85b58ea2e854e6bedf8723ab98ccd6abc04572dabe14cc55ed112c313e5993b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:33.583Z",
+      "checked_at": "2026-12-15T05:55:17.564Z",
       "quotes_found": 2,
       "quotes_total": 3
     },
     "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector": {
-      "hash": "2c688e9e26a5a6cb57b4286acd5cc075b5f14a0471907d46ddd2758b8ba2571b",
+      "hash": "96ff9baa7a43d577ce79f9099b735098e8f4b7b0455c95e911ddd8a6cb45504f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:34.584Z",
+      "checked_at": "2026-12-15T05:55:18.565Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://platform.claude.com/docs/en/managed-agents/vaults": {
-      "hash": "7c89667e77608c2ad6f0a61fb995a3de08cf3170beba49f0515432418d231a07",
+      "hash": "306ad14bebd7d8dec66c7764bd196f3e87bd91695d8faf980af34f16d90c6fcd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:35.586Z",
+      "checked_at": "2026-12-15T05:55:19.565Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -62,7 +62,7 @@
       "hash": "8a0e3592e23a8ca253f38d34c303c1fe277c5176444423d7ee4c86e12a8237cc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:36.586Z",
+      "checked_at": "2026-12-15T05:55:20.566Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "7a605ec725c8649e29bbfddf286be52ed6a3cc3bd228f6c798a448e5c953d77c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:37.587Z",
+      "checked_at": "2026-12-15T05:55:21.566Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "3e6183b224f1420eabba6c1a341fe8ba61b4ef4c1cd90c1a495afe075042f67e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:38.588Z",
+      "checked_at": "2026-12-15T05:55:22.567Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,47 +86,47 @@
       "hash": "f560c8d9c8eb12282a5a9e0b1b4e1f0b45958c9e8f0b8811702a8f4662f7aaf8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:39.588Z",
+      "checked_at": "2026-12-15T05:55:23.567Z",
       "quotes_found": 3,
       "quotes_total": 4
     },
     "https://platform.claude.com/docs/en/api/beta/organization/api_keys/list": {
-      "hash": "eadaf85543a9bfbc66e7abadb384bcae2f79da1504117cf673528d5bfb6b3407",
+      "hash": "f0e4bbdb4cead205fb8636cfdb4257103f53767a3bf4fcf3d29a83ab8df21f01",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:40.589Z",
+      "checked_at": "2026-12-15T05:55:24.567Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://platform.claude.com/docs/en/manage-claude/admin-api": {
-      "hash": "c54dd3b7bda20653312be4c52bb4c624b3df85caa5164a28e2353ad1a0e9e991",
+      "hash": "9ec80526193069fd9f6f89e10d0cdba8a0f0e591196a58af707e8d2bb2a99e0b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:41.590Z",
+      "checked_at": "2026-12-15T05:55:25.568Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://platform.claude.com/docs/en/manage-claude/admin-api-keys": {
-      "hash": "9bd6c6bcf2e4a44c1c1a42d988e5ac0fb2f874327c84579dd31e0e25fa2c6a79",
+      "hash": "e64972583480cbc129d398a6614fe8e7c0514831c0d2c1a001c6b8e2f67111f0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:42.591Z",
+      "checked_at": "2026-12-15T05:55:26.569Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://platform.claude.com/docs/en/manage-claude/usage-cost-api": {
-      "hash": "50ee6c26b2d2525f944db8b30f0147243d6a6059d503f75bec0debfb4e6f7ff4",
+      "hash": "cc64d2913d5efe0c7182cf3d06093c4d8eb0b90a13c5ab4ae59a302aa7cd9913",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:43.591Z",
+      "checked_at": "2026-12-15T05:55:27.570Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 2,
       "quotes_total": 2
     }

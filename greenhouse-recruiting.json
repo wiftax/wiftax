@@ -1,12 +1,12 @@
 {
   "card": "greenhouse-recruiting",
-  "updated_at": "2026-12-07T22:34:28.233Z",
+  "updated_at": "2026-12-15T06:11:21.095Z",
   "urls": {
     "https://harvestdocs.greenhouse.io/docs/authentication.md": {
       "hash": "99e4f6f6319ecc4d56489ec04da9694ed0be01d51e918efd18a2662df3323994",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:00.469Z",
+      "checked_at": "2026-12-15T06:01:44.383Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "d745b2324df71c9c027de0089e32c638568e62768836d455d6f92fda917558dc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:00.781Z",
+      "checked_at": "2026-12-15T06:01:44.723Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "22aa44e6371d6874b564247d52e8f533ab57b10b887a78f18478d3d1a756aec1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:00.798Z",
+      "checked_at": "2026-12-15T06:01:44.898Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "b560d166e5617f122f57fdc1a3f13568d4e9214fe38b9e0c014037621f162057",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:01.798Z",
+      "checked_at": "2026-12-15T06:01:45.898Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "1331b0350c1730dc82006f0602445ab1b6bad9bab05e0f420ee5fa3f51a55da3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:02.799Z",
+      "checked_at": "2026-12-15T06:01:46.897Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -46,15 +46,15 @@
       "hash": "3ae6c5205bb3e4b2ec64637b15213ae459b275215cd496054d20c9be38528bc3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:03.799Z",
+      "checked_at": "2026-12-15T06:01:47.898Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

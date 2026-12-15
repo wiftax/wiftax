@@ -1,12 +1,12 @@
 {
   "card": "knowbe4-ksat",
-  "updated_at": "2026-12-07T22:34:30.104Z",
+  "updated_at": "2026-12-15T06:11:23.115Z",
   "urls": {
     "https://developer.knowbe4.com/elvis-swagger.yml": {
       "hash": "fd5b5c83628d5ee08e233014cab59896ad3abf706e08b785d43bd16c112bac95",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:57.345Z",
+      "checked_at": "2026-12-15T06:02:41.232Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "3d96e43e4aedd9244344c35d67a3020989c853aae2e80a777d76c29463e6bbe2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:58.345Z",
+      "checked_at": "2026-12-15T06:02:42.232Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "eaeaebaac204a9f1dfd507dc7bfa8ac794d655acd634ae4276375080ff22ac39",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:57.435Z",
+      "checked_at": "2026-12-15T06:02:41.336Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,15 +30,15 @@
       "hash": "0bd6b12e3e29993b371f8c62e19dc9eacd9fade07bd32bcf906df9e0dde9b680",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:58.435Z",
+      "checked_at": "2026-12-15T06:02:42.337Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://support.knowbe4.com/api/v2/help_center/en-us/articles/360054494394.json": {
-      "hash": "f93e59a87555e4f4695fe52f3c6b5ed7dbb79404b65061d9cf1ad19378c60338",
+      "hash": "5b2e82b521e1fa8b6cfa6e6e529920189b17bea31b9317091a530c80f01285b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:59.434Z",
+      "checked_at": "2026-12-15T06:02:43.337Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "8d9e59c9138d55067c0577e84ff3b7d6f532ebb721cda348d69dd16888e182bd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:00.547Z",
+      "checked_at": "2026-12-15T06:02:44.338Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,7 +54,7 @@
       "hash": "108983e38e07ca6e95762de21e41f741ae294e9877f433bf38c979e618f204a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:01.546Z",
+      "checked_at": "2026-12-15T06:02:45.338Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,23 +62,23 @@
       "hash": "c8e3a979859eb1169177c9a6239631322e9f9ea5b121375798ddb019767e2951",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:02.549Z",
+      "checked_at": "2026-12-15T06:02:46.858Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.knowbe4.com/api/v2/help_center/en-us/articles/10495383627155.json": {
-      "hash": "ca3753d7038f1d9470bf9bd47a907996c020fffc02a7bad19deeade82a43840b",
+      "hash": "41bf08d61c35616f4aa9a2c0cfd449fd292056bae8bee3049d5d849ce23eaf63",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:03.549Z",
+      "checked_at": "2026-12-15T06:02:47.856Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

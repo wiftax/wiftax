@@ -1,60 +1,60 @@
 {
   "card": "coreweave-api",
-  "updated_at": "2026-12-07T22:34:25.032Z",
+  "updated_at": "2026-12-15T06:11:17.476Z",
   "urls": {
     "https://docs.coreweave.com/docs/products/cks/auth-access/managed-auth/api-access": {
-      "hash": "ada54cdf32c172c5f9e8ef9b106433f9f3ec5c4850a98cf2d563b2be2e9cf9e1",
+      "hash": "72c63bb85ab085262008459250d7f89a399da1fe3325b27b1aa594d59499e209",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:41.545Z",
+      "checked_at": "2026-12-15T05:57:24.569Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/products/cks/auth-access/manage-api-access-tokens": {
-      "hash": "41b61c918e2847fd39e41fa5184310d21e88c27ff59ce33ee7aadb40fd6acc6a",
+      "hash": "fceadd9d6a5871cf81fefdab56031b4c52fd9bd95c2dd9807ebc1a147ea63ac1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:42.670Z",
+      "checked_at": "2026-12-15T05:57:25.569Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.coreweave.com/support/cks/articles/what-is-the-difference-between-managed-auth-and-unmanaged-auth.md": {
-      "hash": "8aa585bf6527c1439235f7c94d10c6005e674fb56e3e10e69f835f96bb860e8a",
+      "hash": "0bd927bbba8c9aebabbe8ba4f37a97c1bc55b2b9d0f90880cce43acfae2f32ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:43.670Z",
+      "checked_at": "2026-12-15T05:57:26.569Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/products/cks/reference/cks-api": {
-      "hash": "62b554897f16227d9d39eb2421424ae4f2dd318ac6e7f1d537ca5c966f6cc3ef",
+      "hash": "b95448e21bfd22807a2381f08eb39f2b611123c1ef95800ae54f1b9f250f6227",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:44.669Z",
+      "checked_at": "2026-12-15T05:57:27.568Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.coreweave.com/docs/products/cks/auth-access/managed-auth/kubeconfig": {
-      "hash": "1cf47034242bc81897dfc59da2ad9fe733a15235b43d7714dbf679c58119394a",
+      "hash": "5183985e77dae21b11252e4ce6e4c00223b4e9a6c4eb08ad375e3f830cc52c6e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:45.669Z",
+      "checked_at": "2026-12-15T05:57:28.611Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/support/cks/articles/where-do-i-find-my-api-access-tokens-in-the-cloud-console.md": {
-      "hash": "3de006a4e50652c90e8642a0217c7cb5bd4d1e18b45e12a539aafb71988bde2d",
+      "hash": "32f04dc94efcddfa5e55409781269c4a4a7d62c65f478e849ffd19599424d641",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:46.670Z",
+      "checked_at": "2026-12-15T05:57:29.612Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,28 +1,28 @@
 {
   "card": "abnormal-security",
-  "updated_at": "2026-12-07T22:34:24.305Z",
+  "updated_at": "2026-12-15T06:11:16.607Z",
   "urls": {
     "https://api.swaggerhub.com/apis/abnormal-security/abx/1.6.0": {
       "hash": "3d072f69a323adf697e985125454c6fa37ed452b0de4df404017be5dcd63da46",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:01.789Z",
+      "checked_at": "2026-12-15T05:54:46.613Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://abnormal.ai/platform/whats-new/rest-api-self-service-token-flexibility": {
-      "hash": "a18cbf4c6ef800480183a6890e265aa0cdb58428cfa1280d676f257d0a00e593",
+      "hash": "11c931b3bed9aeb70f812d838cc2845647de65c888400d3c016871a30a60a22e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:02.249Z",
+      "checked_at": "2026-12-15T05:54:46.759Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.expel.io/connect-your-technology/a-c-integrations/abnormal-ai-setup-for-workbench": {
-      "hash": "a04362f91e9dd38d0840880e7a0ad08d17e5079b382b106eb58f074e316fa42b",
+      "hash": "7632296ed41f994311f2b8c9390555b485ff79c3919596832599659a81086c36",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:02.691Z",
+      "checked_at": "2026-12-15T05:54:46.946Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,7 +30,7 @@
       "hash": "f6bd8bd08da30b60f6f98e9db40bd4a52c0067cc6594d2691c632daafb25d505",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:02.922Z",
+      "checked_at": "2026-12-15T05:54:47.301Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "a555aa2ebf5d5611dafa52d7e1b36007e251f44f353fc7256525f9e42d145b14",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:03.264Z",
+      "checked_at": "2026-12-15T05:54:47.760Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "4cc972cffdd59f419ba441fe82c9e74cb7e7fc9924df01fa84147c2819296ff9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:04.264Z",
+      "checked_at": "2026-12-15T05:54:48.759Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "3a22598a4950e8a338d01cb820af4c5ffff734f428d2d77ae0e7336db5ada566",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:05.265Z",
+      "checked_at": "2026-12-15T05:54:49.760Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "45a00c142fdf702b1e42efbc382b3d9771797165b6d9fca1a16c4a6ff95b1271",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:06.266Z",
+      "checked_at": "2026-12-15T05:54:50.760Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,23 +70,23 @@
       "hash": "e94b51e72a4a6677003ec60274a9635cb40149db09c5073dbb48ed6ce08d2cfe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:07.268Z",
+      "checked_at": "2026-12-15T05:54:51.760Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://abnormal.ai/platform/whats-new/portal-enhancements-abnormal-app-store-deployment-overview-and-platform-integration": {
-      "hash": "717ccf4e82301ef1e3d597bc5acec197aabd4772e96dbeb97a30143d75ef0e98",
+      "hash": "296611f7291d21732252963a2feb8da0b7d8ed58c35378659c5733c22369fbab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:08.269Z",
+      "checked_at": "2026-12-15T05:54:52.761Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

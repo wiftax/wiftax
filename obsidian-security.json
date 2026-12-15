@@ -1,20 +1,20 @@
 {
   "card": "obsidian-security",
-  "updated_at": "2026-12-07T22:34:31.677Z",
+  "updated_at": "2026-12-15T06:11:24.832Z",
   "urls": {
     "https://docs.datadoghq.com/integrations/obsidian-security/": {
       "hash": "7b1fe12fdf0bc6f417c424c8914324d5d79fdc7d60fe54c60355f5babb6461de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:13.975Z",
+      "checked_at": "2026-12-15T06:03:56.652Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://docs.axonius.com/docs/obsidian-security": {
-      "hash": "f69809cc1a78d7a5470cb121e0e51180f54ef2d0d5b7d8214a94888defa31b9e",
+      "hash": "f0d29debc4c6c91fddfeff6becca725b0920386daeb8c01d9cd0bda620affb86",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:14.333Z",
+      "checked_at": "2026-12-15T06:03:56.842Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "3cdea609610e690a1b76cf7b756dd4a48c0793f3ce378842dd3f3a12e8cd3a32",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:14.534Z",
+      "checked_at": "2026-12-15T06:03:57.260Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "bbdbf382287a132af0fffbf618ba89493757e9dbec212d7fdec506079ffa5a70",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:15.533Z",
+      "checked_at": "2026-12-15T06:03:58.260Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,31 +38,31 @@
       "hash": "79d545da17818bf6f6f7f566ce084246618d08cdf71687a351a8142886af24c0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:16.534Z",
+      "checked_at": "2026-12-15T06:03:59.260Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://www.obsidiansecurity.com/obsidian-integrations-hub": {
-      "hash": "1e058513d21052e00da1069053f925186d2648e2944a7c85f9de3d0ac7f3182d",
+      "hash": "1c3dbc3051b64afca0d38f2b621ad52cb5df8be96cfa278ededeb1c5dd183ca2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:15.523Z",
+      "checked_at": "2026-12-15T06:03:58.912Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.obsidiansecurity.com/blog/obsidian-expands-connector-coverage": {
-      "hash": "2fac930ab49d8f56406c4a38e320793dabcc89734c9dbcf484d455c4435aaf6b",
+      "hash": "c0fdee087b2751066f117ced188453fc91d8243ad753af17b824eb4993ce597c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:16.523Z",
+      "checked_at": "2026-12-15T06:03:59.913Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

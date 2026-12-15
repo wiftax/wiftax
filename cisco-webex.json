@@ -1,12 +1,12 @@
 {
   "card": "cisco-webex",
-  "updated_at": "2026-12-07T22:34:24.987Z",
+  "updated_at": "2026-12-15T06:11:17.447Z",
   "urls": {
     "https://developer.webex.com/admin/docs/service-apps": {
-      "hash": "5d8a6e293413afa61bf3879966657ecccb27f67935a88e2f2c63b0c81d704238",
+      "hash": "aee299ec3eeda2a25ea438d03a4c6f9e23fc878886b6c9bd3b815ebd2fee5a8b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:27.545Z",
+      "checked_at": "2026-12-15T05:57:09.284Z",
       "quotes_found": 9,
       "quotes_total": 9
     },
@@ -14,7 +14,7 @@
       "hash": "a683087ad42fec7600ea70b229735615b7aed8e79d989246a5cbb10b9036c577",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:28.982Z",
+      "checked_at": "2026-12-15T05:57:10.305Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,15 +22,15 @@
       "hash": "9cac09be5ae889f869df9f2a5c30406d906e407faa928f86db615534f9ebf99d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:29.983Z",
+      "checked_at": "2026-12-15T05:57:11.306Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

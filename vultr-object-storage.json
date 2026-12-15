@@ -1,20 +1,20 @@
 {
   "card": "vultr-object-storage",
-  "updated_at": "2026-12-07T22:34:40.938Z",
+  "updated_at": "2026-12-15T06:11:35.450Z",
   "urls": {
     "https://docs.vultr.com/products/storage/object-storage/management/manage-credentials.md": {
-      "hash": "b18a8678ed0ac1ba487e013d64b3f1280648f6dac32e8d3872731477c12e25ed",
+      "hash": "6988cc943e1ac9d2d467aba5361a06787c5c566ca4da8d7832e21c5e30c9a011",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:36.587Z",
-      "quotes_found": 4,
+      "checked_at": "2026-12-15T06:10:29.200Z",
+      "quotes_found": 2,
       "quotes_total": 4
     },
     "https://docs.vultr.com/products/storage/object-storage/faq.md": {
-      "hash": "528bd88c9bf6e715c96070fef77f675ec6c1c5d9b8133e144dc5111ae6ee406b",
+      "hash": "b26fa7aae0211a58f5a13bcd4444169d332725255456efbe9be11044d27a5773",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:37.589Z",
+      "checked_at": "2026-12-15T06:10:30.201Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -23,16 +23,16 @@
       "status": 403,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 6,
-      "checked_at": "2026-12-07T22:33:21.418Z",
+      "fail_streak": 7,
+      "checked_at": "2026-12-15T06:10:14.127Z",
       "quotes_found": 0,
       "quotes_total": 4
     },
     "https://docs.vultr.com/platform/iam/policies/iam-policy-actions-map/storage-actions.md": {
-      "hash": "61cb683806980c47c5608082ae0e1d15019646d4f0c2f1296e8e793651278e27",
+      "hash": "8c40b070c85e2aecc2d9ce94e73048feb2c0d9b57484d6eea72f720226da83f6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:38.644Z",
+      "checked_at": "2026-12-15T06:10:31.201Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -40,15 +40,15 @@
       "hash": "0b85679f5af2fa5267a230d2f91aeef599404df2b692915505079ecbfb66cf84",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:39.644Z",
+      "checked_at": "2026-12-15T06:10:32.201Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

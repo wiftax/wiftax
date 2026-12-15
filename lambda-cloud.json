@@ -1,12 +1,12 @@
 {
   "card": "lambda-cloud",
-  "updated_at": "2026-12-07T22:34:30.119Z",
+  "updated_at": "2026-12-15T06:11:23.132Z",
   "urls": {
     "https://docs.lambda.ai/api/cloud": {
-      "hash": "3d7aa06dbe9a823e6f6f828a525c9506fb7d40ce69285daa83f91f19d1fa3e1f",
+      "hash": "c26578297de09ba7b5c3736bc4456a3d22975499e0d6e1c0935d52cf6aeb23e0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:00.752Z",
+      "checked_at": "2026-12-15T06:02:44.575Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
@@ -14,7 +14,7 @@
       "hash": "b40353d45512b9497de0f29801fbee13d223544974c4cca4762c3ed08c792ea6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:01.752Z",
+      "checked_at": "2026-12-15T06:02:45.576Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "0055bbe26c4bcf0cefdbfc305a92268ae03bd53b424c45bdab1a2a369c836529",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:02.753Z",
+      "checked_at": "2026-12-15T06:02:46.858Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "004c98c5edb66674d6bf1a22b5add7b614b5a10a54fad1fe54190e375bc7d076",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:03.753Z",
+      "checked_at": "2026-12-15T06:02:47.859Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -38,7 +38,7 @@
       "hash": "acd7f10a3d9e9f3ce37436c0d339183dfe47533a9c3b586dfd5bb73a40cc1913",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:04.753Z",
+      "checked_at": "2026-12-15T06:02:48.858Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "c87fd5894b533ac48e1599fc5e6b557de64ad7a4c1a367d247be9477b72785f1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:05.753Z",
+      "checked_at": "2026-12-15T06:02:49.860Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,7 +54,7 @@
       "hash": "98254dbb3266e5e05d19bc96d9a382877836cafc4c84a10cb3a98b026676c235",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:06.753Z",
+      "checked_at": "2026-12-15T06:02:50.859Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "449f7a2446dd64b33928c5028407a45a460ed8c37923f51ca7690eae14e6b578",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:07.753Z",
+      "checked_at": "2026-12-15T06:02:51.859Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,12 +1,12 @@
 {
   "card": "gitguardian-platform",
-  "updated_at": "2026-12-07T22:34:27.569Z",
+  "updated_at": "2026-12-15T06:11:20.373Z",
   "urls": {
     "https://docs.gitguardian.com/api-docs/authentication": {
-      "hash": "522b00063fc5ddeeff3e381e75376acb32fe08b0781c21221023d4008246d7b7",
+      "hash": "1ac6d82f22c35fde975b938d0fe5bfead7114349afb07298826db8213dfc954c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:29.927Z",
+      "checked_at": "2026-12-15T06:01:13.761Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "75a5d6da9937d8c748586049c1b25a8c5a3c175728c0510cdbbde5259a07e183",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:30.928Z",
+      "checked_at": "2026-12-15T06:01:14.762Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,23 +22,23 @@
       "hash": "a4e26880598b509b37f92c0e93fcbd6fb586e353d55c52cf7105b35202bdb808",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:31.928Z",
+      "checked_at": "2026-12-15T06:01:15.761Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://api.gitguardian.com/v1/openapi.json": {
-      "hash": "c567a83fa12b9d084a39dcdabbf710ab3b6622901da7f51be79a8ef3451d99e3",
+      "hash": "11202d0e747fd3901ebef8c6a5fd6650eb69a71aab16acbb2d905c326c62e2bb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:30.668Z",
+      "checked_at": "2026-12-15T06:01:14.756Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.gitguardian.com/internal-monitoring/integrate-sources/file-storage-integrations/aws-s3": {
-      "hash": "28eccecedfa224c98bf2115534e3726ec50fee0436f6042855fcf9004bc5081f",
+      "hash": "87c95617e1a3ca226d4ba24464d3dd68bae0942816cca735aa28e762d5deb396",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:32.928Z",
+      "checked_at": "2026-12-15T06:01:16.762Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "abc6651e72a8010c7358f5f16d27dfef513d2aab3d386f18d67262d83dc99c68",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:33.927Z",
+      "checked_at": "2026-12-15T06:01:17.762Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "38d7e1825492ea4f8006928665610b0916f125017e1fe5121d934cbfd11457ad",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:34.928Z",
+      "checked_at": "2026-12-15T06:01:18.763Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "357f9aa4fb5e6c3a65eb7a5b2e68ff32746c0a96c918801eeaa4514e6dd5bf2e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:35.929Z",
+      "checked_at": "2026-12-15T06:01:19.764Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "a7b0799b2913bafb464a2940f24a071eb1be377ac4a2d03c59d74a5cb762e51e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:36.930Z",
+      "checked_at": "2026-12-15T06:01:20.765Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,23 +78,23 @@
       "hash": "9e98a59f43d3f5ad0632d0c59161c44a53c4001fde777598294f3a76e7612f15",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:37.931Z",
+      "checked_at": "2026-12-15T06:01:21.765Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.gitguardian.com/internal-monitoring/integrate-sources/messaging-integrations/microsoft-teams": {
-      "hash": "eca9503752321591125192783e2a3a866b15d24232553b7ad34a56588abe86f1",
+      "hash": "308b1bea6b15050e480b90d5191f8f70838000b961f0e788b73d98b2fefa5bec",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:38.931Z",
+      "checked_at": "2026-12-15T06:01:22.765Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.gitguardian.com/internal-monitoring/integrate-sources/messaging-integrations/slack": {
-      "hash": "0ed2ead5abaf1414a5af7d0dc21a06b744fe411952a4f7fb6439c14134c78cec",
+      "hash": "8aa2fc9d8f7d90128d20f494d1712927f1c89832c998776487eef5ad8eb6855b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:39.931Z",
+      "checked_at": "2026-12-15T06:01:23.766Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "1211b573086825c230465a2300236799b64286e46630b0dc6ddf0d84d5230354",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:40.932Z",
+      "checked_at": "2026-12-15T06:01:24.767Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "266d21af5537cf159cdc6ca368b6ecf71e2b35672ac35f3d3148e038595af3a9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:41.932Z",
+      "checked_at": "2026-12-15T06:01:25.768Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,15 +118,15 @@
       "hash": "4ea43d562936adf983511ea2914fd467929c35fac33e4143cc0d94570f0cdec5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:42.932Z",
+      "checked_at": "2026-12-15T06:01:26.768Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.gitguardian.com/internal-monitoring/integrate-sources/container-registries-integrations/docker-hub": {
-      "hash": "b1bf8ff5872ffdfe2f9b7267f5c43f6f72b6bc01721e336bdb6e47cf57d07df6",
+      "hash": "806dc85a952b8d0ffbe9501d91b64052a016e97fbcebef45b5051835ac8d00c2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:43.933Z",
+      "checked_at": "2026-12-15T06:01:27.768Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,23 +134,23 @@
       "hash": "253bb992e8e2004c201b70e585598d120a91050d89889deab46d1f80d737fe2f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:44.934Z",
+      "checked_at": "2026-12-15T06:01:28.769Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.gitguardian.com/platform/enterprise-administration/workspace-settings": {
-      "hash": "abdb1611d1b2fb08ab35b0a19af0de6478e1778105426ec4826cf55aaecbab6f",
+      "hash": "cda66f4481e62c318b551a66392f74ac20a85d3aca1ae21a115fd258325aea16",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:45.935Z",
+      "checked_at": "2026-12-15T06:01:29.770Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

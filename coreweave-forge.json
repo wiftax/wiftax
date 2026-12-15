@@ -1,76 +1,76 @@
 {
   "card": "coreweave-forge",
-  "updated_at": "2026-12-07T22:34:25.041Z",
+  "updated_at": "2026-12-15T06:11:17.484Z",
   "urls": {
     "https://docs.coreweave.com/products/inference/serverless/api-reference.md": {
-      "hash": "346e5b583566fb438a4cd798668f620122a686197273d4bcbf02c04836eb0056",
+      "hash": "84b37e8e41f4e9e125f7d8354161af6ab6df59acf390303efb908cc03dcbe10b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:51.670Z",
+      "checked_at": "2026-12-15T05:57:34.611Z",
       "quotes_found": 1,
       "quotes_total": 3
     },
     "https://docs.coreweave.com/weave/guides/tracking/otel.md": {
-      "hash": "7dfd14bb7c7739d0873600bdb3cf75cfebbc159f3c9bcd5754321af9b712f3f7",
+      "hash": "8ed0173e18253928e3b32a68f89a1506cd1ee8c2b36b617cd137e486e4cb39a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:52.670Z",
+      "checked_at": "2026-12-15T05:57:35.612Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/weave/ref-link-service-api": {
-      "hash": "b8ec04462d259c0bf5233560bb789fec2b931ad0bbcb992ce37e0ebccbec86e2",
+      "hash": "db2be26c1de06177ac980606c73c9d2932ff07d97199671f5c5996326eb220c2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:53.670Z",
+      "checked_at": "2026-12-15T05:57:36.612Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/products/wandb/quickstart.md": {
-      "hash": "cc563f22ef82541da508a8c8d96f5d31b8ee0027e761e0a3b339f245a4742674",
+      "hash": "e7d73816967774ab81730b1d5fc499ca7a1f0ce4345ab14b4279d6cf6ab5baff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:54.669Z",
+      "checked_at": "2026-12-15T05:57:37.612Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/products/wandb/platform/hosting/iam/identity_federation.md": {
-      "hash": "6876a00df50f70906e95980d6205526199ffdc4b13c21376575323603b0c6089",
+      "hash": "cdabad747bb1723c435d4167d729830e7a43662de661221f50cace0ba69f25a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:55.668Z",
+      "checked_at": "2026-12-15T05:57:38.612Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.coreweave.com/platform/hosting/iam/api-keys.md": {
-      "hash": "4cd4121b58ca9e69fa78a31e766152b7a5cecf1ad958ac5e0afee47ae60d9760",
+      "hash": "94868132076084e6bd5a125aa0f3ebeb5310852aeaee8709fbb6bcdc4d51e3af",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:56.668Z",
+      "checked_at": "2026-12-15T05:57:39.613Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.coreweave.com/platform/hosting/iam/service-accounts.md": {
-      "hash": "05fb5ddfe7b826b6a5677328a227f9f6f7a99176d2bebb84331f501745e310d6",
+      "hash": "26efd80a31636653a8532436029eb3698901cb4308fa3195e6ca2d8fb1411c99",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:57.669Z",
+      "checked_at": "2026-12-15T05:57:40.613Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.coreweave.com/platform/app/settings-page/user-settings.md": {
-      "hash": "5bcfc78f9130fbb687a440598b1a7e15e9cd115d802f3c7b040600f3dddcf7c3",
+      "hash": "212a7c89de8ec677e51952252118dadc2b721d4ff00459b3e3dc947f52bb9762",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:58.669Z",
+      "checked_at": "2026-12-15T05:57:41.613Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/reference/secret-security/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:53.852Z",
+      "checked_at": "2026-12-15T05:57:36.763Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

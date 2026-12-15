@@ -1,12 +1,12 @@
 {
   "card": "crowdstrike-falcon-api",
-  "updated_at": "2026-12-07T22:34:25.056Z",
+  "updated_at": "2026-12-15T06:11:17.501Z",
   "urls": {
     "https://developer.crowdstrike.com/llms.txt": {
       "hash": "5ee53058f083b1f9c8f6ee2b3e20bfad3c16c15b096e081c86dcbd90e4a3a3c2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:02.045Z",
+      "checked_at": "2026-12-15T05:57:43.943Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "d9d741216e66b2bdb7b29db8d919a397074363faa7ff2a72bcd6d20cb3261930",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:03.046Z",
+      "checked_at": "2026-12-15T05:57:44.944Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "9a02d531150710543de7c1a78980db4b4b75c7cb244483d489ce1e7ee7851796",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:02.333Z",
+      "checked_at": "2026-12-15T05:57:44.238Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "6d2e6701f8c1a1c1f4a494ec259829ac668575bbe402a7f0ba0b333ba0bed029",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:04.045Z",
+      "checked_at": "2026-12-15T05:57:45.944Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "0d3807eba32fa37d9d704fa72889bf9d66d10b47f21f2632e6398d076c361a63",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:05.046Z",
+      "checked_at": "2026-12-15T05:57:46.943Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,7 +46,7 @@
       "hash": "8d0294a8e4b79cff77bce60c88ceb03e9ead6f8e17531fe8183d81f35939929a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:06.046Z",
+      "checked_at": "2026-12-15T05:57:47.944Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "8ec80fb9c4b40d2bb9e59342bedcf4912f7f4c025bd8f3b739c71494eea46db1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:07.068Z",
+      "checked_at": "2026-12-15T05:57:48.945Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "ef607504cd0dd6aaf8c8613ba7200d7add135f3f37078e60a18b19a38f2542a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:08.068Z",
+      "checked_at": "2026-12-15T05:57:49.945Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,7 +70,7 @@
       "hash": "6ba0ac016fa244d084e5ad0fd8947ae6f356d7a3706a2161f343512d7635b18d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:09.067Z",
+      "checked_at": "2026-12-15T05:57:50.944Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "573541111e7e75f29c48eb525eb81591f21e22a977e0330d22ac2e04703a4aca",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:10.068Z",
+      "checked_at": "2026-12-15T05:57:51.944Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -86,7 +86,7 @@
       "hash": "a046e6c9c24d5284f16cff52808d426201a7995892081de71a564d5894021981",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:11.068Z",
+      "checked_at": "2026-12-15T05:57:52.945Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -94,15 +94,15 @@
       "hash": "5607377a2ee0ded07a7a93ef592791a89cab72b96424705d8763a09336622c7b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:12.068Z",
+      "checked_at": "2026-12-15T05:57:53.946Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

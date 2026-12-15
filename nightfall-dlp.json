@@ -1,36 +1,36 @@
 {
   "card": "nightfall-dlp",
-  "updated_at": "2026-12-07T22:34:31.584Z",
+  "updated_at": "2026-12-15T06:11:24.722Z",
   "urls": {
     "https://help.nightfall.ai/developer-api/introduction/authentication_security": {
-      "hash": "6ef299c2f5ad1ca86d77e399ab61bdea4a37f3fa6c3855a5ba55dc6718c2c970",
+      "hash": "53c2a9d215cda2c80633ea0646fed565eaa18c57ff5c19c1df7b1c25d24bd026",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:58.565Z",
-      "quotes_found": 3,
+      "checked_at": "2026-12-15T06:03:41.695Z",
+      "quotes_found": 0,
       "quotes_total": 3
     },
     "https://help.nightfall.ai/developer-api/key-concepts/setup/api_key": {
-      "hash": "3e72e1772e74d8ebaf00c59ea5453d76334b7badb91e9a5e0f8caad68fff8c18",
+      "hash": "3bb3436b1c4a16ef8b7aa2345e585c3cb907e3e00c21a3c43950220f9ee2db29",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:59.565Z",
-      "quotes_found": 4,
+      "checked_at": "2026-12-15T06:03:42.695Z",
+      "quotes_found": 0,
       "quotes_total": 4
     },
     "https://help.nightfall.ai/data-exfiltration-prevention/exfiltration_endpoint/install-nightfall-ai-agent-for-windows-os/nightfall-windows-agent-deployment-msi": {
       "hash": "9f45b8b2cb18094ab1544a098cc8f001cec15a8ac76d774f83cb6bbdb9884389",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:00.565Z",
+      "checked_at": "2026-12-15T06:03:43.695Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.nightfall.ai/data-exfiltration-prevention/exfiltration_endpoint/policies/advanced_settings/automated_action/session-replay-and-bring-your-own-bucket": {
-      "hash": "331f73cefc4e0de2293735939ca4973c9d2bf99616a5832b8a0506ad0f31e9ba",
+      "hash": "be93fba34b9feeb67df8e092f7921548f17dedc09e796d59e7ea4b74c05d0849",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:01.565Z",
+      "checked_at": "2026-12-15T06:03:44.695Z",
       "quotes_found": 1,
       "quotes_total": 3
     },
@@ -38,7 +38,7 @@
       "hash": "06f91888729c3120427d9d3de064c0b52a21f1c626a2581e026a08dadadd7d17",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:02.566Z",
+      "checked_at": "2026-12-15T06:03:45.695Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -46,23 +46,23 @@
       "hash": "b13042270e0e2bf6de3fa1c65a819e042db52fd627290919d850c594cd884605",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:03.566Z",
+      "checked_at": "2026-12-15T06:03:46.695Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.nightfall.ai/nightfall-for-anthropic-claude/install-nightfall-for-claude-enterprise": {
-      "hash": "316fd64370523a8ec306a35880d1f3537730c2cd26da613f375375857640e0f9",
+      "hash": "620cf7c9b02ed8c7f5e09e04e008a85c5626feb44c31cb04f4e82be730459788",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:04.567Z",
+      "checked_at": "2026-12-15T06:03:47.695Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

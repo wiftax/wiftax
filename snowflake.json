@@ -1,12 +1,12 @@
 {
   "card": "snowflake",
-  "updated_at": "2026-12-07T22:34:40.485Z",
+  "updated_at": "2026-12-15T06:11:34.946Z",
   "urls": {
     "https://docs.snowflake.com/en/user-guide/workload-identity-federation": {
-      "hash": "5e7160a8a0956d3da38328c7e38eb5d96a918bb190c7c7f120f3a255b2a6f842",
+      "hash": "0f155db65f8befc1bd2b3a8314508312c65bd316d29ce27e736a8d0f7946c3b1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:14.580Z",
+      "checked_at": "2026-12-15T06:07:00.807Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "f196d3a701103319286a02fc6c16fd5cd10aed7f6e7f8ede2bc434c345bb8013",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:15.581Z",
+      "checked_at": "2026-12-15T06:07:01.808Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "ccd1cef054649105e8521e3689d7eca53e11ab4f01d29b4a18d0e5d16e81e945",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:16.582Z",
+      "checked_at": "2026-12-15T06:07:02.808Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "182c7e6f821160e87d622757403fcc0ba9487096d6061c33e198f6250e64618d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:17.581Z",
+      "checked_at": "2026-12-15T06:07:03.808Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "f90c977dfc1d5b49f47904d5d84f4417f57fdf8fc06d0b1267312d1ad33fd7b7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:18.582Z",
+      "checked_at": "2026-12-15T06:07:04.809Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -46,7 +46,7 @@
       "hash": "bae9494f03c846885d9e95fd629a6d2037a05ee55a7e373f0da1f3701741d762",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:19.583Z",
+      "checked_at": "2026-12-15T06:07:05.809Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,23 +54,23 @@
       "hash": "ffcca4411a3f56a81a2ae73512838005181250bf0b0ecc7c5201dc5c0c2c63ae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:20.583Z",
+      "checked_at": "2026-12-15T06:07:06.809Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snowflake.com/en/sql-reference/account-usage/login_history": {
-      "hash": "5dda0d447d9ac8cab54c9edf50cd51769911af7bd148a1d070f0b87fdbf47191",
+      "hash": "e95dab864f2fdbdc0a48c722ebab05a26c2577252bc579493f939001d4830175",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:21.583Z",
+      "checked_at": "2026-12-15T06:07:07.809Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

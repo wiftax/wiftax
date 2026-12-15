@@ -1,108 +1,108 @@
 {
   "card": "runpod",
-  "updated_at": "2026-12-07T22:34:32.383Z",
+  "updated_at": "2026-12-15T06:11:25.599Z",
   "urls": {
     "https://docs.runpod.io/api-reference-v2/overview.md": {
-      "hash": "96dbd5418f8f41ddd691eb1afe2275c12d547e7c7220dbea81718dcfbcf6e0da",
+      "hash": "f2abe9bbaf9d2c783079c39bbfda8f21a2ab0363bdbe76146f2d919332972135",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:43.190Z",
-      "quotes_found": 2,
+      "checked_at": "2026-12-15T06:06:30.703Z",
+      "quotes_found": 1,
       "quotes_total": 2
     },
     "https://api.runpod.io/v2/openapi.json": {
-      "hash": "4fb9756ffae9cd4402fc124943386484e3c8f23efd8e556590befb40d6e9185e",
+      "hash": "4c47106db3064b519a412297db17e9abd5081a22ae2becd2c892ff06ec79f318",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:43.218Z",
+      "checked_at": "2026-12-15T06:06:30.786Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.runpod.io/get-started/credentials.md": {
-      "hash": "6cdce840b5482edfb7b8f0a4329c857562aa4e6be7c51661ff73a7aa5a5eb7e3",
+      "hash": "5f9a9bc2afd973601d851e71f55b9e2b522b409a7d17ffcd402e539177074d45",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:44.189Z",
+      "checked_at": "2026-12-15T06:06:31.703Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.runpod.io/runpodctl/reference/runpodctl-config.md": {
-      "hash": "302530e55b1bd4e6c790fa2984e076acf2c49d960e07afc7c7d4dc26b7065ed5",
+      "hash": "e9636dc53fa1015cc20086a17cb3f772f4ad8a23eb95dd84906ff446206dd298",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:45.190Z",
+      "checked_at": "2026-12-15T06:06:32.704Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.runpod.io/flash/cli/login.md": {
-      "hash": "e9767ddfbeb4aed0a58c0b2baf4c1c1bf6f80ab6c96c1750ca507bc014891d1d",
+      "hash": "c000e82a9b5f9452c226201c44e02ddd7651ef686052210fac5ac8409b5c53f8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:46.191Z",
+      "checked_at": "2026-12-15T06:06:33.705Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.runpod.io/serverless/workers/github-integration.md": {
-      "hash": "c46d19fb0e3a935fea760a32ed86055aa07f6c890a01bdcf2f9a948d469e5597",
+      "hash": "c92021188a6b8b554ffb3207d62793fc8a3b2cce4d2a5446bc862b772167bb8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:47.190Z",
+      "checked_at": "2026-12-15T06:06:34.705Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.runpod.io/storage/s3-api.md": {
-      "hash": "96cd63c8f0c5f03a02315d3cbc33226e7dd04edc223ac577361676ab52aacc7a",
+      "hash": "13fae3858dcc3b403bdcd04f7b760e6e00d45ccf4779817e69b0f91a1f6afe90",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:48.190Z",
+      "checked_at": "2026-12-15T06:06:35.705Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.runpod.io/llms-full.txt": {
-      "hash": "bd5bf570b58edbbc64f799ad750c9d8f81b02bedac7f75d03fbee0c6e52e2891",
+      "hash": "20126bbc3b375e6915bce2490d2326fecb398d48e996d9551b2f1ba24f1b54d2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:49.190Z",
+      "checked_at": "2026-12-15T06:06:36.704Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.runpod.io/tutorials/pods/use-private-ecr-images.md": {
-      "hash": "46c317cf60cf2d72bdf254a83de18b84508308a2d50e6438a9c569112bd5cf65",
+      "hash": "90a2392d9b7618df4b81263cc2e17007a74b9c9ff533d04d481a3804e5e83ca0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:50.191Z",
+      "checked_at": "2026-12-15T06:06:37.704Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.runpod.io/api-reference-v2/registries/register-an-ecr-delegation.md": {
-      "hash": "07fbdc95b0784484f1f3ed8aafbe7f945da7963a943526ed4d4384343965d475",
+      "hash": "866e281f40bfab837d5cba47f9286017e9779edfc6c5fa361d5e3da01872c2c1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:51.191Z",
+      "checked_at": "2026-12-15T06:06:38.705Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.runpod.io/pods/storage/cloud-sync.md": {
-      "hash": "541008100026c909fb81c025dfa7a7c69b5d0c4bd4e442db654cae38a9e4a5f6",
+      "hash": "5c601d828931d687e9df05b034e30cc5b03bc25fdd03b50012ecb9bbce02023b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:52.190Z",
+      "checked_at": "2026-12-15T06:06:39.706Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.runpod.io/runpodctl/reference/runpodctl-registry.md": {
-      "hash": "785ba92e27e9743ecfbd3e364a72744630c33acd965321aeb3f2f8dd19d5cbea",
+      "hash": "5f20fe305e402a7d8bf13b20408163492d366e9dbcdf111e19134ba66740367f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:53.191Z",
+      "checked_at": "2026-12-15T06:06:40.706Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.runpod.io/serverless/endpoints/model-caching.md": {
-      "hash": "255159537612331bcaaf953d71ecd658cc37e9b99737ff5b9ee7e66738ddb83d",
+      "hash": "40224662dc9753a17d80c0366aabd0b67c5ec4fdc01daeaa78f21050a2de179c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:54.192Z",
+      "checked_at": "2026-12-15T06:06:41.706Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -111,24 +111,24 @@
       "status": 403,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 6,
-      "checked_at": "2026-12-07T22:29:48.185Z",
+      "fail_streak": 7,
+      "checked_at": "2026-12-15T06:06:34.862Z",
       "quotes_found": 0,
       "quotes_total": 3
     },
     "https://docs.runpod.io/release-notes.md": {
-      "hash": "98c697e001cfbf952def575bc0397759b9190b254840389364c92dbf50dbb787",
+      "hash": "c8a72b81e62e94edea9423ebce95fbab3acbdccd79c76e5edcc076a21664b452",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:29:55.192Z",
+      "checked_at": "2026-12-15T06:06:42.707Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

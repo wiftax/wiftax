@@ -1,12 +1,12 @@
 {
   "card": "chainguard-platform",
-  "updated_at": "2026-12-07T22:34:24.635Z",
+  "updated_at": "2026-12-15T06:11:17.007Z",
   "urls": {
     "https://edu.chainguard.dev/platform/administration/assumable-ids/assumable-ids.md": {
-      "hash": "39862690307d4f12b5cfa23afd9a0dc8c97e53f777b08830538c363fdf98ae9d",
+      "hash": "59ec9451e067a390bea772e0a5507c1dc1ce82d91b2a5c48a6dfaeb2d8292af6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:59.271Z",
+      "checked_at": "2026-12-15T05:56:42.399Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,15 +14,15 @@
       "hash": "1fc8d8b99901ce70421a938ae50621d203d2d88f8fa55e8f8dfb6ed9e8d4ef74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:59.727Z",
+      "checked_at": "2026-12-15T05:56:42.867Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/chainguard/containers/registry/authenticating.md": {
-      "hash": "9538830d1a4818be7fb2a95e32c9b7b4a80fd14d7019141368beca0be23a4c11",
+      "hash": "9819e77db42744ed3fd9c62b73385abfaeb8441b097203d86b77582a8799349d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:00.344Z",
+      "checked_at": "2026-12-15T05:56:43.398Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
@@ -30,7 +30,7 @@
       "hash": "3b41fc329170d3e2a65a5baf1496bd36b11943e0401dc0781db3f331d497fd5f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:01.344Z",
+      "checked_at": "2026-12-15T05:56:44.398Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,23 +38,23 @@
       "hash": "9f5fe322ac348d37be5073481a04eef1b5f231e5e625f3522d978f879ca9e79e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:02.345Z",
+      "checked_at": "2026-12-15T05:56:45.399Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/api-v1.json": {
-      "hash": "0badb9bd283f5e30c84f1015021ee34d85f68b6504439555c0089ffe4d6a4dae",
+      "hash": "d7d99651cf676a89f411e7a4a51e19b6a11d24dc90cceab70c80c7e0869f0dd1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:03.345Z",
-      "quotes_found": 3,
+      "checked_at": "2026-12-15T05:56:46.399Z",
+      "quotes_found": 1,
       "quotes_total": 3
     },
     "https://edu.chainguard.dev/chainguard/containers/registry/pull-through-guides/ecr-pull-through.md": {
-      "hash": "9ee0ad832bbabd99978fbd39cf77213b724474d3be3ec818aafc7a98445c746b",
+      "hash": "eab93c00ece962d5f885ea078ac186bee82d374338581a532f27ac2a5635d1d4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:04.345Z",
+      "checked_at": "2026-12-15T05:56:47.399Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "cc76c307f582bff703286eb1c28227d89f8c7674f6c192900f9163b20a5fab5d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:05.345Z",
+      "checked_at": "2026-12-15T05:56:48.400Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,15 +70,15 @@
       "hash": "3b4ef3b37825eff67eb3f6bff261b39fe14ee5c8cfc6e50558e1dbf78f2dd024",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:06.346Z",
+      "checked_at": "2026-12-15T05:56:49.401Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/chainguard/checks/identity-and-trust.md": {
-      "hash": "b2d66ae23a45ea04000c456dbb768c82cc46bdb0c3b03801438b1ef78477ca20",
+      "hash": "87a75a45b4c787db21c592aaeb1775c543f0fc2d4049225485dda204a0a8b83e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:07.346Z",
+      "checked_at": "2026-12-15T05:56:50.402Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -86,39 +86,39 @@
       "hash": "d97d81341969d271e045adbed507a09ff7edea5aed3943a671588873c0244349",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:08.346Z",
+      "checked_at": "2026-12-15T05:56:51.403Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/platform/chainctl/chainctl-docs/chainctl_iam_account-associations_set_aws.md": {
-      "hash": "0f374323bbf2b19e202c0afea08abf2846304bfe648b63d9d5192108cebbd5dc",
+      "hash": "77531d5930a1fef9e688090874d32d84fef2215f86f5ce5cf9701ce229d0c128",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:09.346Z",
+      "checked_at": "2026-12-15T05:56:52.404Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://edu.chainguard.dev/platform/chainctl/chainctl-docs/chainctl_auth_pull-token_create.md": {
-      "hash": "6ed5bb6c715ff3b31d235062d7f73c0e59c2c7ad0634158a6af3ae9d9b8d1577",
+      "hash": "f08d648247bf420b374e44bd0e3ed4c92de68c1d76f43eba80664067927e0954",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:10.347Z",
-      "quotes_found": 2,
+      "checked_at": "2026-12-15T05:56:53.405Z",
+      "quotes_found": 1,
       "quotes_total": 2
     },
     "https://edu.chainguard.dev/platform/administration/iam-organizations/roles-role-bindings/roles-role-bindings.md": {
-      "hash": "9d7fabbd071147b7d946a5cbe8e9c4b1e44cf96c0c19abccd121698a1786d4ce",
+      "hash": "3b3f82bae4a69e45deca0af80165489c35995165d89c048db95dd66784c1f2a8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:11.348Z",
+      "checked_at": "2026-12-15T05:56:54.405Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

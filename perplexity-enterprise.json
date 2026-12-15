@@ -1,76 +1,76 @@
 {
   "card": "perplexity-enterprise",
-  "updated_at": "2026-12-07T22:34:32.198Z",
+  "updated_at": "2026-12-15T06:11:25.407Z",
   "urls": {
     "https://docs.perplexity.ai/docs/admin/audit-api.md": {
-      "hash": "a4e0818b41786f5252001272815a63a9503c3080daca9b817f7cb7c89a41aff6",
+      "hash": "7ebb6fc7235ef4044d59470c6b5648f532e4fd743d1d0888a3601b61bcb1e3db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:35.796Z",
+      "checked_at": "2026-12-15T06:05:17.236Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.perplexity.ai/docs/admin/api-key-management.md": {
-      "hash": "d00b4f247f2d7b3fbcfa10235b2ac870f54ba8a6d36cce27c04d3e08d64df783",
+      "hash": "c91bafd00f2e9f4ee7fb4eba64aed79f06164587990c97ad9573648cf1e6e901",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:36.797Z",
+      "checked_at": "2026-12-15T06:05:18.236Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.perplexity.ai/docs/admin/computer-analytics-api.md": {
-      "hash": "edb1f9890d6340ded74bd1fe8bc13dbf825dac08f792080134abd4658c1d939d",
+      "hash": "490c88f7f7c4d05ad76b9302971adbd7ad6b7e033d26b33a21eef64aa69cffa2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:37.797Z",
+      "checked_at": "2026-12-15T06:05:19.237Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://www.perplexity.ai/help-center/en/articles/11652747-audit-logs.md": {
-      "hash": "da75e274cf340e1916501dba9dc84b6889b44505579caf72b63bc00a08a6ece3",
+      "hash": "b4f5550b51e245b9d047fcdb99564368e2279613223ef2621a606c833e46e10e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:36.659Z",
+      "checked_at": "2026-12-15T06:05:17.881Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://www.perplexity.ai/help-center/en/articles/2026100201-role-based-access-control-for-connectors.md": {
-      "hash": "ed21f53997cf3e6bee221f52756569805a39eeaa0ef42247edc633efb0b96c1c",
+      "hash": "ee77ce0dca3fa6be101a4907fa4a3af70c7375aa020b5a19bcdafd3f965df6b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:37.659Z",
+      "checked_at": "2026-12-15T06:05:18.880Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.perplexity.ai/help-center/en/articles/14017006-connecting-perplexity-with-snowflake.md": {
-      "hash": "d794e1c830b48a3b4dcd1b59b0e65c21b23afc9d1174ac3e64a5cfecd226e657",
+      "hash": "5f57d235847a7b23f649fa1312d97293e0b1d7ba53a2c28832d614134683e117",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:38.659Z",
+      "checked_at": "2026-12-15T06:05:19.880Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.perplexity.ai/docs/agent-api/tools/connectors.md": {
-      "hash": "5f083fd3ff357535876fc05d6f1bbd4786ba84f797aa4c2878a01b64611fbca1",
+      "hash": "38593c66cf24f2386eabab914407c555ed61dee900c0ec7e49fb7a6306d7c484",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:38.796Z",
+      "checked_at": "2026-12-15T06:05:20.237Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.perplexity.ai/api-reference/revoke-auth-token-post.md": {
-      "hash": "b7bd607c4b9cbf46c2973461c9bea798034044288c332bd523294a1c6a6b2681",
+      "hash": "7e9cd2dfe2d8ab836ae76510d6b46414586b3411e00c639c2b06a4d5db30d092",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:39.797Z",
+      "checked_at": "2026-12-15T06:05:21.239Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

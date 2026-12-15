@@ -1,36 +1,36 @@
 {
   "card": "sf-compute",
-  "updated_at": "2026-12-07T22:34:40.436Z",
+  "updated_at": "2026-12-15T06:11:34.890Z",
   "urls": {
     "https://docs.sfcompute.com/preview/using-the-api.md": {
-      "hash": "a12feb5f71a194430e65df5e8e2e2d938659ee859ebe4aed235e6f2b8fd1b225",
+      "hash": "216f094a33cea65bb339b5d1fd6b88cce50fb92162a04cc56812c192509ef8a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:10.583Z",
+      "checked_at": "2026-12-15T06:06:57.612Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.sfcompute.com/preview/tokens.md": {
-      "hash": "6feec19ce6103d1d3220ba1815724cb3e44e64fe9207986d4a06f5fe9f513b96",
+      "hash": "d2c80da1ef4a648cce689ea2403d859d9fea2875afc4b56e4ae9e8c9689ca7df",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:11.584Z",
+      "checked_at": "2026-12-15T06:06:58.613Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://docs.sfcompute.com/api-reference/account/get-the-authenticated-account-and-logged-in-user.md": {
-      "hash": "887c7814df60ac63ec302025416ebb14d877d0627b23e791f86995939dcdb767",
+      "hash": "a06b61c67a483cb818b721a3602fb621b98a6cece8694808be3be2c530a3f275",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:12.584Z",
+      "checked_at": "2026-12-15T06:06:59.614Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sfcompute.com/preview/quick-start.md": {
-      "hash": "08ba35de388c203e77deb7dd7ed1fa45ba7572e7ef90d737ddd92dc7618b3ae0",
+      "hash": "eb440207319aa8e4532bb18b92193119330550ab09fe01335a6a01667e2b3679",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:13.584Z",
+      "checked_at": "2026-12-15T06:07:00.613Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,74 +38,71 @@
       "hash": "f04e6aadff1aac06b8b50d328047d56039892d81e9415b0c1a583b894b660818",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:12.307Z",
+      "checked_at": "2026-12-15T06:06:59.404Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sfcompute.com/preview/object-storage.md": {
-      "hash": "ccf51768257488fd2a65f17ce8bed20703b9e238d61c88957421e85f69d3d9d3",
+      "hash": "666c4c37c37000f5e4d395b0f0f6fd283e9c2fb45981b79f001efd7009aeb496",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:09.583Z",
+      "checked_at": "2026-12-15T06:06:56.612Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sfcompute.com/preview/images.md": {
-      "hash": "35a1e5852c1d4c402ec01dfef906ecff24f650cb1c521b78af0454c86fc6da7e",
+      "hash": "2a323f7d7dfc5184b5b3aba3473aece5f237ed77cc06eff8d3fb127d6a84f6b5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:14.584Z",
+      "checked_at": "2026-12-15T06:07:01.614Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sfcompute.com/llms.txt": {
-      "hash": "5a53ce7976035badc43512f661b42f3fd494966cea1aead9d83931cd27ef03b5",
+      "hash": "02758694fb1d89dcb09ec2a76d05c65a8a50aa9631972f96e33b84fcacd3e9ed",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:15.585Z",
+      "checked_at": "2026-12-15T06:07:02.615Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://sfcompute.com/changelog": {
-      "hash": "f10d72ee5cb2c79382c1f8c09e70ac6e22e92bf2e7439683d81a2b78ed74c657",
+      "hash": "e3a923babcaa90c3c29cd2e4be4786e2c2f5442656711ab10e61079b8fb6f998",
       "status": 200,
-      "ok": false,
-      "failure": "empty",
-      "fail_streak": 5,
-      "last_ok_at": "2026-11-15T01:01:32.999Z",
-      "checked_at": "2026-12-07T22:30:12.006Z",
-      "quotes_found": 0,
+      "ok": true,
+      "checked_at": "2026-12-15T06:06:58.710Z",
+      "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/sfcompute/cli/main/src/lib/tokens.ts": {
       "hash": "799b5911f697dd3c9515208f0b59e092c316edb18a1354c93b22906ff4558b01",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:13.307Z",
+      "checked_at": "2026-12-15T06:07:00.405Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.sfcompute.com/preview/roles.md": {
-      "hash": "90a45269690d882b5b64e2e51642c993c9f158de5032a99269a4419cd3b502df",
+      "hash": "047ed78a825a575d0e9be9b0e0a9b532ff2cf8cdf8f9f7d98e3b9aa4ceb9a3fe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:16.585Z",
+      "checked_at": "2026-12-15T06:07:03.615Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.sfcompute.com/preview/grants.md": {
-      "hash": "f7736d6f9e538de1dac177d80cdb4560f08bf6c9e190ce0589e7db27471f2cf4",
+      "hash": "422bb1e9a0ea803ac3a22dcf1e83ebc8ff526414d005fae97c252baf395be5d7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:30:17.585Z",
+      "checked_at": "2026-12-15T06:07:04.616Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

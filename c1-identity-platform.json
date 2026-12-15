@@ -1,12 +1,12 @@
 {
   "card": "c1-identity-platform",
-  "updated_at": "2026-12-07T22:34:24.615Z",
+  "updated_at": "2026-12-15T06:11:16.980Z",
   "urls": {
     "https://www.c1.ai/docs/product/admin/service-principals/workload-federation": {
       "hash": "4a1e7aa434ffb298a612eaf4dbef190913fba4693d037c7647a1c83ecfc0f2d6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:49.079Z",
+      "checked_at": "2026-12-15T05:56:32.110Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,15 +14,15 @@
       "hash": "5e44d61baaac1da1cb930cad55006bcd74b84f0c77e1b6263ab817563ffdad68",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:50.078Z",
+      "checked_at": "2026-12-15T05:56:33.111Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/api-reference/workload-federation/create-provider": {
-      "hash": "417438cd75cde633b437afa5fc907f3b45e793640c46070461c5514e691ad4f1",
+      "hash": "bd5cf1a3975bf76b986843d465c1bdba6ff0ba304e8bf4eaf3ad5d69c54de0db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:51.079Z",
+      "checked_at": "2026-12-15T05:56:34.112Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,15 +30,15 @@
       "hash": "ff8bc7738c9f3a4e4a4169870b96941f25c51257b57cb204f7a359bffe77fc71",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:52.079Z",
+      "checked_at": "2026-12-15T05:56:35.113Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://www.c1.ai/docs/developer/api": {
-      "hash": "dea1213da2b9a4318515c904d3e5d3322c0ef39bb257bb5911cae69dc85f6fff",
+      "hash": "319ea50d1e1a35349fc41b90d0107e69665541060c03644c2db09ec2a6b2708e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:53.079Z",
+      "checked_at": "2026-12-15T05:56:36.113Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -46,95 +46,95 @@
       "hash": "5080d334e79dcfa26e1b0d43413220e58a38fc2c35a6c039a018dc8e723f5e92",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:54.080Z",
+      "checked_at": "2026-12-15T05:56:37.113Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/baton/aws": {
-      "hash": "03d6feadcd7dc4536eb23758d3b31fcc0a6382e70d7fe369a435b9836c0d8412",
+      "hash": "a616df60ad86d8776c518ec5fdcc20eeacb03ef4e0fa6fd4df4c9013553fe2d1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:55.080Z",
+      "checked_at": "2026-12-15T05:56:38.114Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://www.c1.ai/docs/baton/microsoft-entra": {
-      "hash": "65c84722c46e1f34778e57f60f75c14812770b8865aa1584c629d2af5882a7aa",
+      "hash": "7061ff6c8116fc00fa240885e9323b79ccc2483c7fe20370cfea1d20fdf605fb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:56.080Z",
+      "checked_at": "2026-12-15T05:56:39.114Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/baton/salesforce": {
-      "hash": "2ba9f8b8c27a3759dd22328b4a79a7de71f02ac0629dee3ec8e392f3660fc041",
+      "hash": "0b4eb38923b453e17653b0850490a929630d51e03c54f0170b46428d1603ee42",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:57.081Z",
+      "checked_at": "2026-12-15T05:56:40.115Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/baton/google-workspace": {
-      "hash": "bbd3733c66483917aa2ee867dd3d9fa4ef3b10d85adf67f73b767b55a429c06b",
+      "hash": "07d7133730412706b37d78bf8d6c24bf04734de2a44b4b7346cfe840ea9d2c73",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:58.081Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-15T05:56:41.116Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/baton/google-cloud-platform": {
-      "hash": "6221394a35cea1765faca0d8c2a6a12cdac173c89625a1cc926c205adf228eee",
+      "hash": "3331d65be48ed2aa608049177868e4aae21dfbd4f426f71fc27d335fae67433e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:59.082Z",
+      "checked_at": "2026-12-15T05:56:42.116Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/baton/okta": {
-      "hash": "0c7e3ae60248759953e16c1dc877257aab8b19c4cda8445c217cbf952ac25268",
+      "hash": "144124b9084eae23f7452906e37b8e1f28457cc52584b991ce19c80059a69140",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:00.082Z",
+      "checked_at": "2026-12-15T05:56:43.117Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/baton/github": {
-      "hash": "51aae66fbe8c46d028fc35710e3c54b2dbc4b21c5c008c3c89569e5a35dccfdc",
+      "hash": "607f063475c36f5bb8ae0ab93188fc8571d5b693e6ad8ebe4ddf0f13239a8c0a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:01.082Z",
+      "checked_at": "2026-12-15T05:56:44.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/baton/slack": {
-      "hash": "e1d380e589da3b5220299c90f3d32b61a5e502f3cc2191e1e481379e2f7561c2",
+      "hash": "44503327a4eb549e685ecc495d50bc8f752a893f614e79206b54d96b73d0168b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:02.083Z",
+      "checked_at": "2026-12-15T05:56:45.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/baton/azure": {
-      "hash": "3fed40284f9797a96349ea65886510ca1da01763ec17da4dfd40b05b444f83b5",
+      "hash": "dc8656996988b16aaf01b02565398f1b17fac9fd16c862d762c40a839bb617aa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:03.083Z",
+      "checked_at": "2026-12-15T05:56:46.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.c1.ai/docs/api-reference/service-principal/create-credential": {
-      "hash": "ebd74935b25783160601167c830c63e5b937d0d05f1f5e728e306fbcfc3de7ab",
+      "hash": "a3da9a7b1734d266389a3d13d4b88baef03f86eb4efa562a9bbcba0db38be612",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:04.084Z",
+      "checked_at": "2026-12-15T05:56:47.119Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://www.c1.ai/docs/api-reference/service-principal/revoke-credential": {
-      "hash": "41aa4d9a5e69fde73d12c5814b35f4897d6041b5f4366d33fbf23ad5b3b9f00e",
+      "hash": "bb8bf1b48d626ece7f4386873dd2d5942770a3a83cd4b99130420717ee194aa9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:05.084Z",
+      "checked_at": "2026-12-15T05:56:48.120Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,15 +142,15 @@
       "hash": "ed06ede260a5165d112a6f697a246505c682acfdaf7bf057714897c676e38f05",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:06.085Z",
+      "checked_at": "2026-12-15T05:56:49.120Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,12 +1,12 @@
 {
   "card": "nscale-nks",
-  "updated_at": "2026-12-07T22:34:31.621Z",
+  "updated_at": "2026-12-15T06:11:24.771Z",
   "urls": {
     "https://docs.nscale.com/docs/platform-services/managed-kubernetes.md": {
-      "hash": "58ff22b215b4ddf6282403e33c3634baf77b9e31cf539ea55f498ed470794aab",
+      "hash": "be4a2738ee69d16ac83e396813bbddea7dfb3f9add83ece836dcce5842b8b0bf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:05.011Z",
+      "checked_at": "2026-12-15T06:03:48.093Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
@@ -14,15 +14,15 @@
       "hash": "231ff84accd780d78a94d46a0181c502ab7f139063adce20b832f58de678a8a7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:05.330Z",
+      "checked_at": "2026-12-15T06:03:48.351Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.nscale.com/docs/cli/kubernetes.md": {
-      "hash": "879d4cdbd1cceacf3dfec15c036403a45a9d97abf6d188d34ca75bd26cc8bccb",
+      "hash": "a90566e5bfc7385e0c5466dbc45f4f0799e6c0bb1a789f8e9e6c8725217a3575",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:06.011Z",
+      "checked_at": "2026-12-15T06:03:49.093Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "d9070a227ab4d6ae269562c47cb662c8c13ff609d53ee5783e6974c09598ce07",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:06.331Z",
+      "checked_at": "2026-12-15T06:03:49.539Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,31 +38,31 @@
       "hash": "b6b4cfea0a5757a8d72fb9a6e654e344982cffc8c1a8a8faa0205bbe4ef5420c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:07.331Z",
+      "checked_at": "2026-12-15T06:03:50.538Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nscale.com/api-reference/service-accounts/rotate-service-account-token.md": {
-      "hash": "e485084c5e8db1d2bda8caf23435f3a18ddf937ef2ceb11a08ad04a61487db40",
+      "hash": "0328dd90510a2aad3dc1445974f4b390a1f6f634ada6e872d34358b31e078b47",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:07.011Z",
+      "checked_at": "2026-12-15T06:03:50.093Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.nscale.com/docs/manage/roles-and-groups.md": {
-      "hash": "667ea2f9fa8bc9ff790360ab0ef463b4c6a3496e05be8095f85840ab1ee70ce6",
+      "hash": "a77cd5f753dd2df05d196ce3286b9a36379d6bcef8c48a4c86f2fa8fe488b61f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:08.010Z",
+      "checked_at": "2026-12-15T06:03:51.093Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

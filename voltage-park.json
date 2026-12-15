@@ -1,20 +1,20 @@
 {
   "card": "voltage-park",
-  "updated_at": "2026-12-07T22:34:40.926Z",
+  "updated_at": "2026-12-15T06:11:35.438Z",
   "urls": {
     "https://support.voltagepark.com/article/api": {
       "hash": "a03d61613a3e7097842b6ba6884fbb94db10b11b87441161874ec55210cf256f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:20.871Z",
+      "checked_at": "2026-12-15T06:10:13.606Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
     "https://cloud-api.voltagepark.com/api/v1/openapi.json": {
-      "hash": "fcf27291c6d69c6ad3a1ee2976ddaf9a41f726bbc21dc6dc6a97cd1939106683",
+      "hash": "e36c440a251b0c291d39cc052305dcd17cb0a25527c55ccb437be6019f30ee7d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:18.540Z",
+      "checked_at": "2026-12-15T06:10:10.717Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "98ab3115d7d821af9e2681f0a8a855f4879d72ea267b403688d990950b0f4ec3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:21.871Z",
+      "checked_at": "2026-12-15T06:10:14.605Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "f98a6642096843188827beb1875a23a03cc4281b7093bc7c34ab9192aedc4bf2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:22.872Z",
+      "checked_at": "2026-12-15T06:10:15.606Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,15 +38,15 @@
       "hash": "184040011af0d4bd95d61f38b460255892fd2e92e4a8af2e4d73d3cfd8ccb575",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:23.872Z",
+      "checked_at": "2026-12-15T06:10:16.607Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

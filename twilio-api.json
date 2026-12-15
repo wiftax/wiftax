@@ -1,12 +1,12 @@
 {
   "card": "twilio-api",
-  "updated_at": "2026-12-07T22:34:40.810Z",
+  "updated_at": "2026-12-15T06:11:35.315Z",
   "urls": {
     "https://www.twilio.com/en-us/changelog/oauth-public-beta": {
       "hash": "f3a9279a91c3321f2a8fce8ba7ae0aef0c2b472d0ae8628c2fbe704d4c91e1d8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:26.763Z",
+      "checked_at": "2026-12-15T06:09:20.200Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "53df7811aa51e81ea55a1aa2d566d01d971dbedf72d0bfeddebc62b0f0ad81de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:27.762Z",
+      "checked_at": "2026-12-15T06:09:21.201Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "94c57d5f013e55790161b284c1463abf3ff477226b4440e389cbef6b9e5714d4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:28.772Z",
+      "checked_at": "2026-12-15T06:09:22.204Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "d25e695a487b27c58d4083534d70c2c9d43d1d12981cbe42ece9db0ef01ef147",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:29.771Z",
+      "checked_at": "2026-12-15T06:09:23.204Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "e929fa7b91648e291aad343b0b38c0d2e0c6faae2dac50034720aefe0c2683ae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:30.772Z",
+      "checked_at": "2026-12-15T06:09:24.204Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "54ab6a5f57a039e2b3b12672805c69968743911b0c811ffef90dc7128bfca059",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:31.772Z",
+      "checked_at": "2026-12-15T06:09:25.205Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "9cabe1b5240d975f553772008850b1089089a1b5d8c55e2ada25292308833cf8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:32.771Z",
+      "checked_at": "2026-12-15T06:09:26.213Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "1b3f98415a7e92a81e0548a945ce5c5354642ae42a37a96cca0a59b2ebf6c6ed",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:33.772Z",
+      "checked_at": "2026-12-15T06:09:27.212Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,23 +70,23 @@
       "hash": "53806e066c0b4a036d18b4e235367f1d92ef723e7246a13562ea4c1b4702ed65",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:34.772Z",
+      "checked_at": "2026-12-15T06:09:28.213Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.twilio.com/docs/iam/api-keys/restricted-api-keys": {
-      "hash": "83038e661463682e2a050333ef662a175e2fd24a785abe5c7405ef4cd756e889",
+      "hash": "4e724a8cded60324b5323cf24f824617ba500be4231319bdf66763d3a91b5b5b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:32:35.785Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-15T06:09:29.237Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

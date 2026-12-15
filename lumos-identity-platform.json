@@ -1,44 +1,44 @@
 {
   "card": "lumos-identity-platform",
-  "updated_at": "2026-12-07T22:34:30.168Z",
+  "updated_at": "2026-12-15T06:11:23.180Z",
   "urls": {
     "https://developers.lumos.com/docs/quick-start.md": {
-      "hash": "654e3083e1dfa557d18ac98778f128f5183eca09a8a46b24faec7032aedc6dfe",
+      "hash": "ed8c0c24842d60ed6319e0671102a88cbe500382b4b3167450d220870495313c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:06.351Z",
+      "checked_at": "2026-12-15T06:02:50.016Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://developers.lumos.com/docs/cli-authentication.md": {
-      "hash": "2c75a81bf95bf85919aa7ccc2bc3e62f0c4db1e30b0deaca6307d53a32992c43",
+      "hash": "89e69597e769269d9d57b7b642a34dd1925a9c262261d9f8caa21d8f8ff15ad0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:07.352Z",
+      "checked_at": "2026-12-15T06:02:51.033Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developers.lumos.com/docs/mcp-authsecurity-for-iam.md": {
-      "hash": "58cd99cddf959e351e28caf95fce97b973c1443377adc06cf640ef6382b7857b",
+      "hash": "9d56073f4a79ac3aa7f4d0167a750e4571ee33e8c4e0d4b2bc2b28684045850b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:08.352Z",
+      "checked_at": "2026-12-15T06:02:52.034Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.lumos.com/docs/managing-integrations-via-terraform.md": {
-      "hash": "0018bf9d40ea80928029650a2f628745d744b9d5a01794aeefde9b92f49bef8c",
+      "hash": "2c780e1b19562b1aacfa48a6d6d7ac1fa22c0ed26dbd9c6c70ceb612bf5d517c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:09.352Z",
+      "checked_at": "2026-12-15T06:02:53.035Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developers.lumos.com/docs/quick-start-guide.md": {
-      "hash": "a62eadf4954c0b5d05e4d5d1615d3e12ee8dad31bb8e373e2c9fdc0550a3579e",
+      "hash": "9fdf266af42e545e678767ad14b36e14beb5284850a99db8945629d6188e22bd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:10.352Z",
+      "checked_at": "2026-12-15T06:02:54.036Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -47,9 +47,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:51:24.044Z",
-      "checked_at": "2026-12-07T22:26:07.777Z",
+      "checked_at": "2026-12-15T06:02:51.164Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -58,9 +58,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:51:25.045Z",
-      "checked_at": "2026-12-07T22:26:08.777Z",
+      "checked_at": "2026-12-15T06:02:52.164Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -69,9 +69,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:51:26.045Z",
-      "checked_at": "2026-12-07T22:26:09.777Z",
+      "checked_at": "2026-12-15T06:02:53.164Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -80,9 +80,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:51:27.045Z",
-      "checked_at": "2026-12-07T22:26:10.777Z",
+      "checked_at": "2026-12-15T06:02:54.165Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -91,9 +91,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:51:28.045Z",
-      "checked_at": "2026-12-07T22:26:11.777Z",
+      "checked_at": "2026-12-15T06:02:55.165Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -102,9 +102,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:51:29.045Z",
-      "checked_at": "2026-12-07T22:26:12.777Z",
+      "checked_at": "2026-12-15T06:02:56.165Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -113,9 +113,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:51:30.045Z",
-      "checked_at": "2026-12-07T22:26:13.777Z",
+      "checked_at": "2026-12-15T06:02:57.165Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -124,9 +124,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:51:31.046Z",
-      "checked_at": "2026-12-07T22:26:14.777Z",
+      "checked_at": "2026-12-15T06:02:58.164Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
@@ -135,25 +135,25 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:51:32.046Z",
-      "checked_at": "2026-12-07T22:26:15.778Z",
+      "checked_at": "2026-12-15T06:02:59.165Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://developers.lumos.com/docs/managing-integrations-via-api.md": {
-      "hash": "09ac6c677b881ca62f69e3cd729fc17b34fa93fab6d5d523abbe5fb295fa2199",
+      "hash": "31b43eec6c3d67d28925997492c5752d1fd64eb03fb3fc9ef0d1d9d711a92c0e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:11.353Z",
+      "checked_at": "2026-12-15T06:02:55.036Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,12 +1,12 @@
 {
   "card": "elastic-cloud-api",
-  "updated_at": "2026-12-07T22:34:26.652Z",
+  "updated_at": "2026-12-15T06:11:19.422Z",
   "urls": {
     "https://www.elastic.co/docs/deploy-manage/api-keys/elastic-cloud-api-keys": {
       "hash": "33c8ba5f82a8fffd5cdc986ef73b98b38b3fda45da51bba132e918f01919e9d7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:15.890Z",
+      "checked_at": "2026-12-15T05:59:56.772Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -15,9 +15,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-23T20:48:39.317Z",
-      "checked_at": "2026-12-07T22:23:16.891Z",
+      "checked_at": "2026-12-15T05:59:57.773Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -25,7 +25,7 @@
       "hash": "12330832772ae6fd81280cf428d9864c184f9f0aac9cb3e92bcc0e248374ee99",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:17.891Z",
+      "checked_at": "2026-12-15T05:59:58.773Z",
       "quotes_found": 3,
       "quotes_total": 4
     },
@@ -33,7 +33,7 @@
       "hash": "a81c8f797288c0fe2e8ef511bceb95472af5ce95c4864f1843eae006cf6bec1a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:11.378Z",
+      "checked_at": "2026-12-15T05:59:52.008Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -41,7 +41,7 @@
       "hash": "2e811ef669143f585ec43df4e498eed050ccbed89203434507c26a48e96d0a50",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:18.892Z",
+      "checked_at": "2026-12-15T05:59:59.774Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -49,7 +49,7 @@
       "hash": "05dfcf7e491877e824bf8360c833e49fc5c21365bd9e9c05efdbd4987e9ddecb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:19.892Z",
+      "checked_at": "2026-12-15T06:00:00.775Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -57,7 +57,7 @@
       "hash": "9fa57c0970c9e4ed0750f4ca9335ef656d8b4985d1bb1a814d451cabd54860ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:20.892Z",
+      "checked_at": "2026-12-15T06:00:01.775Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -65,7 +65,7 @@
       "hash": "dd024067d43b0026da9594048a985bca1977d44acf400a45c65cc54ee0fde1da",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:21.892Z",
+      "checked_at": "2026-12-15T06:00:02.776Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -73,15 +73,15 @@
       "hash": "09eae688f1b15c8720ebaa60c5a09a1d576b42c718d9e13e44144c32d9a3dbda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:22.892Z",
+      "checked_at": "2026-12-15T06:00:03.776Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.elastic.co/docs/deploy-manage/security/private-connectivity-aws": {
-      "hash": "a01768e2eb7bd011923213b18065f87b60e4455548d86c38fa2fdbebdb9c81e8",
+      "hash": "484a7ff88100a27ba26e28108ef9beb4a71e01a7c32ba9df0fe4040b90d0c898",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:23.893Z",
+      "checked_at": "2026-12-15T06:00:04.777Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -89,15 +89,15 @@
       "hash": "4bb309d5b622890c8d79f861f64c9385f54125c88c4f9c399eb619cc436fa161",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:23:24.893Z",
+      "checked_at": "2026-12-15T06:00:05.777Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

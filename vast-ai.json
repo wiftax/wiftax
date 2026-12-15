@@ -1,124 +1,124 @@
 {
   "card": "vast-ai",
-  "updated_at": "2026-12-07T22:34:40.874Z",
+  "updated_at": "2026-12-15T06:11:35.382Z",
   "urls": {
     "https://docs.vast.ai/api-reference/authentication.md": {
-      "hash": "61d3ef5bd26d95eb7a146573a6dd05a9e440e315e5a0e1b4199478cb17b92c43",
+      "hash": "6235798aa783b2c7bbeb04314fe726f94a5c3f74593a1171cb95b12309aeb431",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:02.232Z",
+      "checked_at": "2026-12-15T06:09:55.446Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.vast.ai/guides/reference/api-keys.md": {
-      "hash": "ecb0afa30e0994f447b7ae0fcce59fc78cdbd75770943125f1b86219bfd548bd",
+      "hash": "c5877e4d284c8e795d2648992341f76bc4a4b4f2d59ed833cb1a77d7207a60b3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:03.233Z",
+      "checked_at": "2026-12-15T06:09:56.446Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.vast.ai/cli/authentication.md": {
-      "hash": "a1eeb8d5acd141381393bd76aa26441a9dc47f5f9cb90813c3070c35c65d93a3",
+      "hash": "9dbc2e1f10f2ddbed07192847e6bae341512c9ddb593b3d5fed776b4aa03ba75",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:04.233Z",
+      "checked_at": "2026-12-15T06:09:57.446Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.vast.ai/api-reference/accounts/create-api-key.md": {
-      "hash": "601ca4442ba007fe4e4796f51989713a68ffc6eacca49dde0fcf6e22fbcb0cbd",
+      "hash": "ed8def621dc4bd436e10b6fd5a5990d1324c929a625bbeeeda0f703380eedeab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:05.233Z",
+      "checked_at": "2026-12-15T06:09:58.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vast.ai/guides/serverless/openai-compatible-api.md": {
-      "hash": "4cd5b94d7f1b5433c372c2fce097803985dbe65419b4024994dcce19df57d211",
+      "hash": "3e22eadd4eff05166b1c165442be067133ab23e2e5fefa2d7e2a42259af76882",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:06.233Z",
+      "checked_at": "2026-12-15T06:09:59.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vast.ai/guides/reference/keys.md": {
-      "hash": "8c86fb11b733f772667d425367d420e58e4321fdf74294cfa275ae7ce2255bc1",
+      "hash": "7556b1ab73f8b8244bba1cef6f4a9aa2641a045535aaf059c02df8fc347d3aa0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:07.233Z",
+      "checked_at": "2026-12-15T06:10:00.447Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vast.ai/guides/instances/storage/cloud-sync.md": {
-      "hash": "6e92d25aef8a723ea7ee768ff0a61b722ed0924bcc15bbe1bf192025c4fcec32",
+      "hash": "165700e0f355a38954fc31566f374bf6f8f5bfe1823ca8db1ddaabfea0290c06",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:08.232Z",
+      "checked_at": "2026-12-15T06:10:01.446Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://docs.vast.ai/guides/instances/storage/cloud-backups.md": {
-      "hash": "6bbbd143aff6fdbd766ff3a555d2aeeb97e5ed88cfc25cc5a4393f6e6e8022f8",
+      "hash": "7e7f2cbc548c5daf6db02622c3dcb8e4b8c7726d2562f66688d25eee49867153",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:09.233Z",
+      "checked_at": "2026-12-15T06:10:02.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vast.ai/guides/templates/template-settings.md": {
-      "hash": "b9eb174adda1ba17af6065ed16240a3c387a0eb6ebb1d18665fdb040ec5148f7",
+      "hash": "e984fcb6d5187b78e6464f2afbb059d1dbd72ef85faacec97ac8ac8795b2dd31",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:10.234Z",
+      "checked_at": "2026-12-15T06:10:03.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/vast-ai/vast-cli/master/vast.py": {
-      "hash": "479cbcf1ccf8a71813fb7aa6d507806f874747f053e50269a268f1eda8d65a60",
+      "hash": "00f5b98c7317dd935861b1c5bee69a25878fcc541cdf794600849c02e331b064",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:05.951Z",
+      "checked_at": "2026-12-15T06:09:59.388Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vast.ai/api-reference/accounts/delete-api-key.md": {
-      "hash": "52ea2ba9cfb17fd7e20c152d57ef648e08b974f3c9ae51dbe5d0a69b621ba7b0",
+      "hash": "2d249610ecfe8afe8dcd1d3d546597281f3a0613356ae4d5ff07771613887f97",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:11.235Z",
+      "checked_at": "2026-12-15T06:10:04.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vast.ai/api-reference/permissions.md": {
-      "hash": "299ee9a2343bdd7b21f1fc9ac3c8e0d05248b6cfa0652d1d78b71ba8198671ee",
+      "hash": "23e99b95f00c5b38c0f0d56b160d7e71c7621e935dfb5e224a1503dcc53a0900",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:12.235Z",
+      "checked_at": "2026-12-15T06:10:05.446Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.vast.ai/api-reference/accounts/show-api-keys.md": {
-      "hash": "766721d7d445f7b45a870b9d446ba3d8b8f34e3a7249ba4ec263e6ae7f0fde98",
+      "hash": "1f71d428dddafb7f128d44fe9ed4ee97f36bb12c1f83511b523684d397a54fa2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:13.234Z",
+      "checked_at": "2026-12-15T06:10:06.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.vast.ai/api-reference/accounts/show-ipaddrs.md": {
-      "hash": "0e35128de89f5a0db6ecd8820865cba7212459b38e7d58f676e563015ee28433",
+      "hash": "839d024f8969b75353c771a1154c89f3a7e3684b688a4587bb35797d4fcfddf0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:14.235Z",
+      "checked_at": "2026-12-15T06:10:07.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,12 +1,12 @@
 {
   "card": "netbox-labs-netbox-cloud",
-  "updated_at": "2026-12-07T22:34:31.575Z",
+  "updated_at": "2026-12-15T06:11:24.713Z",
   "urls": {
     "https://netboxlabs.com/docs/netbox/integrations/rest-api/": {
-      "hash": "5dd229799676789fbe6af6f0ec8753dc33a1613e2712c16c8b5fb6a35046222a",
+      "hash": "c4749d145cbc2af9ce96fa2bc900215734309102551435a5ca348b1b7287b9af",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:55.813Z",
+      "checked_at": "2026-12-15T06:03:38.700Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
@@ -14,7 +14,7 @@
       "hash": "6754eb99e183df034656b7d67d344ed73336e9c38b042a0dac584d83d5c5b215",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:56.813Z",
+      "checked_at": "2026-12-15T06:03:39.701Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "37ca7869ec5e092c168ae2f5fb6df18609997be34afa90d95a46c54b975b9932",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:57.814Z",
+      "checked_at": "2026-12-15T06:03:40.702Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "e2e3ef3d30e400f79c2e6472836b530fca4ff6a8e1968fddd28b096fe99069e2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:58.814Z",
+      "checked_at": "2026-12-15T06:03:41.703Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "55ef2628865c6262d5f34806fdd5d5584c28b0f35d92c9602b5ec862bc726f46",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:59.814Z",
+      "checked_at": "2026-12-15T06:03:42.702Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,15 +46,15 @@
       "hash": "39ae9b9a40a97327d2b887003cb53a0cb27c6af0f022dd4e5a2c2952e341779b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:57.813Z",
+      "checked_at": "2026-12-15T06:03:40.711Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://netboxlabs.com/docs/netbox/models/extras/webhook/": {
-      "hash": "8a4e9f3078cab1e4d2214d2eed4e0aadbc0480762710fa5ea3909a5f6417e7b7",
+      "hash": "cdfb37cf949d908177e8bdf49e9fa8c1e1ff8e677f91c971104bc9237ac3586a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:00.912Z",
+      "checked_at": "2026-12-15T06:03:43.702Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "0c9254ead5accf1b3cb93d0edd8100bed4ea351340947bf5f2e160ef12bea76e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:01.912Z",
+      "checked_at": "2026-12-15T06:03:44.703Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,20 +1,20 @@
 {
   "card": "customer-io",
-  "updated_at": "2026-12-07T22:34:25.121Z",
+  "updated_at": "2026-12-15T06:11:17.574Z",
   "urls": {
     "https://docs.customer.io/accounts-and-workspaces/managing-credentials.md": {
-      "hash": "12aab876bab2b95ee3c890110c9a6223d9726c4e3f9629b569c5fcf6ea6666c4",
+      "hash": "59ac7dd1d306dea96e7f4007a7ad97b87bbb2a10debdb75c952fd64f10cdab38",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:21.257Z",
+      "checked_at": "2026-12-15T05:58:02.602Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.customer.io/accounts/audit-logs.md": {
-      "hash": "c81c62cb96acfb5ee06188a3cdb603dafbac3419d901629eb767c3011678281c",
+      "hash": "5a175ebaf3779c2439584aa4846e64351fa385a54795d8db79c656a613ada5a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:22.258Z",
+      "checked_at": "2026-12-15T05:58:03.602Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,31 +22,31 @@
       "hash": "d45bac0c8549752e9f8676a3565be566adadb48cf16a73334be1321cbe85e92d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:23.258Z",
+      "checked_at": "2026-12-15T05:58:04.603Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.customer.io/integrations/data-out/connections/amazon-s3-data-out.md": {
-      "hash": "bf1862e85014a47fc594cfa256fd9411a9e2da3fcc306872a2d31b5b3bb75d77",
+      "hash": "3fa6230a6348ffc2c73bd7690a5bb3c6a9fdafe45d6ca9cdd45a4037a66c97c8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:24.258Z",
+      "checked_at": "2026-12-15T05:58:05.603Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.customer.io/integrations/data-out/connections/gcs-data-out.md": {
-      "hash": "7e3d230d90cd4e39cad5db5f964a575e9eb586ff8b659b039e5c892d1acf98d5",
+      "hash": "2987412b1e2dfe13df7a570fabb9b1de5fb0576be90ee48a3eccd194055285d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:25.258Z",
+      "checked_at": "2026-12-15T05:58:06.603Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.customer.io/integrations/data-out/connections/ms-azure-data-out.md": {
-      "hash": "7e4beccbd287ea3a9b35bbd2378fbda6fa6f25eee0bdcfe8c702334d03e509ca",
+      "hash": "0bf2c8157a8f5a367642509baef44bbc4daa79b6d0936aefe72166cbb9e98ec8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:26.258Z",
+      "checked_at": "2026-12-15T05:58:07.602Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "c9aeb6f5426ffbb8a9ff7ffc1c55b17ce872d1c12635cb3f4bd63acff26493c1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:27.258Z",
+      "checked_at": "2026-12-15T05:58:08.603Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

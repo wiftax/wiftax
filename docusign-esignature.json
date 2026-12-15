@@ -1,12 +1,12 @@
 {
   "card": "docusign-esignature",
-  "updated_at": "2026-12-07T22:34:26.422Z",
+  "updated_at": "2026-12-15T06:11:19.169Z",
   "urls": {
     "https://developers.docusign.com/platform/auth/jwt/": {
       "hash": "f5d9eff60a272dbafc79f871051e63468cbbcb15ed76f717a3c4bf588daba12d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:22:35.165Z",
+      "checked_at": "2026-12-15T05:59:15.850Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "d39930333165517f842b2835a8e68f49b8a677b8747c4830dd5e0e8fc31d67f9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:22:36.165Z",
+      "checked_at": "2026-12-15T05:59:16.850Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "f557f45cb250b0a46d7b93bfb32564e5a47a634cf6416ae3f13174b12680ba6f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:22:37.165Z",
+      "checked_at": "2026-12-15T05:59:17.850Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "6bd2beade4600a65ccee1f601fee1e5b5e5a911a94bbbca6fb3b1e1bcf7a4db4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:22:38.164Z",
+      "checked_at": "2026-12-15T05:59:18.851Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "4704d8b671376968e27dcdd211df610a52a21b5e8a250c0f33d577143d33afb6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:22:39.165Z",
+      "checked_at": "2026-12-15T05:59:19.850Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,7 +46,7 @@
       "hash": "2823fec0f5fbdb0135173ec91f1994427112bfcf84c75951dcfeb1032ed53f94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:22:40.166Z",
+      "checked_at": "2026-12-15T05:59:20.851Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "480cb82756758c76dcf3fe95ace46ac39a25f356ab72d9121f795dc25b512b56",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:22:41.166Z",
+      "checked_at": "2026-12-15T05:59:21.851Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "ef917e7af733fc5a773ee9f2b19f406f4cba4763e02a0df9e3258aa7776980b2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:22:42.166Z",
+      "checked_at": "2026-12-15T05:59:22.852Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

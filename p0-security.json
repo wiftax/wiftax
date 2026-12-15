@@ -1,44 +1,44 @@
 {
   "card": "p0-security",
-  "updated_at": "2026-12-07T22:34:32.135Z",
+  "updated_at": "2026-12-15T06:11:25.339Z",
   "urls": {
     "https://docs.p0.dev/p0-api/authenticating-with-the-p0-api": {
       "hash": "b1c0bb1e209a6b1975c89f98d3670d5cb4c7685a28d049d761f885c40f0fc4b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:48.768Z",
+      "checked_at": "2026-12-15T06:04:31.270Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.p0.dev/integrations/resource-integrations/ssh/self-hosted": {
-      "hash": "9c6f435cd14ba47463f5b4f9ca8cf97c3b536688e3aa0636706cd11d5296bf2e",
+      "hash": "4ec839f8eefd258881c77e2962fdac7c15027c9683a9d233beb26220467ac443",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:49.768Z",
+      "checked_at": "2026-12-15T06:04:32.270Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.p0.dev/integrations/resource-integrations/aws/installation-methods": {
-      "hash": "02f177ddd6c6b50b719376c9793bfdb10173785aff38cab22a2f61412050b17b",
+      "hash": "4692b248af41adce32329ac9c8cd13804081190b878f5671484d2e9f764b5688",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:50.767Z",
+      "checked_at": "2026-12-15T06:04:33.269Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/google-cloud": {
-      "hash": "d0a855c534a9181b953365373d3b1c1355ddec82f4b418b4dbcc72cfe8504af2",
+      "hash": "7b38844bf6167f68e7f4ea74f316ed0ead02569a50b62370e149fb681d913e7b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:51.767Z",
+      "checked_at": "2026-12-15T06:04:34.270Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/microsoft-azure/azure-app-registration": {
-      "hash": "41c2f0c915ce3cc933fc016e4878d84c63a35f62dbbce63972bf4c2c8f8f111d",
+      "hash": "93e0df374877a360fdcf411b61a6db1535e31e7e9de3d5834a14410c42fd01fa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:52.768Z",
+      "checked_at": "2026-12-15T06:04:35.271Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "992d2ab06466e01df9ea5c1b647058ad3c6387caa2937d96713d7237cd542f8f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:53.768Z",
+      "checked_at": "2026-12-15T06:04:36.272Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,47 +54,47 @@
       "hash": "c6921f3c58bd6d88400982ca2b44bd9bfdd9153f60d5d0250ac353b7aa7f6b42",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:54.843Z",
+      "checked_at": "2026-12-15T06:04:37.272Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/directory-integrations/microsoft-entra-id-legacy": {
-      "hash": "e81da8979984f5398e772459f238ff0c98802a8bf75c5f4db918a211183e7609",
+      "hash": "663ceebf3a8f20ad5fde17e98ad4dd8e905a6b40c415bd600a7c3d3f837f7da9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:55.903Z",
+      "checked_at": "2026-12-15T06:04:38.272Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/github": {
-      "hash": "b3a667a0192c977df25e4f502a42977b4168b9ba1ab3c48cfbd11dea6c847c70",
+      "hash": "376aebb4d1a955b93679e4162eff20ff8f53abb3f063cf2e8346a1f3a93bea4e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:56.903Z",
+      "checked_at": "2026-12-15T06:04:39.273Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/kubernetes": {
-      "hash": "30d5e336cbe09c9a1b828851b94adba2d3aaf6e58f7c994d7fa77f5c368e76c7",
+      "hash": "928817786b0242d79c6448a12a94c21abedb70bf8d9a8e0ca414d53c0595fae7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:57.904Z",
+      "checked_at": "2026-12-15T06:04:40.274Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/cloudflare": {
-      "hash": "bc8b02e6a420d661452bb66797bb488b75f54875cd021e50fea52fe008eaa634",
+      "hash": "eced0333a8e428cea54568cf6848a9accbf4fc37b96ee335974886403823d61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:58.905Z",
+      "checked_at": "2026-12-15T06:04:41.275Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.p0.dev/integrations/resource-integrations/tailscale": {
-      "hash": "212815594cc0f02e9bdef112b18d1a5f8d2db5148f6b9b6445153bfa0a8acf21",
+      "hash": "6267180222f6c97ac4355fd811fa31bfe5525015ea095a39c59ce3a272551acf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:59.905Z",
+      "checked_at": "2026-12-15T06:04:42.274Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "702b609a260e1f722ca226a8268464d943f1902781e07bbf5861af4a948d3ab0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:00.905Z",
+      "checked_at": "2026-12-15T06:04:43.275Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,15 +110,15 @@
       "hash": "a24617a2c6cf3ba1b18dd0c20da58dcf465455fd85e692d073979175d5761451",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:01.906Z",
+      "checked_at": "2026-12-15T06:04:44.275Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

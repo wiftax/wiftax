@@ -1,20 +1,20 @@
 {
   "card": "opal-security",
-  "updated_at": "2026-12-07T22:34:32.105Z",
+  "updated_at": "2026-12-15T06:11:25.306Z",
   "urls": {
     "https://docs.opal.dev/reference/authentication": {
-      "hash": "c88f55fa8f7f4ad67260281f99633fef544c3f05d9b64d2db4e49bb4eed88b2b",
+      "hash": "735ee4d564f2baa7e7166825753e7499292a72f8d35ac9087b4ffe8e4d169397",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:25.324Z",
+      "checked_at": "2026-12-15T06:04:08.431Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://raw.githubusercontent.com/opalsecurity/terraform-provider-opal/main/docs/index.md": {
-      "hash": "bb394dde9ca90e46197b4e2ba851ce22949a69a6c56e626fd9b95429802e8e93",
+      "hash": "727fc3d9c265fd81a3f79996526dd0ecc15850f1a103789fff99770d7c8864fc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:25.546Z",
+      "checked_at": "2026-12-15T06:04:08.587Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "7add9609940e4a6d9b4f020e5fc6131d4e2f606aeda68d742a13cc8e73d1797c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:26.324Z",
+      "checked_at": "2026-12-15T06:04:09.432Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,111 +30,111 @@
       "hash": "fb026ed7ce8accf4a7a668de7ca3ab3900ea2902285bcdd47f177cd853fd88b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:27.325Z",
+      "checked_at": "2026-12-15T06:04:10.432Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.opal.dev/integrations/setting-up-your-aws-organization-in-opal": {
-      "hash": "dc4948d2ddca286ee6c988f0bc928ba96942694b29c690fe66997f92bb503556",
+      "hash": "1b5a1283c9d80d254374d7646b3a3b713abfc90fd12e5931b9d9d63698f8fe39",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:28.326Z",
+      "checked_at": "2026-12-15T06:04:11.433Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.opal.dev/integrations/aws-integration-on-prem-setup": {
-      "hash": "04afe53e0025b96e13031fc62a36fa51a9f4a1852b050cdf27b169de8a6c7d95",
+      "hash": "c680ae2c3c4a50091b2a8a303dfe48a9ac0866bb2260ed060ba2acd2ce2656d7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:29.325Z",
+      "checked_at": "2026-12-15T06:04:12.433Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.opal.dev/integrations/google-cloud-platform": {
-      "hash": "c6890c157ee5a4524164e70bd210e528f145576e67f5096a44a34e908322fcf1",
+      "hash": "20398f71436af99ca0a21340a13d68e4647f0afeec2e3fe08358f8423e299dff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:30.326Z",
+      "checked_at": "2026-12-15T06:04:13.434Z",
       "quotes_found": 1,
       "quotes_total": 2
     },
     "https://docs.opal.dev/integrations/google": {
-      "hash": "12f245b6ce10f13cf783706aa726c22dd936d3ee575405b4be30f05e237c143a",
+      "hash": "a777814326cac19b958e3e46a9a7e1580c10e9710cc4938763d3ad6e724076f0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:31.326Z",
+      "checked_at": "2026-12-15T06:04:14.435Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.opal.dev/integrations/azure": {
-      "hash": "ee0db36469fdddc4883dc7c6ec8e7c56bc47181844a6d9c91c3faa29c3e6f6ed",
+      "hash": "8d793af44d5b28296e4256cab5253f0a586ab1f572065a3279eb9ce22cc55428",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:32.326Z",
+      "checked_at": "2026-12-15T06:04:15.435Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.opal.dev/integrations/okta": {
-      "hash": "6c9e1ead1d573774de12a8913b614e546671ed33095239a4eb5e1b4ad7bf2f40",
+      "hash": "bb8f93afb72fe05399ddaef772bcc04c2e1a787c85dbea9d024fd895808ec4ba",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:33.327Z",
+      "checked_at": "2026-12-15T06:04:16.435Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.opal.dev/integrations/github": {
-      "hash": "0cd8490009f2b38097dd7d7b6a01cfd52c04dc490505e12c331130b4ed640306",
+      "hash": "f7788b1d79abd16688ad918981546c1f4d91ab3b5a8128a7436b241b54fd7e3f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:34.326Z",
+      "checked_at": "2026-12-15T06:04:17.435Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.opal.dev/integrations/github-enterprise": {
-      "hash": "d3c22ff52105cc8908ff1c7d92877defc472cdc1cc958d7c47670a88351b8aa7",
+      "hash": "269a7a8b6ff96c8783acdad975c5eaa8717a17a7803f9a86331b9f9d800fe0f8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:35.326Z",
+      "checked_at": "2026-12-15T06:04:18.435Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.opal.dev/integrations/slack": {
-      "hash": "7e304a40338c1686740d3bc4cc1919912064e8dc020f507097c6d4968a9eab01",
+      "hash": "d293934fa94cc0c1b750482e69e4d0796909c19915aa97fcec4ed1f061a88973",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:36.327Z",
+      "checked_at": "2026-12-15T06:04:19.435Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.opal.dev/integrations/salesforce": {
-      "hash": "2094b8d45655686b1792c7d3055a2193520baa16acf965eafc60a685f0a803d5",
+      "hash": "a570a433d6ae3be60aa60bb70741db238418e41dfde990d7026765158e4a7960",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:37.327Z",
+      "checked_at": "2026-12-15T06:04:20.435Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.opal.dev/api-reference/tokens/create-token": {
-      "hash": "3ec76e39ad20cb65708c606592252f81816991fb6fcf53cdaedcafb8105773ed",
+      "hash": "2821e74d82faf6ed7972eb6ad2b83e844f5cc0107e677512a6426f9ad5fece9e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:38.327Z",
+      "checked_at": "2026-12-15T06:04:21.434Z",
       "quotes_found": 2,
       "quotes_total": 3
     },
     "https://docs.opal.dev/api-reference/tokens/delete-token": {
-      "hash": "a2e5bbba7e6d364d2ccad4b2a0db216aced6641311f6b2dfe1c4d06d6f29b085",
+      "hash": "7f69201fa8cfe7c5ddfb63ecd77815801325eb669b7954800769926366d75160",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:39.327Z",
+      "checked_at": "2026-12-15T06:04:22.434Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

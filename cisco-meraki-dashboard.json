@@ -1,12 +1,12 @@
 {
   "card": "cisco-meraki-dashboard",
-  "updated_at": "2026-12-07T22:34:24.977Z",
+  "updated_at": "2026-12-15T06:11:17.437Z",
   "urls": {
     "https://developer.cisco.com/meraki/api-v1/authorization/": {
       "hash": "9a03514c1549fa3e78b2773595c76ffa88ab7a653fbeb14ef07298685b291e09",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:23.892Z",
+      "checked_at": "2026-12-15T05:57:07.003Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -14,7 +14,7 @@
       "hash": "fced73461dcc6303904031e727356918c3e52fefd2de7f0ad76149cc260ed498",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:24.895Z",
+      "checked_at": "2026-12-15T05:57:08.002Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "e692420f0c5b49bee295d1396002eb49aee4de9dec8e832b7e7f8e3985f66655",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:24.894Z",
+      "checked_at": "2026-12-15T05:57:07.257Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -30,7 +30,7 @@
       "hash": "e467a966f31668ab694b594dbf03f1b38b34f6d34d65a0212a86a5b187ae6568",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:25.894Z",
+      "checked_at": "2026-12-15T05:57:08.257Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -38,7 +38,7 @@
       "hash": "4bf88d161b07a6d0bebc6c27b405d2bb00c46e9d93be4e4b8ca36baef81b5eea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:25.895Z",
+      "checked_at": "2026-12-15T05:57:09.003Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "eec5187e61a47807b9aaf39f7de0f07bc2bc7336ddb3677a7c71384ef822d9d3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:26.895Z",
+      "checked_at": "2026-12-15T05:57:10.003Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "7079913aecbe7c59a208c8d10f0a18f9162ffd75d5e162442083c6f735624223",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:27.957Z",
+      "checked_at": "2026-12-15T05:57:11.004Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

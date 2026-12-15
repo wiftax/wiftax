@@ -1,36 +1,36 @@
 {
   "card": "push-security",
-  "updated_at": "2026-12-07T22:34:32.298Z",
+  "updated_at": "2026-12-15T06:11:25.512Z",
   "urls": {
     "https://pushsecurity.com/help/audience/engineering/rest-v1/": {
       "hash": "bd927dcd112016594e3bdfebdbc3ac0881cb733131eec3db90125ae8b8472950",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:51.963Z",
+      "checked_at": "2026-12-15T06:05:33.477Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://pushsecurity.com/help/audience/administrators/docs/install-the-browser-extension/managed-deployment-using-microsoft-group-policy": {
-      "hash": "3a6a2342d3c43b58be052ae1d676ee69d493b894d702781de805dc09d32e70b2",
+      "hash": "e550ac10683100de5b62f0ea9c7fdae7f36bd74706ec4b730611b5603d06be41",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:52.964Z",
+      "checked_at": "2026-12-15T06:05:34.478Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://pushsecurity.com/help/audience/administrators/docs/install-the-browser-extension/managed-deployment-using-google-admin-console": {
-      "hash": "48978d5dd54c52faeebf9e7644faf0616f44a860a04ab73e03c6fbfc0b644ad8",
+      "hash": "c08fe66ad2375fe75dd7664d1cec79fb48e485cf7bc152c7ad52a20c8e1c7b29",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:53.964Z",
+      "checked_at": "2026-12-15T06:05:35.477Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://pushsecurity.com/help/audience/administrators/docs/add-employees": {
-      "hash": "aea4a66a83d7a0cb193442f2f8f4b1da167db556db31cc8d53144f337b47af99",
+      "hash": "fb9622e2e7c5058db4e50fe4ec4164c7f82bed9f02b203949dd7c7ad7e8f3b3f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:54.964Z",
+      "checked_at": "2026-12-15T06:05:36.478Z",
       "quotes_found": 0,
       "quotes_total": 4
     },
@@ -38,7 +38,7 @@
       "hash": "c4e0f6fbdf407841186befed6030f45a6a68e3d7abfdc920a2e0f27bede0d26a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:55.964Z",
+      "checked_at": "2026-12-15T06:05:37.478Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "56892ed15836153087cd6e25aa214d600473c56a968c6b10614641e6930d0114",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:56.965Z",
+      "checked_at": "2026-12-15T06:05:38.479Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,31 +54,31 @@
       "hash": "733c13689245453b098a385b9277cf335535c84fcf4c1a5c0f151a881e8a2527",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:57.965Z",
+      "checked_at": "2026-12-15T06:05:39.479Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://pushsecurity.com/help/audience/engineering/_bundle/rest-v1.yaml?download": {
-      "hash": "72996f44bd3218f53cbc881062f74f29da5585df991219b4b8a55dea45035d66",
+      "hash": "e6f1d0877ffc076240ecfc58576ccc182354f1aa5300aa0b200d5ed9a4d7a188",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:58.968Z",
+      "checked_at": "2026-12-15T06:05:40.479Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://pushsecurity.com/help/audience/administrators/docs/administering-push": {
-      "hash": "7336d572a5e221c041838205d5befc504c3240637e546045d4e811139d7e6935",
+      "hash": "ca7a5d22e3ddc8257597b6d3d6bf39fd17a98b60b55d9142d2aa9e8ee081b9cd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:28:59.968Z",
+      "checked_at": "2026-12-15T06:05:41.480Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

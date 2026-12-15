@@ -1,20 +1,20 @@
 {
   "card": "temporal",
-  "updated_at": "2026-12-07T22:34:40.719Z",
+  "updated_at": "2026-12-15T06:11:35.211Z",
   "urls": {
     "https://docs.temporal.io/cloud/api-keys": {
-      "hash": "e12141977b3fca97a5d9aaf649c5e3f3231d2e9436a510bbbb0595a1ca842893",
+      "hash": "54c0448f7147aaaebe6d6c13ac15cd7e21f8558a7d2ae8bf4d8b652760d9faec",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:33.822Z",
+      "checked_at": "2026-12-15T06:08:27.636Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.temporal.io/cloud/manage-access/service-accounts": {
-      "hash": "9831b9cf939578b83ec6dbdf3f2ff2f47b4ebf19a09a9b8c93e78f66b82f6584",
+      "hash": "593a0596341d4e85e0e99664673538c936083f76e0616ee8074d95084be58007",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:34.822Z",
+      "checked_at": "2026-12-15T06:08:28.635Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "37303239f69abb0d17957d37ce64b6acf653374a35279d376d2f1e68db286a1d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:35.823Z",
+      "checked_at": "2026-12-15T06:08:29.636Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "7f1029897a52c9218f7f3a6593afd72d1adb7fd03d00e408b9bb6b783cb82a59",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:36.823Z",
+      "checked_at": "2026-12-15T06:08:30.636Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "30f128c967a23d822f50fb30dd743ee909a09b57ab8e6a5c2c80c76d9bcf8cee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:37.823Z",
+      "checked_at": "2026-12-15T06:08:31.636Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,15 +46,15 @@
       "hash": "73a2e4cb1f2275404927a0b4e00f700c66052156a6eb21eb9f5b3af4a9f6035a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:38.824Z",
+      "checked_at": "2026-12-15T06:08:32.637Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://raw.githubusercontent.com/temporalio/temporal/main/common/config/config.go": {
-      "hash": "99e4019e20bf4309b08bd9bf1c0f4de327df2ce6f28a90ac0f8a81b8cc75e72f",
+      "hash": "0334ed1b8df4b661497c27344aad4caae88bbe180784a82c60c1f73df673d0d6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:36.829Z",
+      "checked_at": "2026-12-15T06:08:30.539Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "696e7cb92f54b8b0b5d530fbd7217832915370972e40630ac5635d42ed25c829",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:39.824Z",
+      "checked_at": "2026-12-15T06:08:33.637Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "b6250a19923d4e319e772127e29b2ef6098f38a3e4a7b8f2183863d69be5a63b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:40.824Z",
+      "checked_at": "2026-12-15T06:08:34.638Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "b904e48f43222e868611f13e09602ca952387c99bc770d98462a142a10510228",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:41.825Z",
+      "checked_at": "2026-12-15T06:08:35.639Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,23 +86,23 @@
       "hash": "f9ad3ad9405084be827d05034071a99de8ccbf90146eaf9ace81c8d3da7fbd52",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:42.840Z",
+      "checked_at": "2026-12-15T06:08:36.704Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/production-deployment/worker-deployments/serverless-workers/aws-lambda": {
-      "hash": "486d5655d2ca981c31d1c8798e712db466fdf591297f7328194ba9473ada17d3",
+      "hash": "9f1c38c460c3980da70439d0120fb5f02fbe5d50fb8e8680a160c40283f9f908",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:43.841Z",
+      "checked_at": "2026-12-15T06:08:37.705Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.temporal.io/production-deployment/worker-deployments/serverless-workers/cloud-run": {
-      "hash": "170fcade248420a43b910be1ad1652b0b8141e151ca1a7a1fcad4298d940553e",
+      "hash": "75f074a0d7951120cd8cded564c5f904fd753f31a71365b0e83137311ef72d23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:44.841Z",
+      "checked_at": "2026-12-15T06:08:38.706Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,15 +110,15 @@
       "hash": "772c7c118eb5b8c3627bc57f07891794c6b6801be8daa0035c0653531e8b26d5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:45.842Z",
+      "checked_at": "2026-12-15T06:08:39.707Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.temporal.io/production-deployment/worker-deployments/serverless-workers/cloud-run/self-hosted-setup": {
-      "hash": "6bed4ad6e4509d18855e14dc7e8486f7b4e9938d74e795a7af2ced2a9eceba17",
+      "hash": "cebc8068324c72b35728e17d52ee26fcef24721007c37a5638d3b8b0f940c30d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:46.842Z",
+      "checked_at": "2026-12-15T06:08:40.708Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "1d20ff2a4e00ddc6bfc62afdb8a5f9e7ccb9c0b9553a08d7b97e764017a64415",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:40.766Z",
+      "checked_at": "2026-12-15T06:08:34.557Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,7 +134,7 @@
       "hash": "2dc70dbe3f7434ceb5dc8ba4c64f8305f0491703c4a090022a672b8fa97bf842",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:41.767Z",
+      "checked_at": "2026-12-15T06:08:35.558Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,15 +142,15 @@
       "hash": "6429050c4baf24c2b2689acbd8fa383672b6f4dd67f869275276fb66aea224f7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:31:42.840Z",
+      "checked_at": "2026-12-15T06:08:36.557Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

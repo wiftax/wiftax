@@ -1,12 +1,12 @@
 {
   "card": "apple-business-manager",
-  "updated_at": "2026-12-07T22:34:24.421Z",
+  "updated_at": "2026-12-15T06:11:16.743Z",
   "urls": {
     "https://support.apple.com/guide/business/create-an-apple-business-api-account-axm33189f66a/web": {
-      "hash": "949428ec42d3c921a379c9a13870fc801ee1daf128e8d9b99a8acf9580b3c047",
+      "hash": "f5ec6ed74000fa02e2c42c5511aeffb7db2d9b8aeb5d9747134b1b3eecc74af7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:36.747Z",
+      "checked_at": "2026-12-15T05:55:20.668Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
@@ -14,55 +14,55 @@
       "hash": "e0e20bd057477f8bec6c1e513251b129089a877c7d4a80fa217672cc8bfe228a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:37.736Z",
+      "checked_at": "2026-12-15T05:55:21.671Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://support.apple.com/guide/business/link-to-an-external-device-management-service-axm1c1be359d/web": {
-      "hash": "7e4ed51166228c5928b57c864a0bdfe472ec143c9b15186c3a6950ed909b6609",
+      "hash": "15fe07144bf776fedc5ad817d4596e2179c4a5fd730dba0583a9b619ee1b54ea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:37.747Z",
+      "checked_at": "2026-12-15T05:55:21.747Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.apple.com/guide/business/federated-authentication-microsoft-entra-axm8c1cac980/web": {
-      "hash": "66356f27987f5df526119eef9938771b5b18e3ed3122ceb4d0322f6dc8534784",
+      "hash": "5e13446a687628b266a5d70871e7ae0957a80b1a6122d392de068c0cd17e7b2a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:38.748Z",
+      "checked_at": "2026-12-15T05:55:22.748Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.apple.com/guide/business/sync-user-accounts-from-microsoft-entra-id-axm3ec7b95ad/web": {
-      "hash": "eb2aa116b4fcebfcf597387e56b6af107c4e69521f8c4b66fb1e285790437120",
+      "hash": "535b240e09d8353a59529d36e39eb8fd177e29fa2e6ce2f973340de69925d9fd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:39.748Z",
+      "checked_at": "2026-12-15T05:55:23.749Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.apple.com/guide/business/federated-authentication-google-workspace-axmaef1a0154/web": {
-      "hash": "328e27d91c9bd54d9a2bb411e94f81af92c929fee35a7c89a2ec24132adf45af",
+      "hash": "c647417668568c50465b34008afd231f2cc5ebbc66306c21e797930657e0c33f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:40.749Z",
+      "checked_at": "2026-12-15T05:55:24.780Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.apple.com/guide/business/federated-authentication-identity-provider-axmfcab66783/web": {
-      "hash": "d8e63d07736ac60d671b5b6f9f9191dd7edb2362ee9a1f9908bf162b3d554340",
+      "hash": "93deb384454acd4a2810ec567f32c1735ff2fd40f3b41bf6499bd6dabb506852",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:41.749Z",
+      "checked_at": "2026-12-15T05:55:25.779Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

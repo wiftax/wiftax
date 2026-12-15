@@ -1,12 +1,12 @@
 {
   "card": "cloudflare-api",
-  "updated_at": "2026-12-07T22:34:24.996Z",
+  "updated_at": "2026-12-15T06:11:17.459Z",
   "urls": {
     "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/": {
       "hash": "3c907783d8aa1cc36115665b581887ff98839a924bbfabf36784d158688bbe2a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:31.113Z",
+      "checked_at": "2026-12-15T05:57:14.383Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "0c31a8d3b6a8eccd429f06e02c9810128933d434bd6ad5763b42d4cd71a018ee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:32.113Z",
+      "checked_at": "2026-12-15T05:57:15.384Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,39 +22,39 @@
       "hash": "9088273da2ec2363f94dff33bd49a74d1fcac168afb5a117d07e940f0436a256",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:33.113Z",
+      "checked_at": "2026-12-15T05:57:16.385Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/logs/get-started/enable-destinations/aws-s3/": {
-      "hash": "a90803dc43da92dfa5dd8ee3587f2ddc7b1dc1cec126048b8d704fca540973a4",
+      "hash": "1c4fdcce029768b0537eab3e1c89d2959bf707091e6ebb4362372ce96cd36b08",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:34.114Z",
+      "checked_at": "2026-12-15T05:57:17.385Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/logs/get-started/enable-destinations/google-cloud-storage/": {
-      "hash": "1e97aa731899f52c0bc5938f28375b04f06f6b77be3099de24727f5eb2d82a3e",
+      "hash": "c7d4413ad0a7384f9bd8f837997e740f08743dc7891546969666a49180366985",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:35.115Z",
+      "checked_at": "2026-12-15T05:57:18.384Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/r2/data-migration/super-slurper/": {
-      "hash": "2c8370649cd61b2e334fbca23b9f67a0cc59d328416fc51bf348042777dc8ac0",
+      "hash": "d82f8e50851f870b4557a4375f5c7353b5f07a96588bc869f102dee1ffcdb194",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:36.116Z",
+      "checked_at": "2026-12-15T05:57:19.385Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/r2/data-migration/sippy/": {
-      "hash": "908d2d7fa5190c44ebc80f23dedfec40eedb6e0f8d5aa2591d53af8b7e615ba0",
+      "hash": "4bc2265c560f679781332a813e6610c63f41e54685de866d2ca81101026f138c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:37.116Z",
+      "checked_at": "2026-12-15T05:57:20.386Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,47 +62,47 @@
       "hash": "0b146e293e4fa517a69c4de77a4b87b089f478e711502ead8484f4a0a6a29633",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:38.117Z",
+      "checked_at": "2026-12-15T05:57:21.386Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/api/resources/accounts/subresources/tokens/methods/create/": {
-      "hash": "fd1603d02ac6b382484e2f6f5eadc9d3eb7b62f59e41d6b9d1e3343c92abdd94",
+      "hash": "4decee70c36fa52312bb084fd468e66d2f89949c596bbbe86a53388fb7c49e76",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:39.117Z",
+      "checked_at": "2026-12-15T05:57:22.387Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developers.cloudflare.com/api/resources/user/subresources/tokens/methods/create/": {
-      "hash": "bdc150d49080e8fef9df36a7493190e8fbd43f6c8a6cb73baafb7cf57936aba0",
+      "hash": "fdac6de50817a6a38e96763c1d9915d3ffa2b6838bbbe19386d036e410ad7812",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:40.119Z",
+      "checked_at": "2026-12-15T05:57:23.388Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/api/resources/user/subresources/tokens/methods/delete/": {
-      "hash": "660c0579efa9d20aab8e18ce6c1663b0cccada64dfe7a218ae4037955bfab384",
+      "hash": "80e71d867d817459a6c5913127c0c8b9403daa9ab0e1bc855fe6d204df308ac0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:41.119Z",
+      "checked_at": "2026-12-15T05:57:24.388Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.cloudflare.com/api/resources/user/subresources/tokens/methods/list/": {
-      "hash": "ba5b0505a2e5bf63443a54e93d0c5ced8bb40b10448b29d1e91b3c01066a335a",
+      "hash": "721e737b9d54fd6fbaee16d06035e2c92dd1a19cd3a05f402e39ad1e74534eac",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:42.119Z",
+      "checked_at": "2026-12-15T05:57:25.388Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

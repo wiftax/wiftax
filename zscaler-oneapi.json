@@ -1,12 +1,12 @@
 {
   "card": "zscaler-oneapi",
-  "updated_at": "2026-12-07T22:34:41.937Z",
+  "updated_at": "2026-12-15T06:11:36.634Z",
   "urls": {
     "https://automate.zscaler.com/assets/js/ca2fd3e7.fbadb37d.js": {
       "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:10.639Z",
+      "checked_at": "2026-12-15T06:11:02.770Z",
       "quotes_found": 0,
       "quotes_total": 5
     },
@@ -14,15 +14,15 @@
       "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:11.639Z",
+      "checked_at": "2026-12-15T06:11:03.770Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/authentication-service/understanding-oneapi-authentication&view_type=full&domain=help&_format=json": {
-      "hash": "e0301b498ba299997fef6724834f16b1322b01ee946be4a40b9463b1853980d7",
+      "hash": "7c2bd94b5630d0b5c70c51bc8bc0a4a656bda4e424eff21f2ecfcc56ce10e2e1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:11.038Z",
+      "checked_at": "2026-12-15T06:11:03.199Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "48468fa8914690fc67049fd22eee87d5f2135c318f02a16d975bfeb562102861",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:11.392Z",
+      "checked_at": "2026-12-15T06:11:03.602Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "9e7f43609f1502df0828908792d057b86c8c42ce1fe74ee492d1de0155bc44e5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:12.038Z",
+      "checked_at": "2026-12-15T06:11:04.199Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "4c97edd24185111e92acff48e99e657063d0b12905a87c0c99d41975a1357213",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:13.037Z",
+      "checked_at": "2026-12-15T06:11:05.199Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "0e62553e52a4be77d6f37e17186cb5db2df1c436fd6f3edc6ee20d412816c056",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:14.038Z",
+      "checked_at": "2026-12-15T06:11:06.314Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,71 +62,71 @@
       "hash": "41afab51a54d85805782891feddd944cd264b1ff775360ffb44734e1949189a9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:15.039Z",
+      "checked_at": "2026-12-15T06:11:07.314Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/cloud-branch-connector/adding-amazon-web-services-account&view_type=full&domain=help&_format=json": {
-      "hash": "982085c1a1cadbccfcb8495f11f4f8625196968734de83fad76036404ee6a72c",
+      "hash": "e23c2d4f72f1f08ca41ea40a1b7dfeecb352a27744cd487a3d2a61b8c440f9c2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:16.039Z",
+      "checked_at": "2026-12-15T06:11:08.314Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/cloud-branch-connector/configuring-workload-discovery-workloads-google-cloud-platform&view_type=full&domain=help&_format=json": {
-      "hash": "9e48771a0a0070ea27befb776afd00a86f6c5cdbd7683266a5f625f0af1e9f05",
+      "hash": "24966eb9b96e5c148bb1b1d2e20389bbca10d265c640b4c870f6a5a3373ed58a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:17.040Z",
+      "checked_at": "2026-12-15T06:11:09.313Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/cloud-branch-connector/configuring-workload-discovery-service-microsoft-azure-accounts&view_type=full&domain=help&_format=json": {
-      "hash": "b96da1ac8aa9207f4956793ab01e11e028d23300cf4ef170183e3c2ee1a850db",
+      "hash": "2f350a06438eac335e903494b575ff2bc80353901729c650915e92b42d651477",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:18.041Z",
+      "checked_at": "2026-12-15T06:11:10.314Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/cloud-branch-connector/about-microsoft-azure-accounts&view_type=full&domain=help&_format=json": {
-      "hash": "23abd88bba5c8f7df2aa70589a0cd1341df41e51a802ea86a45e0e874fd8a776",
+      "hash": "c9043a7ef268951ccf4f80837682da454036ff71e8c12251a447fcb0c7ef5f46",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:19.041Z",
+      "checked_at": "2026-12-15T06:11:11.314Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/zia/integrating-microsoft-cloud-app-security&view_type=full&domain=help&_format=json": {
-      "hash": "aebc841977cd7a723a97405755bdcc57a1eaf5937736a75a66177f6673f60c12",
+      "hash": "03932d6dc5ba3a89f9b41cd4cbf8b978cb4ee43012045602ac11d3f16b110043",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:20.041Z",
+      "checked_at": "2026-12-15T06:11:12.314Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/zia/adding-cloud-nss-feeds-web-logs&view_type=full&domain=help&_format=json": {
-      "hash": "b722813f57461a3fd5fa52b2eda1d0729eddde0cd5e70caf9ebd36e8d11a229a",
+      "hash": "573fafa82b311464b58efcba5992cdc3ff83a9ff5e668449056ae00af7ed2605",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:21.042Z",
+      "checked_at": "2026-12-15T06:11:13.314Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/zpa/about-log-streaming-service&view_type=full&domain=help&_format=json": {
-      "hash": "789feb30097abc9eb6b25a0900da9f2a077abddc260a0b50f1ac9304aa85510d",
+      "hash": "fd041565c5f992ee3328410ee0a4a071ee07ab97027bb74c36a62b7a66ef067c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:22.041Z",
+      "checked_at": "2026-12-15T06:11:14.314Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/authentication-service/adding-api-client&view_type=full&domain=help&_format=json": {
-      "hash": "a30af91711d62e87efef8d1049ed959a0014d87662ea17433e5f156e2c7679e3",
+      "hash": "82ecddda0135d25b9636c592e556acf3029a9a4e02744a02cc570a62be008b17",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:23.042Z",
+      "checked_at": "2026-12-15T06:11:15.314Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -134,7 +134,7 @@
       "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:16.328Z",
+      "checked_at": "2026-12-15T06:11:08.574Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
@@ -142,15 +142,15 @@
       "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:17.329Z",
+      "checked_at": "2026-12-15T06:11:09.575Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://help.zscaler.com/zapi/fetch-data?url_alias=/authentication-service/about-access-tokens&view_type=full&domain=help&_format=json": {
-      "hash": "2a545b4a7df76b10bb34cd7b751a2014c5acd05cced9b5b6a09ae0ede4cad0bd",
+      "hash": "a6ebe1d71f9ee1f15347c36172652eac4e1c46875315387aeebce4631ce94249",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:24.042Z",
+      "checked_at": "2026-12-15T06:11:16.314Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -158,15 +158,15 @@
       "hash": "48e2b54d6100e271e2af48d7a1c2645bdd0750e1f293eb73d6b61e1520e1e61e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:18.329Z",
+      "checked_at": "2026-12-15T06:11:10.575Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

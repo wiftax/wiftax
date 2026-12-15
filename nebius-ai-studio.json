@@ -1,108 +1,108 @@
 {
   "card": "nebius-ai-studio",
-  "updated_at": "2026-12-07T22:34:31.571Z",
+  "updated_at": "2026-12-15T06:11:24.708Z",
   "urls": {
     "https://docs.tokenfactory.nebius.com/api-reference/introduction.md": {
-      "hash": "afa23ab335391377b40656fb817e81127e7460412a7d5ac0580a9bd980a3188b",
+      "hash": "a25f9dc47e5d39c7def59080997093a1b76a9f346b0a8b1c14ff1996970492db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:50.477Z",
+      "checked_at": "2026-12-15T06:03:33.641Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.tokenfactory.nebius.com/quickstart.md": {
-      "hash": "97a68593a4b09defe5208577a6858ece1eef3b1a026f991c780486716c960ea3",
+      "hash": "089228899ba9457d809a36de6dc17df5353a9a074d876539d8b0ac6f926c71b6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:51.476Z",
+      "checked_at": "2026-12-15T06:03:34.642Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.tokenfactory.nebius.com/api-reference/fine-tuning/create-a-fine-tuning-job.md": {
-      "hash": "3760e3f8c67a56de538ef2cf19d788c26595da6fa3203d7ba5d8c4d8cf9fa0e9",
+      "hash": "373ad510c3a700230f9148934a1a76450b0ad95c72113332ef26a2695d6edde0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:52.477Z",
+      "checked_at": "2026-12-15T06:03:35.643Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.tokenfactory.nebius.com/ai-models-inference/observability-api-integrations.md": {
-      "hash": "09e9177b66a209914e0b64f74f436ae6e4db6466af1d509befe9101fedb27c50",
+      "hash": "7fb455b011cbabd8970b5547d87eab87233f199f73c4e4d051ff3bd803505921",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:53.478Z",
+      "checked_at": "2026-12-15T06:03:36.643Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.tokenfactory.nebius.com/api-reference/sandboxes/images/import-a-container-image-from-a-registry.md": {
-      "hash": "c3834b0da299c6e6b2c4c097da3d9d78152f10702996efc88a75bc92639fdce2",
+      "hash": "d411adce5806b002dc44b4821165640d0261bce57fa2c129cf0dc5be2fdac653",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:54.478Z",
+      "checked_at": "2026-12-15T06:03:37.644Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.tokenfactory.nebius.com/sandboxes/cli/commands/auth.md": {
-      "hash": "139ed8bb32ea0b09288ebbfce16960c172cdc4898172a8d213982d82e764d6d0",
+      "hash": "3c647dccbdf74f04e937f8eccdbc837b6ba8bb698fdf86f10cf9c09babd0e97e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:55.479Z",
+      "checked_at": "2026-12-15T06:03:38.643Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.tokenfactory.nebius.com/post-training/how-to-fine-tune.md": {
-      "hash": "0db55bdab5b73e848906e48b63c809a66b9e9143251aa46da8d26c1b9b6e1ed1",
+      "hash": "05e4e16eb9ff2071360f9fc95cf471c1b4d2702208822f0ba51fa8b67069bc92",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:56.479Z",
+      "checked_at": "2026-12-15T06:03:39.643Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.tokenfactory.nebius.com/sandboxes/mcp/tools/registry_auth.md": {
-      "hash": "534dbafd979fed98ecdb5ed6c8cb3374c5299ad28b1c195e95fb3488f5fd0529",
+      "hash": "ffcfe41a71142a197ae9cc8699f67d12e726be9e49023553bdb36c678c36bb9f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:57.479Z",
+      "checked_at": "2026-12-15T06:03:40.644Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.tokenfactory.nebius.com/ai-models-inference/dedicated-endpoints/custom-weights.md": {
-      "hash": "b929f710964566066d02ab730137e44556a7b350ac1091f6911b7f3275b4c5e4",
+      "hash": "a70a62ce0c43521a6e6ded8b171a0b9d30c54a4bb22022df1c95417302d2e90d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:58.479Z",
+      "checked_at": "2026-12-15T06:03:41.644Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.tokenfactory.nebius.com/sandboxes/start/set-up-access.md": {
-      "hash": "fdb4ab4322d0e678050e03e219dad1e9e264ba1c324c2e9f7c6996c93bc4a72f",
+      "hash": "07c468e445acc9f88eb52d680913a69649f36fb5b04b3757fa3f6c7d4b4b0b59",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:26:59.479Z",
+      "checked_at": "2026-12-15T06:03:42.644Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.tokenfactory.nebius.com/team-access/groups.md": {
-      "hash": "4596e417681f400fe16c2f7de682c603cdadce5155cdaedde8a3872092522a80",
+      "hash": "4d0dfd123dc1d18cf065e6f5e16e0f027de85c3ee15dfd26013f5b98248e63c9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:00.480Z",
+      "checked_at": "2026-12-15T06:03:43.644Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.tokenfactory.nebius.com/team-access/org-projects.md": {
-      "hash": "9befab63be18be308397d9c1beaf90ce701d9000f916b12d99a44299831d4b8d",
+      "hash": "c82bad1c254eae35346135d9ff31afa38c890f6c531e0fa9a328cc6b6d8b87fe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:27:01.480Z",
+      "checked_at": "2026-12-15T06:03:44.644Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

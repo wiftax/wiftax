@@ -1,12 +1,12 @@
 {
   "card": "zenity-ai-agent-security",
-  "updated_at": "2026-12-07T22:34:41.008Z",
+  "updated_at": "2026-12-15T06:11:35.532Z",
   "urls": {
     "https://raw.githubusercontent.com/zenitysec/boundaries-as-code-template/HEAD/README.md": {
       "hash": "e83c1050fe47c5ee7ee2cb812b2f194f06a6bea3be625156a57fa3666e8d7776",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:56.512Z",
+      "checked_at": "2026-12-15T06:10:48.825Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "f9a153c669bea2429e05866075b480e1c6e56f09af8b3ab7055532ff2010c724",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:57.512Z",
+      "checked_at": "2026-12-15T06:10:49.826Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "efcc00cba8ff11cd3f124faba59aa7bdd42ab3cad5c0ca7bcb7d33107f76c30a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:56.686Z",
+      "checked_at": "2026-12-15T06:10:49.024Z",
       "quotes_found": 0,
       "quotes_total": 4
     },
@@ -30,7 +30,7 @@
       "hash": "d78c3d4045249af08b233778666d65a83bdcea5d1e696d76e6f55d875f28701f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:57.565Z",
+      "checked_at": "2026-12-15T06:10:49.788Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "337f92d47221b0d2a774b5b3096dc7e18eca0cda9269b23f2504fdaa7e1834ad",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:58.564Z",
+      "checked_at": "2026-12-15T06:10:50.788Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "29ebc8f1bd80af82bd4537754a122f39bd63c830dfefcf122b926fdc520af286",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:33:59.564Z",
+      "checked_at": "2026-12-15T06:10:51.788Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "29ebc8f1bd80af82bd4537754a122f39bd63c830dfefcf122b926fdc520af286",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:00.565Z",
+      "checked_at": "2026-12-15T06:10:52.789Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "68936d5db8e70dd553e80ca59a46b42a8a81ba2e9c8c1e5b12fa272f328b9531",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:34:01.565Z",
+      "checked_at": "2026-12-15T06:10:53.845Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

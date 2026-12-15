@@ -1,28 +1,28 @@
 {
   "card": "axonius",
-  "updated_at": "2026-12-07T22:34:24.488Z",
+  "updated_at": "2026-12-15T06:11:16.831Z",
   "urls": {
     "https://docs.axonius.com/docs/axonius-rest-api": {
-      "hash": "a59ba4f219acf621b0b2b6299243b0192d19c2a33e501744f260f1280747f9a2",
+      "hash": "6c2aac9cb09b3a31e7202520bf660921eb4a1121578168dd0798589eb35fb2b9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:59.010Z",
+      "checked_at": "2026-12-15T05:55:43.206Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.axonius.com/docs/manage-service-accounts": {
-      "hash": "9c0b129ab0a590d93eaea431079af1db1142fc7b4c4d8bad78e7e05e3e2e359c",
+      "hash": "25707d303e669e566a7035ed9c5e2d15b31f32987cd39b9058b83d4353965a53",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:00.091Z",
+      "checked_at": "2026-12-15T05:55:44.206Z",
       "quotes_found": 11,
       "quotes_total": 11
     },
     "https://docs.axonius.com/docs/managing-api-settings": {
-      "hash": "7881c49464482575767470bef395030fc9de80305eaccf7c03efec4f8fb2e608",
+      "hash": "3ac15f00ff21ad31e334f4cbc6c8c207d0805d82858b73f7a97be128f7366f8b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:01.091Z",
+      "checked_at": "2026-12-15T05:55:45.206Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,79 +30,79 @@
       "hash": "241857054af0da1eca3aa7affbe32b154c2c7e1446e7fd7b9435bfb37a0ab77c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:01.207Z",
+      "checked_at": "2026-12-15T05:55:45.280Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.axonius.com/docs/connect-an-mcp-client-with-your-axonius-login": {
-      "hash": "1d99d4ec143198957e55154db474a880f78f7284929106a3668b8360801d71d7",
+      "hash": "584f0221fee44b3d43e1ae68f2d4ae38de8aabdb2f721726d658aff5bd8246f3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:02.091Z",
+      "checked_at": "2026-12-15T05:55:46.472Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.axonius.com/docs/connecting-the-aws-adapter-using-cf-organizations": {
-      "hash": "10a8640761a31bbdf74391a94b6bad7b553e1e6f2be42ec111f29d328e1b2361",
+      "hash": "9df369ffce5e2f51fc309a040c6ff03f7668392b6b58836eae8d2633a00140b4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:03.262Z",
+      "checked_at": "2026-12-15T05:55:47.474Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.axonius.com/docs/aws-parameters": {
-      "hash": "213d24f5a73e40ad0550104417baa81ec7e86a4c390914dfc91ba2a25b999873",
+      "hash": "4eb2d15e94445292755bde65679f2a055b4f9d344522121274deafbe641ddb3a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:04.262Z",
+      "checked_at": "2026-12-15T05:55:48.475Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.axonius.com/docs/azure-deploying-the-adapter": {
-      "hash": "c3ece1cf92bb3c46684e76c2023e4bf9e66eb8a98b31836600e6fdd5ffb7d794",
+      "hash": "4e899afd84cce51454b53b7ae2b9ccfc5e2535398ed6754062b85e677d3d2ce9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:05.456Z",
+      "checked_at": "2026-12-15T05:55:49.475Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.axonius.com/docs/connecting-gcp-in-axonius": {
-      "hash": "4a386b29488fa7d62a3269252070c95c969c05647a7a1372edbdda5b4f840541",
+      "hash": "ca362e33fdbc5263f0d40d2bda48258e241e0a4aa5d6e8b00240ae308f2df174",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:06.456Z",
+      "checked_at": "2026-12-15T05:55:50.475Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.axonius.com/docs/gcp-initial-setup": {
-      "hash": "7d5eee3e39c79a9f19e7063d8cc8cc47d82977ca26662bf57fb59ddf4f3a6d88",
+      "hash": "d716d4c6fa9e3ebcc1b625de3ffda3bd6ac426f6e981febcae1605b4d174af23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:07.455Z",
+      "checked_at": "2026-12-15T05:55:51.567Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.axonius.com/docs/github": {
-      "hash": "2be4e1eeb61aa29537669dbb7e748f74334254e7272f9d084137667d57f37b87",
+      "hash": "35fcc1ecbca613b09de89a7c8803b3db49d838723d83b4a4349433159e9dfadb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:08.577Z",
+      "checked_at": "2026-12-15T05:55:52.729Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.axonius.com/docs/okta": {
-      "hash": "515c253c909df73ac457314761cf08555686a501bd687413932684f71c7fd50f",
+      "hash": "6991018c3d473fce869555b850db3b5b1e4774b0e269a2a6ad1a4ef7e489d17c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:19:09.577Z",
+      "checked_at": "2026-12-15T05:55:53.932Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

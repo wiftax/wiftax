@@ -1,14 +1,14 @@
 {
   "card": "coupa-core-platform",
-  "updated_at": "2026-12-07T22:34:25.053Z",
+  "updated_at": "2026-12-15T06:11:17.500Z",
   "urls": {
     "https://docs.coupa.com/en/developer-documentation/the-coupa-core-api/oauth-2.0-and-oidc/openid-connect-clients": {
       "hash": null,
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 3,
-      "checked_at": "2026-12-07T22:20:58.691Z",
+      "fail_streak": 4,
+      "checked_at": "2026-12-15T05:57:42.181Z",
       "quotes_found": 0,
       "quotes_total": 4
     },
@@ -17,8 +17,8 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 3,
-      "checked_at": "2026-12-07T22:20:59.691Z",
+      "fail_streak": 4,
+      "checked_at": "2026-12-15T05:57:43.180Z",
       "quotes_found": 0,
       "quotes_total": 3
     },
@@ -27,8 +27,8 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 3,
-      "checked_at": "2026-12-07T22:21:00.691Z",
+      "fail_streak": 4,
+      "checked_at": "2026-12-15T05:57:44.180Z",
       "quotes_found": 0,
       "quotes_total": 3
     },
@@ -37,24 +37,27 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 3,
-      "checked_at": "2026-12-07T22:21:01.691Z",
+      "fail_streak": 4,
+      "checked_at": "2026-12-15T05:57:45.180Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://compass.coupa.com/en-us/products/total-spend-management-platform/integration-playbooks-and-resources/integration-knowledge-articles/oauth-2.0-for-call-outs": {
       "hash": "802033afbeb17bf59a0d044f8e2ec0f4497490152532fdaa35a9babaff788037",
-      "status": 200,
-      "ok": true,
-      "checked_at": "2026-12-07T22:21:01.455Z",
-      "quotes_found": 2,
+      "status": 403,
+      "ok": false,
+      "failure": "blocked",
+      "fail_streak": 1,
+      "last_ok_at": "2026-12-07T22:21:01.455Z",
+      "checked_at": "2026-12-15T05:57:43.824Z",
+      "quotes_found": 0,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,28 +1,28 @@
 {
   "card": "gong-platform",
-  "updated_at": "2026-12-07T22:34:28.185Z",
+  "updated_at": "2026-12-15T06:11:21.042Z",
   "urls": {
     "https://help.gong.io/apidocs.md": {
-      "hash": "8b6d5bb09f1e56ca8b4e0c67cccd6a64340808bd31eca570046c23818c085b74",
+      "hash": "68838aa1198caeed6db4481c2148a58ab4067c3a4cd52bc173ddf34e4c1845fc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:46.114Z",
+      "checked_at": "2026-12-15T06:01:29.955Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
     "https://help.gong.io/docs/create-an-app-for-gong.md": {
-      "hash": "034acaae268fc0c93807b94be19433b5008a5f13d95b1a5e8b1d221c822f410a",
+      "hash": "24e12810190f9cb47f60f8148b752e6ce857bfab301898bf4b27870289b8c340",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:47.114Z",
+      "checked_at": "2026-12-15T06:01:30.956Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://help.gong.io/docs/what-the-gong-api-provides.md": {
-      "hash": "004c2ba97643d1f342049fab0d34c7bca745a5cef9146da199155d05ebac1244",
+      "hash": "1e5cdf2cbbcae1dba07fd2f86a0338445bc90e715fd82a5a139d09586ac4ad2c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:48.114Z",
+      "checked_at": "2026-12-15T06:01:31.956Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "5fe3f01653229e0ee32505afab1b6b5ab1aa07b07fa90d2e1429f19d0e422229",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:49.114Z",
+      "checked_at": "2026-12-15T06:01:32.956Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "243c87d5a88a402bfa2794b9f18dff3abd4d526754a1a85565ca1f47f0dccb72",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:50.114Z",
+      "checked_at": "2026-12-15T06:01:33.956Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,15 +46,15 @@
       "hash": "d1c929dc5948a826adb56b3906363ca43093c8aa203b19e849dd1f1df7734d1d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:51.114Z",
+      "checked_at": "2026-12-15T06:01:34.957Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://help.gong.io/docs/receive-access-to-the-api.md": {
-      "hash": "34875707d4a5810ab0348899b6a979b994ee43bdda9e5898e458212aabbc5b71",
+      "hash": "f5c7164da54720206e6c9866bf68cbc3f01b5bf53385afe7b0e2de4426c9c839",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:52.114Z",
+      "checked_at": "2026-12-15T06:01:35.958Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -62,15 +62,15 @@
       "hash": "56fbf4fcd7ca223badf2aa32d7a4b485df325244d378b7b642e6ef275ef67c80",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:53.114Z",
+      "checked_at": "2026-12-15T06:01:37.059Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

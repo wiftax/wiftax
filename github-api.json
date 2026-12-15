@@ -1,44 +1,44 @@
 {
   "card": "github-api",
-  "updated_at": "2026-12-07T22:34:28.166Z",
+  "updated_at": "2026-12-15T06:11:21.020Z",
   "urls": {
     "https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-an-installation-access-token-for-a-github-app": {
-      "hash": "8c55cc4ba5a3cec3f75038fbfbd2ae8368b4e605287b579a4f243056405c96b4",
+      "hash": "04a9aa99f0a1a7e39c466c7af0166dd77aeeccae973ae3e548fa7c78e95be3f1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:39.126Z",
+      "checked_at": "2026-12-15T06:01:22.948Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/managing-private-keys-for-github-apps": {
-      "hash": "d02f90a81ba1092d246ba406d3897ee3d40e6f8f8a64c36f2d5bd5d0084fa163",
+      "hash": "572147a1b0a3f37818117aec65d21c18443c838e52a3e596d34b9c89a80036a4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:40.127Z",
+      "checked_at": "2026-12-15T06:01:23.949Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens": {
-      "hash": "0bd403be512247c8e68f3f0deaeae2cbc24f24a5484e2d96da4094aa4aca2a0d",
+      "hash": "1e7b302eae95a6de2382a19c3aa4d6e78de62b9e8f6b4710cd3640c226af2d89",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:41.126Z",
+      "checked_at": "2026-12-15T06:01:24.950Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect": {
-      "hash": "94e0fcee98f72b00afac7e2f322e47370642bd3cf389294ac4c6e858bd95d3c5",
+      "hash": "9f5847ee84b5c94a526731d343bb8701d72c927424bf0acd22bf81284eb7d1d7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:42.127Z",
+      "checked_at": "2026-12-15T06:01:25.949Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/setting-a-personal-access-token-policy-for-your-organization": {
-      "hash": "7b98fbd8516c61746ff5a33c09176daa1e3b89421976d8c700ed3fa2f2a0a545",
+      "hash": "dd7abebe8c6f1d264d9249978e47bd68c054c0e74b8c70ad4112ccaff5660de6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:43.129Z",
+      "checked_at": "2026-12-15T06:01:26.960Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "d8ce3eb5901bad2ffaca4080c3ac9c973814001341aed1fb44a285828b27d84a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:44.129Z",
+      "checked_at": "2026-12-15T06:01:27.960Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,23 +54,23 @@
       "hash": "185591f3b791e5f46190af3c76211290eeb8092665be30deb0edefc4a70c82d9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:45.128Z",
+      "checked_at": "2026-12-15T06:01:28.962Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation": {
-      "hash": "cbc65c7febfcc437c5c7182e8d64b20b8f22988b3b4f09f139658c34086218c3",
+      "hash": "369ca593ce42cb8748da75df16ad841c69465802971700c89412b621b23547df",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:24:46.129Z",
+      "checked_at": "2026-12-15T06:01:29.962Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

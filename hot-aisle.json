@@ -1,68 +1,68 @@
 {
   "card": "hot-aisle",
-  "updated_at": "2026-12-07T22:34:28.257Z",
+  "updated_at": "2026-12-15T06:11:21.123Z",
   "urls": {
     "https://admin.hotaisle.app/api/docs/swagger.json": {
-      "hash": "4ef804d3a1779cb835659953f94e1033d360c296cb719298a435797487eeb51d",
+      "hash": "a86f587dd38c443941c2e6931eeb5566052b32fda03352ba146acc04710459a8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:08.019Z",
+      "checked_at": "2026-12-15T06:01:52.206Z",
       "quotes_found": 8,
       "quotes_total": 9
     },
     "https://github.com/hotaisle/hotaisle-cli": {
-      "hash": "b0f7c57e8f7fcf44575c2c7e493ef40ac6287ba4b2f117f3e0a08e434e6c3543",
+      "hash": "5dd3d30750f45610db53f1b4e4b3b8762e2d564419cfd9854785c74138064413",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:08.427Z",
+      "checked_at": "2026-12-15T06:01:52.383Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/hotaisle/hotaisle-cli/main/internal/config/config.go": {
-      "hash": "fc2518bd46093787bb728b4b9923da633b79a03df467081063d2b6179222ed1c",
+      "hash": "313a203a1898d5f9dd1a29bf6d13970ebc46b34c537a1d3684f7418d3595320c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:09.028Z",
+      "checked_at": "2026-12-15T06:01:53.024Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://hotaisle.xyz/quick-start/": {
-      "hash": "3756c86c8120731411af5c256784d0277d3c0db7b06879dec074035bd2b46eef",
+      "hash": "843aead92979ffbcad521304755b4af3d15cffe603ea9ec1bf6597dd1c97d791",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:09.245Z",
-      "quotes_found": 2,
+      "checked_at": "2026-12-15T06:01:53.090Z",
+      "quotes_found": 1,
       "quotes_total": 2
     },
     "https://dstack.ai/docs/concepts/backends/": {
-      "hash": "b59184d3772da6b04e97eeb7e17befb4c6144c1552fe43b3e6ad1bdc2bc41150",
+      "hash": "46127e9903e24d3e6c2781b6daf1555927262f4ae52a38a1b05575b686c32ac5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:09.512Z",
+      "checked_at": "2026-12-15T06:01:53.234Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://hotaisle.xyz/policies/shared-responsibility-model": {
-      "hash": "aac39391ba487a9dd6e3f2603be35e8f21218fc136f9bb41a232aeed6ec782ee",
+      "hash": "645de62493557b7e6cec8c448c0c0c5c63d88dce394dbd37c5b6872240bc6c30",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:10.246Z",
+      "checked_at": "2026-12-15T06:01:54.090Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/hotaisle/hotaisle-cli/main/cmd/cli/command_user.go": {
-      "hash": "f13114d1d0f8357f097bf42b34f2bcd2d162486317a81ff5f358e79bb3271aea",
+      "hash": "e7c26ba828138a2832229ce8db918c0af1c1d71de94b98b1ea5bbde961c6cb71",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:25:10.029Z",
+      "checked_at": "2026-12-15T06:01:54.024Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

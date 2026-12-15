@@ -1,68 +1,68 @@
 {
   "card": "coreweave-object-storage",
-  "updated_at": "2026-12-07T22:34:25.049Z",
+  "updated_at": "2026-12-15T06:11:17.495Z",
   "urls": {
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity-federation/configure-wif-for-object-storage": {
-      "hash": "4dda358272df4e83f271f322de58f1116c16102a6e3fdf337ed5e6a8a1bbea74",
+      "hash": "5bbe04b1bee71448751b533f94fda401af230affb8256d452da7006ecec82fd2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:59.669Z",
+      "checked_at": "2026-12-15T05:57:42.614Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/about": {
-      "hash": "a9a15922cae2ce7d3a127e08c52cc3d2b4eceecd775fa87763354cfc2aeb2520",
+      "hash": "0135176edb2c7a04d3effbfed2f918f32623d6b97c54249b5f2c2570a89a2665",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:00.670Z",
+      "checked_at": "2026-12-15T05:57:43.614Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/about": {
-      "hash": "09fa62a8b65fdef50facdd9f2f3341bd8ead601a514f1e292ea49a67f6af190d",
+      "hash": "26a2c05fb40e49cd9f61e0acc0d05d2606bd8a5ca7a6d6bf75a312389c385139",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:01.670Z",
+      "checked_at": "2026-12-15T05:57:44.615Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/workload-identity-federation/saml-workload-federation": {
-      "hash": "7df093857d982c15e62c178a902b89d649b2601bdb1f2c8e79205a487299f887",
+      "hash": "e224e6e49b264691d2c1ad6bc589b3d7365527f038eacde9de8b10e59151867e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:02.669Z",
+      "checked_at": "2026-12-15T05:57:45.615Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/changelog/release-notes/oidc-workload-identity-federation": {
-      "hash": "45746f814f9f22c7bce732d580d9060bc8b1a3b61784184e426dd7a16db352fc",
+      "hash": "74e2403b817577c3ae53cbd9fbe019ecb343fa9120806a5dd5276164a3c5edd6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:20:50.670Z",
+      "checked_at": "2026-12-15T05:57:33.612Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/products/storage/object-storage/auth-access/manage-access-keys/create-keys": {
-      "hash": "654198150f01c742a02d02bccfa4c2e962760700bc47d3f45e0895625f67aa8a",
+      "hash": "3bed4e94f2acb607e7b43d3c29f734de04e9c8cc3f9adbef6a860fe84cbd6137",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:03.670Z",
+      "checked_at": "2026-12-15T05:57:46.615Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.coreweave.com/llms.txt": {
-      "hash": "2d3448bf70965dbb6c8c018ee64952c1aa8cfa20e694a6e68e993ad2230e22dd",
+      "hash": "2fe7210686dea7fe9bc717aa3c5ebeab0f7b7f029122bb88be0918c9ab040c71",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:21:04.670Z",
+      "checked_at": "2026-12-15T05:57:47.615Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "e03933360a38e42173ca04919af85a91b17c5bb217ab39ae30c7497e51c15cda",
+      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-07T22:18:00.800Z",
+      "checked_at": "2026-12-15T05:54:45.739Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
