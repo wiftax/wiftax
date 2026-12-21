@@ -1,76 +1,76 @@
 {
   "card": "cisco-catalyst-sd-wan-manager",
-  "updated_at": "2026-12-15T06:11:17.152Z",
+  "updated_at": "2026-12-21T18:40:27.276Z",
   "urls": {
     "https://developer.cisco.com/docs/sdwan/authentication/": {
       "hash": "a43e66a610ba3d197f2052f30fcc20f5c0b70a3154714b999efaaa2a4a2ae36f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:55.056Z",
+      "checked_at": "2026-12-21T18:26:13.493Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://developer.cisco.com/docs/sdwan/validate-account-add/": {
-      "hash": "c1d94a9e6a8a2a80dd5a6062d1f60f17e9e464ac5c8a9bc1169b839d33afa898",
+      "hash": "b25c6682f60c66a06a2e196d8ead2f9dbff1ba11b2d180bc8fc161988e1c544c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:56.056Z",
+      "checked_at": "2026-12-21T18:26:14.492Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://developer.cisco.com/docs/sdwan/get-multicloud-external-id/": {
-      "hash": "aa11242de7b9d37561a6e46501a3c489d5745fd565a321a47e7c730531509a94",
+      "hash": "cdf54d391baddc4c1d6d5163f028cbc15ec339b51476d6e360733e39a6215f78",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:57.056Z",
+      "checked_at": "2026-12-21T18:26:15.493Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developer.cisco.com/docs/sdwan/retrieve-password-policy-from-global-settings/": {
-      "hash": "a1df40480e21dd08f599d2c11040018083ef33730901580d1242dcbc2e093ab2",
+      "hash": "8bdd8b4142a98dfe4286004bbaf19513e09bba075daebc975414c574c875d8fa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:58.056Z",
+      "checked_at": "2026-12-21T18:26:16.494Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developer.cisco.com/docs/sdwan/create-user-administration-user-group-1104/": {
-      "hash": "c3b79d2e1391a52b4d1090f8919b0aecacbf19c1e8c95fc10823a992e75a9290",
+      "hash": "b25dcbee051d9a9709778cf97dda23a096e31ce71d958888f237c0619fe2119c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:59.057Z",
+      "checked_at": "2026-12-21T18:26:17.494Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developer.cisco.com/docs/sdwan/update-password-administration-user-group-3103/": {
-      "hash": "e958a9579093e358cff8940325ece38a93a7eee093f7b1f0228c24dbe213781d",
+      "hash": "75fd93851b4c7c84923b2b7f8c67f66ffbbd4dc10421623572de6a014518a1ee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:00.196Z",
+      "checked_at": "2026-12-21T18:26:18.834Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developer.cisco.com/docs/sdwan/create-user-group/": {
-      "hash": "960e2d0ab3a45b36e2d7b24fa14ba522ee14ba292dce85c5a33597319795034a",
+      "hash": "0e2d1241590455df7b8ccac3712872a0e1b87576d536937db5b946c382fa8c47",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:01.196Z",
+      "checked_at": "2026-12-21T18:26:19.834Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developer.cisco.com/docs/sdwan/find-users-administration-user-group-1103/": {
-      "hash": "4ea7b2519fe716b4e223e1c2cd4d4055a2e390c31bce8d778697f39ee25f2421",
+      "hash": "14f3dee07743e3c986e9a42d49b93610626346c40b25790fd6972839919da002",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:02.361Z",
+      "checked_at": "2026-12-21T18:26:20.846Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

@@ -1,20 +1,20 @@
 {
   "card": "together-ai",
-  "updated_at": "2026-12-15T06:11:35.260Z",
+  "updated_at": "2026-12-21T18:40:46.912Z",
   "urls": {
     "https://docs.together.ai/docs/api-keys-authentication.md": {
       "hash": "12c499f83282be286de32de94923a1d3a989ef882623903daa6e80e83c149ed2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:54.047Z",
+      "checked_at": "2026-12-21T18:38:04.442Z",
       "quotes_found": 1,
       "quotes_total": 10
     },
     "https://docs.together.ai/reference/cli/getting-started.md": {
-      "hash": "a55c1742f5492b7da4a418765c131fbbcada288241723781694073ac4f58d22d",
+      "hash": "b7ddd733b71e6fb8c65f210b6d6d09968afa1048a720697a4758bca5f722c531",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:55.048Z",
+      "checked_at": "2026-12-21T18:38:05.442Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "83db298594a548753d6e3ab997a23fe938b7d8fe8b019a32da434077a1824b7c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:56.049Z",
+      "checked_at": "2026-12-21T18:38:06.443Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "10c37a4d8306600d49774f323615003f7b996841cea279381b07cf9db776b2c1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:57.049Z",
+      "checked_at": "2026-12-21T18:38:07.443Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -38,23 +38,23 @@
       "hash": "0c97eef0b1e3950373c43f410021ed43dc8e6abe36d6390156a63f87f9d23858",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:58.050Z",
+      "checked_at": "2026-12-21T18:38:08.444Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.together.ai/reference/cli/jig.md": {
-      "hash": "f311902211830d7a008f2b7462d559b3170d44c980cf1c52433c632438995b0e",
+      "hash": "3e16442abd4dafb027bb362a0993230e1cb0a36bc7684ab71611ab761872f34e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:59.050Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-21T18:38:09.444Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.together.ai/docs/cluster-oidc.md": {
       "hash": "a11c00fcd4a511389a71613443b1fc45868b06364d476e3b13599405521d6d65",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:00.051Z",
+      "checked_at": "2026-12-21T18:38:10.445Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "482c9abfd109fae7a92351e8162da707a824b49ff8ce816f47384a7b8dd39464",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:01.050Z",
+      "checked_at": "2026-12-21T18:38:11.445Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "7516f1a6fbc8fa8fed8c5ad524d8506979691ce13c0257b7a73fb93485cdcc6e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:02.050Z",
+      "checked_at": "2026-12-21T18:38:12.446Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -78,7 +78,7 @@
       "hash": "fec0d9a3876a42f4a58eb649c8adcab9bd9f49f1674e69f0aa353f1cb3a3474e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:03.051Z",
+      "checked_at": "2026-12-21T18:38:13.446Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "755987fbc2cdefb3c8df368789b3bcd20192ec97d3389cc9648f4e23db3fa33c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:04.052Z",
+      "checked_at": "2026-12-21T18:38:14.445Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "d687e00f5ba4a62a5f37cbbfd77dc6888b9340440360a5f050a3e5c7a105987e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:05.052Z",
+      "checked_at": "2026-12-21T18:38:15.445Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,15 +102,15 @@
       "hash": "0d7ec8c17a0edcf6156f7cea4c3f7d95341e12d71cec294849b357d0fe6a0d7e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:06.052Z",
+      "checked_at": "2026-12-21T18:38:16.446Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.together.ai/openapi.yaml": {
-      "hash": "7a981b88effb80e70983d927b755cea3ea0d9d59dd071b52df7705fd8c19743e",
+      "hash": "a5228a662d5ef2e19222bdeadc45f01cbdec50f3a9cdac73f157e1900d37bc7c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:07.053Z",
+      "checked_at": "2026-12-21T18:38:17.446Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
@@ -118,7 +118,7 @@
       "hash": "b22cf2a3aef46680ff04fbb6534b95e6dfd12f7ee6efece3f2ec88994fac7a4f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:08.053Z",
+      "checked_at": "2026-12-21T18:38:18.447Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -126,15 +126,15 @@
       "hash": "8d8cfd1e3b02bfbf1a144cf50b7aeac1e104f0c60d92a1b9006f00ee5987dac7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:09.053Z",
+      "checked_at": "2026-12-21T18:38:19.447Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

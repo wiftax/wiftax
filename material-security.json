@@ -1,20 +1,20 @@
 {
   "card": "material-security",
-  "updated_at": "2026-12-15T06:11:23.184Z",
+  "updated_at": "2026-12-21T18:40:33.951Z",
   "urls": {
     "https://docs.material.security/reference/api-v1/authentication": {
-      "hash": "21bd32a014bbf89a7d3313d62d2ebc39e174ed36a5efceefb5c964d65b56ddce",
+      "hash": "6e2c8572c0cd02e0cb34e3be3083a407529298e84f937d00b43b2c128ea34505",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:54.462Z",
+      "checked_at": "2026-12-21T18:32:11.802Z",
       "quotes_found": 8,
       "quotes_total": 8
     },
     "https://docs.material.security/reference/material-mcp-server": {
-      "hash": "bc0fa4c2e9479f1b792f086cdc6a7d49eee2947dfa8e552942f8528c3bc476d6",
+      "hash": "4ff844ef332e0b88515bac4afbc6fab67bf5b40972558b4b1026a2abab978a65",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:55.462Z",
+      "checked_at": "2026-12-21T18:32:12.802Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "b057149d1cd043c83cf397d217de4b6dc8d39a3f4a02616339c0aa266545894a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:56.461Z",
+      "checked_at": "2026-12-21T18:32:13.801Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,23 +30,23 @@
       "hash": "b89762afce015ef66537caedbcdefcf7b7afe3c88030e7a15800879558dfe7f1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:57.461Z",
+      "checked_at": "2026-12-21T18:32:14.801Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.material.security/getting-started/deployment-guides/your-first-30-days/1-connect-and-sync": {
-      "hash": "1424b871ddcf557ec101abb2b4b9ca4a9bc6156b4d8934ed4ca6aa47714ab04b",
+      "hash": "e4bbfa418cc449feadd492920c20ed6aedead18bcdc54314f0f503ec0463ecd5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:58.462Z",
+      "checked_at": "2026-12-21T18:32:15.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.material.security/integrations/integration-fundamentals/identity-integrations": {
-      "hash": "dffffdc10e026e16dfd239966e8787f7e4d22ee52158d1c4bdb04628330780c1",
+      "hash": "fe42a7ecd4d46bc4e2d16ab1a0c1ea66c0e1c8721b971b8fa604e2f96c352668",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:59.461Z",
+      "checked_at": "2026-12-21T18:32:16.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "674e2fca389104dd5dc0b2014a18b64221473aa9b1b9b996a87ca348c7ce1c3a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:00.462Z",
+      "checked_at": "2026-12-21T18:32:17.803Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "2a1ee30ab9912e05c19e4ebe72e189b8717ca1a1cddcbd27472c908383771870",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:01.462Z",
+      "checked_at": "2026-12-21T18:32:18.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "0dbed2aeb809365e537405da557a74c426ada2228e72fb98b3c77f74576d51b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:02.462Z",
+      "checked_at": "2026-12-21T18:32:19.803Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,31 +78,31 @@
       "hash": "c6f5c979d813ed1e4452c3d5e55cb763c84e30917d3456c87ce5944c60477842",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:57.662Z",
+      "checked_at": "2026-12-21T18:32:15.118Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.material.security/reference/api-v1": {
-      "hash": "54d30b180154952fab33945e1729afae56a03fdcda95530b1c4e06d3dafcd431",
+      "hash": "dccf540fbf9a0629b77f46a5041455d7ccfcefb5f9c65b396c4131595f067c02",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:03.462Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-21T18:32:20.803Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.material.security/administration/admin-roles/permissions-matrices": {
       "hash": "c6609fd26e04873734e97c9b9ecec96c5cd3ed5ee00e7a5f1964e49afe205582",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:04.463Z",
+      "checked_at": "2026-12-21T18:32:21.804Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

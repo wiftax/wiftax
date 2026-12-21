@@ -1,28 +1,28 @@
 {
   "card": "voltage-park-kubernetes",
-  "updated_at": "2026-12-15T06:11:35.429Z",
+  "updated_at": "2026-12-21T18:40:47.094Z",
   "urls": {
     "https://support.voltagepark.com/article/add-on-managed-kubernetes": {
       "hash": "80ae115dbdfa9edb37c82099d9bab7123396f029d8bd12762f226c0b0b5668b2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:10.044Z",
+      "checked_at": "2026-12-21T18:39:21.191Z",
       "quotes_found": 9,
       "quotes_total": 9
     },
     "https://cloud-api.voltagepark.com/api/v1/openapi.json": {
-      "hash": "e36c440a251b0c291d39cc052305dcd17cb0a25527c55ccb437be6019f30ee7d",
+      "hash": "353738f4697bf688456a44656e35518d35ca6496bcadc821af5d0bb46f2039b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:10.717Z",
+      "checked_at": "2026-12-21T18:39:21.890Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://kubernetes.io/docs/reference/access-authn-authz/authentication/": {
-      "hash": "e1e307970834c3e15a3a909d34667f3daf695e4b6318764234d9ce0c37e51614",
+      "hash": "b78d811185f5e40c590e0ecf65c1b5720a6dd760a71781d37eedc5ae9400e725",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:11.188Z",
+      "checked_at": "2026-12-21T18:39:21.991Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "cd41ee3e51c4727f75aa48c68afe137bf0ee2e604f92d517a8a19bc91438ed11",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:11.606Z",
+      "checked_at": "2026-12-21T18:39:22.369Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,15 +38,15 @@
       "hash": "8829246508ae81fab711bd2eade8a8474bb054dc167f6f95a0849d756ac9d2b7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:12.605Z",
+      "checked_at": "2026-12-21T18:39:23.369Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

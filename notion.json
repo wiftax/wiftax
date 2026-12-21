@@ -1,12 +1,12 @@
 {
   "card": "notion",
-  "updated_at": "2026-12-15T06:11:24.761Z",
+  "updated_at": "2026-12-21T18:40:35.577Z",
   "urls": {
     "https://developers.notion.com/guides/connections-and-tokens/internal-connections.md": {
       "hash": "7d133c462ede34bf8b6b3a5c22a47bf9435e92f4bc906caa79298e751ddd9828",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:45.816Z",
+      "checked_at": "2026-12-21T18:33:04.895Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "6b9674af4b9af249b7fe808ebadb2e57be1c416f65a1c0bc9f903495cd3db094",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:46.817Z",
+      "checked_at": "2026-12-21T18:33:05.902Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "cb013cc3b8b5b7e22f6a670f598cdaeb2ae4649e44ce860792a3acae4afc7bcd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:47.817Z",
+      "checked_at": "2026-12-21T18:33:06.902Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,7 +30,7 @@
       "hash": "142a9165c36b424b7f653da8eb2ac5ec82c5fea514b460113081b8edcb2ef482",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:48.890Z",
+      "checked_at": "2026-12-21T18:33:07.903Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,31 +38,31 @@
       "hash": "f62a64d988e6d2505979dc80f472adc80ad48aeab265ad500ff36ee5854befc1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:49.891Z",
+      "checked_at": "2026-12-21T18:33:08.903Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.notion.com/help/notion-ai-connectors-for-google-drive": {
-      "hash": "6731ac87be35cf88c6ed953fecc2eef3cfc4bf21785373e251892f78fa9004af",
+      "hash": "040eb8423216f11fa9f272f7a76439db73b0595fff146006ac9ff6a4d4085a03",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:46.984Z",
+      "checked_at": "2026-12-21T18:33:05.966Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.notion.com/help/notion-ai-connectors-for-slack": {
-      "hash": "e9cf22402df3d17073dd5275021e130cd39a02a9e3ba4605b3eef80ec35c33a6",
+      "hash": "02520c434673c43afdcfad1035d3c4937724a54a691dd185d5aa7e225e72a772",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:47.985Z",
+      "checked_at": "2026-12-21T18:33:06.967Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.notion.com/help/add-security-and-compliance-integrations": {
-      "hash": "4f35d40bdfcb2fd38d01dbad8b7a0db029b67ffb76c780637ae809df93ad1f91",
+      "hash": "b1ce68a9431fca14416722b8ce5dbdad0474c5c4cc60c1e3a6fa77865355bd99",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:48.986Z",
+      "checked_at": "2026-12-21T18:33:07.968Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,7 +70,7 @@
       "hash": "c5d1be40b0f4cab44fbd6d6171283eddc8bdb26eed31058b95d76187cb05c9ce",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:50.891Z",
+      "checked_at": "2026-12-21T18:33:09.904Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,15 +78,15 @@
       "hash": "bcb64370361a1601170e435137be4efc6c093ea21434cfba162946b12aab9e6d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:51.891Z",
+      "checked_at": "2026-12-21T18:33:10.904Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

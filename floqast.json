@@ -1,12 +1,12 @@
 {
   "card": "floqast",
-  "updated_at": "2026-12-15T06:11:19.928Z",
+  "updated_at": "2026-12-21T18:40:30.260Z",
   "urls": {
     "https://developer.floqast.app/guides/authentication.md": {
       "hash": "56341ce7bd9b00e322e9b82892fcfc9ace44f6312b49808872247f406aa93849",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:43.966Z",
+      "checked_at": "2026-12-21T18:30:01.069Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "0fdd8ad75bcaeaa62610384a9a2c2230d47e59a35609b152c568f0490012b1f3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:44.967Z",
+      "checked_at": "2026-12-21T18:30:02.069Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "50facdbb420c28ae8ae8ac1d197606c5b3107a9cbccf50e13413f3f6a87890d8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:45.967Z",
+      "checked_at": "2026-12-21T18:30:03.085Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "dbb172ceba547624af3eabc246a8eb3c946bad4919b5e67cd8038a442742fa11",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:45.036Z",
+      "checked_at": "2026-12-21T18:30:02.162Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "988077df1cb66e76340469c3aa4bbbf2a3ffeb5b25c449bab75f33cebd6d7ae7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:46.036Z",
+      "checked_at": "2026-12-21T18:30:03.161Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,7 +46,7 @@
       "hash": "ab209c1de0c858bd904524a18a1bd27d5cf6a3095ddfc46b6adce62509685e68",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:46.967Z",
+      "checked_at": "2026-12-21T18:30:04.084Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "1f58c1f26575e39300ac97ad6f861b0e1d96a43a3c2a7697c5aebb6cf70536b1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:47.976Z",
+      "checked_at": "2026-12-21T18:30:05.095Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

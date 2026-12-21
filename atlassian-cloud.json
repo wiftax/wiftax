@@ -1,28 +1,28 @@
 {
   "card": "atlassian-cloud",
-  "updated_at": "2026-12-15T06:11:16.800Z",
+  "updated_at": "2026-12-21T18:40:26.915Z",
   "urls": {
     "https://support.atlassian.com/user-management/docs/create-oauth-2-0-credential-for-service-accounts/": {
       "hash": "6b4d0abecd2b237eed237607225bbbeec186c0175daa4d70001f9dd6315b1f1c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:30.872Z",
+      "checked_at": "2026-12-21T18:24:50.174Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://developer.atlassian.com/cloud/admin/organization/rest/intro/": {
-      "hash": "54b98d1e76fd5c466bda39c2589f97c2fca254e2d3fd33359936c71b0230c539",
+      "hash": "db178363f9ef2d7098537a98243259fbafe3d20951a3b62970c31ddfb8dbad49",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:31.009Z",
+      "checked_at": "2026-12-21T18:24:50.266Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/organization-administration/docs/manage-an-organization-with-the-admin-apis/": {
-      "hash": "1d7f13141ee3d203de89db7b58464621cd65214cc92b3ae7497d3fde1b025a43",
+      "hash": "1a56b376465a56ba11eae72b299765cc4ef9fbe78b3ff251206e0a45408db450",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:31.873Z",
+      "checked_at": "2026-12-21T18:24:51.174Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,15 +30,15 @@
       "hash": "eaba6ac2001feb2a59f1fa698ca922a5a438524f7edadadcb487a3341da2dc52",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:32.895Z",
+      "checked_at": "2026-12-21T18:24:52.174Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://support.atlassian.com/cloud-automation/docs/configure-aws-iam-for-jira-automation/": {
-      "hash": "f9e23bf8bc8e97c03ba3758325fa7325810e06447eda07d3a41a57cf3579dd33",
+      "hash": "131a91e31e9129106b435f130333c43bd8378f198bab0d2d9265a65a12add778",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:33.895Z",
+      "checked_at": "2026-12-21T18:24:53.175Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,39 +46,39 @@
       "hash": "9b29a8fdf1f698410062d7338137c871f9a2ebe5ec84d004d2f3b5844a385a67",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:34.896Z",
+      "checked_at": "2026-12-21T18:24:54.175Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/cloud-automation/docs/use-jira-automation-with-microsoft-azure/": {
-      "hash": "eb4fced3d5306d60012af97c8a3bb6e83a258e2be8d2cc2bd0f1c53e218423be",
+      "hash": "4c56a345c92235a84cc115f8edc6b14e97ed72a159fecf83700bf73082055bfd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:35.897Z",
+      "checked_at": "2026-12-21T18:24:55.175Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/cloud-automation/docs/use-jira-automation-with-new-relic/": {
-      "hash": "06d902fb637df7c77bac5d7981a933c38a4024dd2b61ac48566f5415698bf0b0",
+      "hash": "bbf249c530dae8c18585ba1b7ecdb914ede24103ff118809abde7aaac6b16d03",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:36.898Z",
+      "checked_at": "2026-12-21T18:24:56.176Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/cloud-automation/docs/use-automation-with-workato/": {
-      "hash": "145b2b412597a083a3abbb5b780513bdb96cc1565abb465b8d5037a2a55ee237",
+      "hash": "fea391881fa2bf185933ded88e8e6d31eba00f826c9d8b416ae6c73fa5e812c1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:37.898Z",
+      "checked_at": "2026-12-21T18:24:57.176Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.atlassian.com/cloud-automation/docs/use-automation-with-okta/": {
-      "hash": "b62ca60933b3c3ee668d00e18c9c482f3d1d1bf4a9fe995a3deae2671a933736",
+      "hash": "6c26e14936c80d9d7dcf1dc933d8e2ed5d7c39d72d1fd30d0b4aa65c90711925",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:38.898Z",
+      "checked_at": "2026-12-21T18:24:58.177Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "efaf9e3d39190d451362c74db418c419afd1ed857e55a41228e60be450e853c8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:39.899Z",
+      "checked_at": "2026-12-21T18:24:59.176Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -94,15 +94,15 @@
       "hash": "507a2882beb065dc468fb43ef84c684364184b9b377541d4d1840ff85a7fca7f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:40.898Z",
+      "checked_at": "2026-12-21T18:25:00.177Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

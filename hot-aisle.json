@@ -1,20 +1,20 @@
 {
   "card": "hot-aisle",
-  "updated_at": "2026-12-15T06:11:21.123Z",
+  "updated_at": "2026-12-21T18:40:31.541Z",
   "urls": {
     "https://admin.hotaisle.app/api/docs/swagger.json": {
       "hash": "a86f587dd38c443941c2e6931eeb5566052b32fda03352ba146acc04710459a8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:52.206Z",
+      "checked_at": "2026-12-21T18:31:09.983Z",
       "quotes_found": 8,
       "quotes_total": 9
     },
     "https://github.com/hotaisle/hotaisle-cli": {
-      "hash": "5dd3d30750f45610db53f1b4e4b3b8762e2d564419cfd9854785c74138064413",
+      "hash": "460ee1f70c5f7769bbac08b3ee5cfbe126a5a0035bb6ebaecb1f02d240f04048",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:52.383Z",
+      "checked_at": "2026-12-21T18:31:10.173Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,23 +22,23 @@
       "hash": "313a203a1898d5f9dd1a29bf6d13970ebc46b34c537a1d3684f7418d3595320c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:53.024Z",
+      "checked_at": "2026-12-21T18:31:10.944Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://hotaisle.xyz/quick-start/": {
-      "hash": "843aead92979ffbcad521304755b4af3d15cffe603ea9ec1bf6597dd1c97d791",
+      "hash": "1308e314ba6028ba9a28789a2c94c71e5b3b6bac3e009d7a7d24c56d09655997",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:53.090Z",
+      "checked_at": "2026-12-21T18:31:11.019Z",
       "quotes_found": 1,
       "quotes_total": 2
     },
     "https://dstack.ai/docs/concepts/backends/": {
-      "hash": "46127e9903e24d3e6c2781b6daf1555927262f4ae52a38a1b05575b686c32ac5",
+      "hash": "7c2a0c825f6124b0adda0191db6a7fc60c11130186812d7fda1b857b66d6b7c5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:53.234Z",
+      "checked_at": "2026-12-21T18:31:11.101Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "645de62493557b7e6cec8c448c0c0c5c63d88dce394dbd37c5b6872240bc6c30",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:54.090Z",
+      "checked_at": "2026-12-21T18:31:12.018Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "e7c26ba828138a2832229ce8db918c0af1c1d71de94b98b1ea5bbde961c6cb71",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:54.024Z",
+      "checked_at": "2026-12-21T18:31:11.945Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

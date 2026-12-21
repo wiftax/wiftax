@@ -1,12 +1,12 @@
 {
   "card": "genesis-cloud",
-  "updated_at": "2026-12-15T06:11:20.368Z",
+  "updated_at": "2026-12-21T18:40:30.742Z",
   "urls": {
     "https://developers.genesiscloud.com/compute-api/": {
       "hash": "54d7df6e4144dabd928da4f63d610607584745a300cb57d6c5624212fee08577",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:11.759Z",
+      "checked_at": "2026-12-21T18:30:29.476Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -15,9 +15,9 @@
       "status": 429,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-12-07T22:24:27.904Z",
-      "checked_at": "2026-12-15T06:01:17.183Z",
+      "checked_at": "2026-12-21T18:30:34.916Z",
       "quotes_found": 0,
       "quotes_total": 5
     },
@@ -25,7 +25,7 @@
       "hash": "9d94358e715325f7008322e45c8f09e0182ecb4077e46f02b28d5d18d519047b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:12.037Z",
+      "checked_at": "2026-12-21T18:30:30.562Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -34,9 +34,9 @@
       "status": 429,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-12-07T22:24:28.905Z",
-      "checked_at": "2026-12-15T06:01:18.184Z",
+      "checked_at": "2026-12-21T18:30:35.917Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -44,7 +44,7 @@
       "hash": "172fe52c6c93609bead537ebfb456665f7f2f1d5446be8ef1cb5ede707def89c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:12.773Z",
+      "checked_at": "2026-12-21T18:30:30.691Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -52,7 +52,7 @@
       "hash": "09411771871e262447c266b02cec4e6539c54139c0c346e0d0c71ebeb95c4b80",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:13.773Z",
+      "checked_at": "2026-12-21T18:30:31.690Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -61,9 +61,9 @@
       "status": 429,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-12-07T22:24:29.905Z",
-      "checked_at": "2026-12-15T06:01:19.184Z",
+      "checked_at": "2026-12-21T18:30:36.916Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -71,7 +71,7 @@
       "hash": "d125ed737532ac6cd5bc65cd7485b4a275c8477b658cd047de11cff33fd18bde",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:13.037Z",
+      "checked_at": "2026-12-21T18:30:31.601Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
@@ -80,17 +80,17 @@
       "status": 429,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 1,
+      "fail_streak": 2,
       "last_ok_at": "2026-12-07T22:24:30.905Z",
-      "checked_at": "2026-12-15T06:01:20.184Z",
+      "checked_at": "2026-12-21T18:30:37.916Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

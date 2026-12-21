@@ -1,12 +1,12 @@
 {
   "card": "snyk-platform",
-  "updated_at": "2026-12-15T06:11:34.965Z",
+  "updated_at": "2026-12-21T18:40:46.601Z",
   "urls": {
     "https://docs.snyk.io/platform-administration/service-accounts/service-accounts-using-oauth-2.0.md": {
-      "hash": "bf3b6931e3ab4ae2f250031a6a44b4628dec66dc5b151c79e10bea9524ce664f",
+      "hash": "95c5a9a158ec0c1f332d51f92302dcd655582ee04ab56615337c5c3e9abfaec3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:03.316Z",
+      "checked_at": "2026-12-21T18:36:20.916Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,191 +14,191 @@
       "hash": "0bbd4db1bd9167d483de9d7e60cb08e129fddabf60c20dc330213118dbe4570d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:03.477Z",
+      "checked_at": "2026-12-21T18:36:20.994Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/platform-administration/service-accounts/manage-service-accounts-using-the-snyk-api.md": {
-      "hash": "5b9e1ff2f64599e31b039186118ce4514a9f8ff0a5a693a4ffcdf2aaafc1cfa6",
+      "hash": "2fbfa8567f06e996a4d8b0f441df3085352c0f16b612ea113414e2723b9d322a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:04.318Z",
+      "checked_at": "2026-12-21T18:36:21.916Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.snyk.io/developer-tools/snyk-cli/authenticate-to-use-the-cli.md": {
-      "hash": "325904849809255927e562f9f1780654ccf693e73961fb225d1fa656e6bc3b82",
+      "hash": "84a6528038a349cb2869ab34b099aec1b31e4924c0fab4edde2b558a9bc7cef2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:05.318Z",
+      "checked_at": "2026-12-21T18:36:22.918Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/developer-tools/snyk-cli/commands/auth.md": {
-      "hash": "91cee36e60071075f07edc3fab530684e7f37bcd55cec3b646887cbc94425783",
+      "hash": "6d6fa8991bd0a88fb59de4dcb1596e344b8eee11bb8e4cedf84c5753a432e034",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:06.318Z",
+      "checked_at": "2026-12-21T18:36:23.917Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.snyk.io/developer-tools/integrations/snyk-ci-cd-integrations/github-actions-for-snyk-setup-and-checking-for-vulnerabilities.md": {
-      "hash": "8933ea57c23d1cdd5d926a1221b0db6a67f7e64f1be289896f363ec9c28df984",
+      "hash": "5dd519c45d338ab40e7998e32a60cf8a3237143ccead8dd750c95fb9c8bf63ab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:07.317Z",
+      "checked_at": "2026-12-21T18:36:24.919Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/developer-tools/snyk-api/authentication-for-api.md": {
-      "hash": "4e8b1feee42cbf18ea670eb88a65ec077c176302e157cdc88be172f781c54527",
+      "hash": "8b492d9f31ed282bd124cba0eae299987fe5ab7050ca0902ea5be415cc40ea4e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:08.318Z",
+      "checked_at": "2026-12-21T18:36:25.918Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-iac/cloud-platform-integrations/aws-integration/aws-integration-web-ui/step-2-create-the-snyk-iam-role.md": {
-      "hash": "539f02d3f0f8d30ed6a18d926518b3419ea2627dfab6fa55ee010c5092dacc0b",
+      "hash": "89bb8fe540e8eb200556ea8b445685a9168aee7a472e52c027b61cab9fd1ed01",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:09.318Z",
+      "checked_at": "2026-12-21T18:36:26.918Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-iac/cloud-platform-integrations/azure-integration-for-cloud-configurations/azure-integration-web-ui/step-2-create-the-entra-id-app-registration.md": {
-      "hash": "0a2bad9441cab417b7c93ec041f85e998eae30779ebaf28964891b4379649414",
+      "hash": "e19036bafd2ee152b305f5dca97fb67e664ff517b8d5ed884c6eee9ded5ea900",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:10.319Z",
+      "checked_at": "2026-12-21T18:36:27.918Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-iac/cloud-platform-integrations/google-cloud-integration/google-cloud-integration-web-ui/step-2-create-the-google-service-account-web-ui.md": {
-      "hash": "b6ed6e1b4786e4a945bbba6ffd5617705a45c6cd45eee2968cf95c11d3723c33",
+      "hash": "8a3ce457f2f5d00eec1c2c92e25fcf50b10c9f5268f745211b5cba63a84ab5e9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:11.320Z",
+      "checked_at": "2026-12-21T18:36:28.918Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-container/container-registry-integrations/integrate-with-amazon-elastic-container-registry-ecr/add-more-organizations-to-your-aws-iam-role-for-snyk-authentication.md": {
-      "hash": "58ace6e4241ae6fd5389797ee6fd889634e8793fa30dfbde20c86226e0b66159",
+      "hash": "2475df4573afa3a4513d93ee3c133ab49581c4cb8054b626f5d6d5f4796a0dd3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:12.320Z",
+      "checked_at": "2026-12-21T18:36:29.919Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/developer-tools/integrations/scm-integrations/organization-level-integrations/github-cloud-app.md": {
-      "hash": "2c87804ee60f42fa435648f7e863ccaa4b89fdc2c710c7cd0c0092816257ccc2",
+      "hash": "e8848cc77a2991e3129972e2d672720522457d44a97275353ab8e440dd788196",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:13.319Z",
+      "checked_at": "2026-12-21T18:36:30.920Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/developer-tools/integrations/scm-integrations/organization-level-integrations/bitbucket-cloud-app.md": {
-      "hash": "63d1520fd6e86d0f81b0a859b09b8a156fcac4b5db20695da2ab3eab1d7dcca5",
+      "hash": "08f2c976547cb1d34559c077c10ece2332db6739ada140e4ceacb9e58e90a2d9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:14.320Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-21T18:36:31.921Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.snyk.io/developer-tools/integrations/scm-integrations/organization-level-integrations/github-enterprise.md": {
-      "hash": "c8b5e046a82dfef46379c5a7a8d3b739b12ec462d952e3e732400f504c1a7d76",
+      "hash": "cec253f6bc32ef3c9d98bd55e9846da26bd2408e032681b262786dbf571309a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:15.320Z",
+      "checked_at": "2026-12-21T18:36:32.922Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/developer-tools/integrations/scm-integrations/organization-level-integrations/gitlab.md": {
-      "hash": "8252079ff077348c8b0820f74cc24c2a7abd80d33dd13aa4569d3e928dd2ca21",
+      "hash": "19d17a43107843cc16ce8e6712b9e25b5f65c1e065b63373f0532b5e89720709",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:16.321Z",
+      "checked_at": "2026-12-21T18:36:33.923Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/developer-tools/integrations/scm-integrations/organization-level-integrations/azure-repositories-tfs.md": {
-      "hash": "07c3965ec84f711b41e86332c55352246c1bd25a71d01edd08bea1c2d72d33ad",
+      "hash": "90b3132a5715846e81fd29215eca60ed84c3a92fcf6b0454ef5b7b8ed555ba26",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:17.321Z",
+      "checked_at": "2026-12-21T18:36:34.924Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-container/container-registry-integrations/integrate-with-google-artifact-registry-gar.md": {
-      "hash": "a7f630c8a67df33be124f3634ed4e6bd64803813daea398f3fcd90a8fe351aa4",
+      "hash": "c3c58aec4a2787f84c3159daacd5a54e130f08b4aeadbb8bec87caf65b998064",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:18.322Z",
+      "checked_at": "2026-12-21T18:36:35.925Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-container/container-registry-integrations/integrate-with-microsoft-azure-container-registry-acr/configure-integration-for-acr.md": {
-      "hash": "ecc1c181fe1499bd1cc1e270b58a3710a85d3da1d449d171470cb21c4a883642",
+      "hash": "c066673dbf8c1eeaf4655b6f675548608ae3bb85d65483cc35a2b6b3cd072e3e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:19.323Z",
+      "checked_at": "2026-12-21T18:36:36.925Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/scan-fix-and-prevent/scan-with-snyk/snyk-container/container-registry-integrations/integrate-with-docker-hub/configure-the-integration-with-docker-hub.md": {
-      "hash": "cf65cfde713837ed2071990c20b013edf65ad739992d9d85b751e174e82b2822",
+      "hash": "1ae1ba4dd824721556a3a6966c0b366be520886a07eb1507781395464939566f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:20.323Z",
+      "checked_at": "2026-12-21T18:36:37.927Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/platform-administration/snyk-broker/classic-broker/prepare-snyk-broker-for-deployment/obtain-the-tokens-required-to-set-up-snyk-broker.md": {
-      "hash": "ff0e92ed4fef68b1eb26c7e74c55962119d28612d30b883e9c20bb0d26dcf378",
+      "hash": "638efc55016ad7968bc48c3cc9275e8e64a538d7b2d1893ee58a5681d062e989",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:21.324Z",
+      "checked_at": "2026-12-21T18:36:38.929Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/platform-administration/service-accounts/choose-a-service-account-type-to-use-with-snyk-apis.md": {
-      "hash": "6af85deecd55b4e8581018185bb594ca61d8b2b82bdeefdc183a7353146d1154",
+      "hash": "f4eeddc5eb072a659a9f790732b3f560e39ada51456df1d3898e94915df8ce0a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:22.325Z",
+      "checked_at": "2026-12-21T18:36:39.930Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.snyk.io/developer-tools/snyk-api/authentication-for-api/personal-access-tokens-pats.md": {
-      "hash": "0c3069c1b325a440e035491866b03a737f2ba3696b05f546775290a1bd9e02e8",
+      "hash": "4b2a1dc43d122a1748b8fe26b377ff8c6e2906edecbf7b0683a999ac5770dc7d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:23.325Z",
+      "checked_at": "2026-12-21T18:36:40.930Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.snyk.io/platform-administration/service-accounts/service-accounts.md": {
-      "hash": "5f7e71694c6a0b8f0d884ff8e9bbed633ed5d6abdf275fbae4bfe0e08c3177ac",
+      "hash": "0ee945c4a000d6beabfb1affa4f4d338e3bb1ae13a04ae7a4a332d4979d50e60",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:24.326Z",
+      "checked_at": "2026-12-21T18:36:41.932Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.snyk.io/llms.txt": {
-      "hash": "83e45b7600c1c9f0599cdbd9beafe9a3a439b10572f182a639de4e697d10653f",
+      "hash": "2495670ba84f13b98f5471cac50fad1d487df61492c4297b8859a3d7cef743cf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:25.327Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-21T18:36:42.932Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,124 +1,124 @@
 {
   "card": "azure-entra-workload-identity",
-  "updated_at": "2026-12-15T06:11:16.907Z",
+  "updated_at": "2026-12-21T18:40:27.025Z",
   "urls": {
     "https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation": {
-      "hash": "1f017e03a58a9057cdd2a1af3e743f9cf62ac50a39addd647775ebad32558d17",
+      "hash": "ae932f109c1d092658ce461b6598e01ec1cee9558459ffdc818e4e5aaef165af",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:38.377Z",
+      "checked_at": "2026-12-21T18:24:57.661Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-create-trust": {
-      "hash": "afcc283b5c58f2fcc147b34a56a98cef21026f2a76883877e1a9c36aae3ff33a",
+      "hash": "a7fb069348bb1cdd2a8f4e7c3f479346e3243d0be12daace891b5e35337a918c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:49.602Z",
+      "checked_at": "2026-12-21T18:25:08.995Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-considerations": {
-      "hash": "1c39ba420f06f111305685d6431b2b2d48cd99c0f566ceba99c04b982db01efc",
+      "hash": "03f94b1bfa80a4e8f09484c6ae9487d61b630a01e504d66eaf4fef3cb549ee4a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:50.603Z",
+      "checked_at": "2026-12-21T18:25:09.995Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-use-vm-token": {
-      "hash": "85714d3ecffd1d4f8f89ea9aec2d16a9ec59251404e94689607a89a42955b306",
+      "hash": "5d363dc82650c9fb1b0ea00af5ce0a6ffa80ed87af453c2038270a63cb151e9f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:51.603Z",
+      "checked_at": "2026-12-21T18:25:11.206Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation-config-app-trust-managed-identity": {
-      "hash": "9357877f9e103f36517b1693d5368d0581c99aa3492eb443d743796c9338c50a",
+      "hash": "bb9309db222ff05b015a483df5e5994329bd48b2e5f634686147f29c387f0256",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:52.729Z",
+      "checked_at": "2026-12-21T18:25:12.207Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.cloud.google.com/iam/docs/workload-identity-federation-with-other-clouds": {
-      "hash": "f36fc8ff3a77b5d75cc00613e71ee9e3e2d605bda71beb7d4f1104ac4fba8c01",
+      "hash": "6500fbfc6c11fdd5e06dd6add833738beff08dec879fcd7b8018b494559a044a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:39.160Z",
+      "checked_at": "2026-12-21T18:24:58.412Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-credentials": {
-      "hash": "c81ce0a6f7958fac41cbfb05ceb7be5b4501f89a04e92f9e33b1f2e265ec09a6",
+      "hash": "6ddc8e74194c1ca3252e00bd37f4ea62d428835fe5940c5cca35ec5be8367d0c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:53.933Z",
+      "checked_at": "2026-12-21T18:25:13.273Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://learn.microsoft.com/en-us/graph/api/application-addpassword": {
-      "hash": "198d929a0c08ced4a71f00ff5dae05dbdfee1cf295a111820e5437a2c70714ce",
+      "hash": "84738bdf7c4041ec5b6332bf5289b66b7184a40f8556ac0dec742b53fa7e7845",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:54.933Z",
+      "checked_at": "2026-12-21T18:25:14.274Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://learn.microsoft.com/en-us/graph/api/resources/applicationauthenticationmethodpolicy": {
-      "hash": "26c1b095a1661e37bd9d2b12264553160a1882109a854f1339be6875e0707e36",
+      "hash": "55afad818e66b7ca280c0fb25ddf7c00661c5fe30272ffafea336f386d670206",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:55.934Z",
+      "checked_at": "2026-12-21T18:25:15.349Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://learn.microsoft.com/en-us/graph/api/application-removepassword": {
-      "hash": "8d966fcb8e68040ee0a72aaa92cae6147422a79d54022e0f3ac8b570b709c595",
+      "hash": "d80acadd70738d68e1e3f6b752b639196c84c1333f7b976664ce3c9ea346e985",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:56.935Z",
+      "checked_at": "2026-12-21T18:25:16.349Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://learn.microsoft.com/en-us/azure/role-based-access-control/overview": {
-      "hash": "55a37d729922c67a31d0eada708cd4104ba1c5f0038291902ada5265593c2a76",
+      "hash": "09430a4d4b83de42c170a72c43b8272db068bdbeef9686a075d7c1c39162a0e5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:57.936Z",
+      "checked_at": "2026-12-21T18:25:17.349Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://learn.microsoft.com/en-us/graph/api/resources/signin?view=graph-rest-beta": {
-      "hash": "7b240969003ff9fc7f614228f97b8e340f4b41b9d626c0b96d31bf72ea1804cd",
+      "hash": "0d4d9d115a25c810ca0581036699bc37d81ca60690db07feb287cd452533fc5b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:58.937Z",
+      "checked_at": "2026-12-21T18:25:18.351Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/recommendation-remove-unused-credential-from-apps": {
-      "hash": "7cedc741bb317f9028e83279192828171dea4cfda5981706c721b14a75f53a82",
+      "hash": "fb90b4ab8d75420e06c5eb19def7b12010be884924756715dcbba4c76b4b28ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:59.937Z",
+      "checked_at": "2026-12-21T18:25:19.352Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://learn.microsoft.com/en-us/entra/id-protection/concept-workload-identity-risk": {
-      "hash": "def76aec92bb088c66fbe57b85ea101bd3c454cd326db13ef9a83f12bb2fd3f7",
+      "hash": "224fcef4c36973d537c8358735ebde89af8d472948ded6a84b1e7d0886912aef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:00.938Z",
+      "checked_at": "2026-12-21T18:25:20.353Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

@@ -1,28 +1,28 @@
 {
   "card": "kyriba",
-  "updated_at": "2026-12-15T06:11:23.123Z",
+  "updated_at": "2026-12-21T18:40:33.880Z",
   "urls": {
     "https://developer.kyriba.com/llms.txt": {
-      "hash": "a16259a221fa138a1dcbdb9ba02c46d48e326f10b568e623d297752256d103b9",
+      "hash": "41ecccbd21454c8e7a550be7c1fa0fd1c129bc71e4c065f36759014dd63c75ba",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:43.220Z",
-      "quotes_found": 2,
+      "checked_at": "2026-12-21T18:32:00.321Z",
+      "quotes_found": 1,
       "quotes_total": 2
     },
     "https://developer.kyriba.com/static/llm/skills/kyriba/SKILL.md": {
-      "hash": "a2a08fa2c8ece4bb95cc0f005f8d1673e2f05683738e66688a47b05a56a44915",
+      "hash": "e1f5e9a841be59973ad1d6e0984dcebab620a389a2d5284af986095dda4758e6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:44.220Z",
+      "checked_at": "2026-12-21T18:32:01.321Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cloud.google.com/chronicle/docs/ingestion/default-parsers/kyriba": {
-      "hash": "eece6e7a49043a55e3f806fbb2728ce731fe3aee4b57b95e205c44859adc81ac",
+      "hash": "50caae6219563a6f4dec69b568392986ab0458a1ea31d498c8c9364e454cc8d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:43.546Z",
+      "checked_at": "2026-12-21T18:32:00.747Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,7 +30,7 @@
       "hash": "4aba5e3c4cb8b6e587d680d599f67583a4429cb79e2756663168ce049061a592",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:45.220Z",
+      "checked_at": "2026-12-21T18:32:02.321Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "758b27a605ee948523dbf5016a37b197310b847f9ae74cb0021d34a5ca47cd76",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:46.221Z",
+      "checked_at": "2026-12-21T18:32:03.321Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "6921e13662123eb536cdcfec4e3304055f1dea61112c0a5d72e8624e622735dc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:47.221Z",
+      "checked_at": "2026-12-21T18:32:04.320Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "7fe8cc7b7018ce4e1f9ceb9ecc9e27fb71925ddb5ea47667d4adac50099822d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:48.222Z",
+      "checked_at": "2026-12-21T18:32:05.321Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

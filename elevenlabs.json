@@ -1,108 +1,108 @@
 {
   "card": "elevenlabs",
-  "updated_at": "2026-12-15T06:11:19.751Z",
+  "updated_at": "2026-12-21T18:40:30.068Z",
   "urls": {
     "https://elevenlabs.io/docs/api-reference/authentication.md": {
-      "hash": "95f76e45d5dbb8dda9bb8064a711dd992836ce187d772a1f94b7ba659d3ce291",
+      "hash": "b49975d4b1426011e542db371f10ef1ca656322205c8ec333ae39f6ac5e54787",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:20.933Z",
+      "checked_at": "2026-12-21T18:29:37.984Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://elevenlabs.io/docs/overview/administration/workspaces/api-keys.md": {
-      "hash": "1b68d7d7c17e649121ad5b2ff993f63a413f28990292a559b2ffe19ae4aa9812",
+      "hash": "7aa89671379368b85d732cb9b4960dd80b582cfc1f1b6b3c25cf919ca02bb324",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:21.933Z",
+      "checked_at": "2026-12-21T18:29:38.983Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://elevenlabs.io/docs/overview/administration/workspaces/audit-logs.md": {
-      "hash": "e46a37de8a92dd482cf69c8c5ff34ee7689ea924af7ea26d01facddc0a9bff28",
+      "hash": "ead62a8bf2364d04468c233cd5776677facb3b4b3503cf8a7b66a8045dff44fc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:22.934Z",
+      "checked_at": "2026-12-21T18:29:39.984Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://elevenlabs.io/docs/eleven-agents/customization/integrations/slack.md": {
-      "hash": "87ae995381909102cc553b19302779a9755466b3cbf83beaaaeadae18bd2b93c",
+      "hash": "69a3c6c299238e5f1a136ef85feb4017388942a9b589b687cda87ac26d21e4b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:23.934Z",
+      "checked_at": "2026-12-21T18:29:40.983Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://elevenlabs.io/docs/eleven-agents/customization/integrations/google_drive.md": {
-      "hash": "55882c9a850278a76fcdb8f5e77e1c1fbf9e9d054908a6d02794b20e8f9f3344",
+      "hash": "a18f19d903745963ce957ee2960ec0a73d6a3a6bc47bf0592ab28773c8344000",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:24.935Z",
+      "checked_at": "2026-12-21T18:29:41.984Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://elevenlabs.io/docs/eleven-agents/customization/integrations/zendesk.md": {
-      "hash": "5ebefee0195efb3b827fc72022efb7518df629cd9dc2e3c29ac9957caa473c54",
+      "hash": "fb3d742fc694f95417fb0accb0f67675308c6b4ac7b248f50dfdc9f580db8269",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:25.936Z",
+      "checked_at": "2026-12-21T18:29:42.983Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://elevenlabs.io/docs/eleven-agents/phone-numbers/twilio-integration/native-integration.md": {
-      "hash": "dd22e8efc62f737a546cb7d4987f644fa4d1b1cb5f4333b2c99737a0a36e5be3",
+      "hash": "bf003caa1f349e9a2249026c7cb5358e6f4de756471a4edbfc8ccc254f381040",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:26.937Z",
+      "checked_at": "2026-12-21T18:29:43.984Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://elevenlabs.io/docs/eleven-agents/customization/integrations/salesforce.md": {
-      "hash": "8138e34c5b3aaeb25f5a2597e74defe88e5c5e444bba115f97ef1d15cf611720",
+      "hash": "877533458dca2edbe60e89bd86d6f1c38a01bfe89ae6648ac75886c3c3ba415d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:27.937Z",
+      "checked_at": "2026-12-21T18:29:44.984Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://elevenlabs.io/docs/eleven-agents/customization/tools/webhook-tools.md": {
-      "hash": "6390278929349c7f739467ec12f436ba759534814eb6462dd5983ec2f2f18358",
+      "hash": "a538ed60ae0d1f2c4024e231a0434b12e208e4b0d159d97dc4a5cea569849414",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:28.938Z",
+      "checked_at": "2026-12-21T18:29:45.984Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://elevenlabs.io/docs/api-reference/service-accounts/api-keys/create.md": {
-      "hash": "35cebea201fb56bc695ac4f8800bbbb3af0204f890c96fa02376f99f76f894cc",
+      "hash": "c5045199e11a78d8c8ff5f07157c709d73c4533d665663724d89156b23d6a311",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:29.939Z",
+      "checked_at": "2026-12-21T18:29:46.984Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://elevenlabs.io/docs/overview/administration/workspaces/service-accounts.md": {
-      "hash": "fc2aeb59b6a51331bb63a581093e4611f193ee507dc4894e8bdadf5046d3aa03",
+      "hash": "82ccdefb8ba5987632afa8c5808ecdaec7e4a2229a3a47d2000e32c07eaa5f58",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:30.940Z",
+      "checked_at": "2026-12-21T18:29:47.984Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://elevenlabs.io/docs/api-reference/service-accounts/api-keys/list.md": {
-      "hash": "fad3af0e43af3b59875cd877352457d606087a59f807232eda1f9a2ece29a1d9",
+      "hash": "e16d229db8f0411e9fa6268239af6f467523be49c5ed284634b05ccdc02fb11c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:00:31.941Z",
+      "checked_at": "2026-12-21T18:29:48.985Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

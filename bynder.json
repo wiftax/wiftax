@@ -1,12 +1,12 @@
 {
   "card": "bynder",
-  "updated_at": "2026-12-15T06:11:16.976Z",
+  "updated_at": "2026-12-21T18:40:27.097Z",
   "urls": {
     "https://developers.bynder.com/getting-started.md": {
-      "hash": "1a59d29e0cc4c7c6f428da498e709b774b2dac7ba9f9a7ce7e26b8c00afec7f0",
+      "hash": "9dac735bfd149a02fc54920fe362ff06d19a6077c975cc8db443c0fd0d20a52d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:29.519Z",
+      "checked_at": "2026-12-21T18:25:47.957Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "dc17a780a90674b77ef84b7f49d0626c1820e1288d94817a2d89562219677623",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:30.047Z",
+      "checked_at": "2026-12-21T18:25:48.453Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "5f121363bb44a48e76c6c7921a8a86bcd1ca80032e3552cca4f4df3599899b41",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:31.047Z",
+      "checked_at": "2026-12-21T18:25:49.454Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "950e1e8c363f284837bca68aa506ee42d2b0901afb14ab5a3bcd3cde0c3a57c4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:32.047Z",
+      "checked_at": "2026-12-21T18:25:50.453Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,23 +38,23 @@
       "hash": "f8517e716859a68fe98d53a534de170b6645afc759cca14b0129f9f31c55c329",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:33.047Z",
+      "checked_at": "2026-12-21T18:25:51.454Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://developers.bynder.com/integrate.md": {
-      "hash": "0a48fe89d2a1c905c854bef176a777ca724b0d279250df4af366e4403c187b3d",
+      "hash": "df6059e89edd20c5b9f187f214530b098c8322a24cee378c5530edccf289cafd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:56:31.510Z",
+      "checked_at": "2026-12-21T18:25:49.894Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

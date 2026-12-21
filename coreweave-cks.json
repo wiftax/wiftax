@@ -1,28 +1,28 @@
 {
   "card": "coreweave-cks",
-  "updated_at": "2026-12-15T06:11:17.479Z",
+  "updated_at": "2026-12-21T18:40:27.619Z",
   "urls": {
     "https://docs.coreweave.com/docs/products/cks/reference/cks-api": {
-      "hash": "b95448e21bfd22807a2381f08eb39f2b611123c1ef95800ae54f1b9f250f6227",
+      "hash": "c0464e7dbfafb0a7daeb1816b6b553f4b9c1668eece318ee24d9671580dbfca3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:27.568Z",
+      "checked_at": "2026-12-21T18:26:45.283Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.coreweave.com/docs/products/cks/clusters/create": {
-      "hash": "9a84b7dc1517988d1f070fb8371aa5c33faa6b8cb58ad09eb2c8c0e5c395af79",
+      "hash": "6bdbd4d9d9ac7aa8b4c5d11d2af0c469148a2590a1b63de6ff721fab36a660c5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:30.611Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-21T18:26:48.284Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/changelog/release-notes/unmanaged-auth": {
       "hash": "ae339c7f2f55773726077eac001b60635dd22e1c0d0263c834cbf1b3df850fb5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:31.612Z",
+      "checked_at": "2026-12-21T18:26:49.285Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,31 +30,31 @@
       "hash": "0bd927bbba8c9aebabbe8ba4f37a97c1bc55b2b9d0f90880cce43acfae2f32ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:26.569Z",
+      "checked_at": "2026-12-21T18:26:44.282Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/products/cks/auth-access/workload-identity/introduction": {
-      "hash": "b09b57d03af00033b62a0a848fd1c39241525cdb0aef55805b81206184b5d87d",
+      "hash": "a9acf658a08d07c5e30aa72810c5f4e819b939ede43e2ef3f3f0d181f54aa0a0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:32.612Z",
-      "quotes_found": 3,
+      "checked_at": "2026-12-21T18:26:50.285Z",
+      "quotes_found": 1,
       "quotes_total": 3
     },
     "https://docs.coreweave.com/docs/changelog/release-notes/oidc-workload-identity-federation": {
       "hash": "74e2403b817577c3ae53cbd9fbe019ecb343fa9120806a5dd5276164a3c5edd6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:33.612Z",
+      "checked_at": "2026-12-21T18:26:51.286Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/products/cks/auth-access/managed-auth/kubeconfig": {
-      "hash": "5183985e77dae21b11252e4ce6e4c00223b4e9a6c4eb08ad375e3f830cc52c6e",
+      "hash": "44a9c5c9a8fba4f5ef3bbc525959fad2d5fa93168544409b5562a66c13b99b22",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:28.611Z",
+      "checked_at": "2026-12-21T18:26:46.284Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "fceadd9d6a5871cf81fefdab56031b4c52fd9bd95c2dd9807ebc1a147ea63ac1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:25.569Z",
+      "checked_at": "2026-12-21T18:26:43.281Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,15 +70,15 @@
       "hash": "32f04dc94efcddfa5e55409781269c4a4a7d62c65f478e849ffd19599424d641",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:57:29.612Z",
+      "checked_at": "2026-12-21T18:26:47.283Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

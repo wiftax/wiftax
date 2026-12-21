@@ -1,20 +1,20 @@
 {
   "card": "kentik-platform",
-  "updated_at": "2026-12-15T06:11:22.644Z",
+  "updated_at": "2026-12-21T18:40:33.362Z",
   "urls": {
     "https://kb.kentik.com/docs/apis-overview.md": {
       "hash": "72e45672dd6bde4597c6b9e7e611d52dbc3931df09b00c5876b24f2b8031b337",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:12.737Z",
+      "checked_at": "2026-12-21T18:31:29.987Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://kb.kentik.com/docs/user-profile.md": {
-      "hash": "246134cc5bea4b0f2224e6258a003fbde027ab72e6aa452a09ae36093750570d",
+      "hash": "cd3d8e6e6c5cbc111c1e6fec66bc739fbc05c1e389c2d99454da10837d54fcaa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:13.736Z",
+      "checked_at": "2026-12-21T18:31:30.987Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,15 +22,15 @@
       "hash": "246fd4892da956cc797d8a5ad503fdccbe0402e47b71ebdf95b040cfc534d296",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:14.737Z",
+      "checked_at": "2026-12-21T18:31:31.987Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://kb.kentik.com/docs/kentik-for-gcp.md": {
-      "hash": "dca582901cf2267ccf681b6bffbeaac6711219e6e91020f3fe1e20e0081119f8",
+      "hash": "e11a092fc75d4eb3499e327d3bc23f0c7197ebdb3b6410a3f8907d680290ca41",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:15.738Z",
+      "checked_at": "2026-12-21T18:31:32.987Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,23 +38,23 @@
       "hash": "039210c1104c84f9f21e238349b2dea44b5e838ad55aa1f47a395cc1b6ecdc32",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:16.737Z",
+      "checked_at": "2026-12-21T18:31:33.987Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://kb.kentik.com/docs/kentik-for-oci.md": {
-      "hash": "c14fac843f329bc27c23ad9c70cc12078a7e9c9dcb9ef6fc88f54928f9418fcd",
+      "hash": "2c6a87b9597154fe532234233f1d1c9a2c6503ff3320a5232ba9092173838df8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:17.738Z",
+      "checked_at": "2026-12-21T18:31:34.988Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://kb.kentik.com/docs/kentik-export-configuration-azure.md": {
-      "hash": "b8851666c1fcae496ea95da8169d629c56fb9364990fa12c21d2a4afc556fd8f",
+      "hash": "f7c3cbfe90f434eb67636aebb5ff1a5d8bb784efd03f44d34207c625067372ea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:18.738Z",
+      "checked_at": "2026-12-21T18:31:35.987Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,23 +62,23 @@
       "hash": "725df2222df194c416682f64fce57fdb8a43f8f127d672b9c1705adfe853536d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:19.738Z",
+      "checked_at": "2026-12-21T18:31:36.988Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://kb.kentik.com/docs/users.md": {
-      "hash": "b195d44bb2da78de877e2d54f458cf8a94e8fb69bcd8c8dc31ced9e28456572f",
+      "hash": "bf56374e81d861ea495531e1a6edd988a53265c6a4ff12f969480a5b97bb50ce",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:20.738Z",
+      "checked_at": "2026-12-21T18:31:37.988Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,20 +1,20 @@
 {
   "card": "sentinelone-singularity",
-  "updated_at": "2026-12-15T06:11:25.849Z",
+  "updated_at": "2026-12-21T18:40:36.769Z",
   "urls": {
     "https://raw.githubusercontent.com/Sentinel-One/ai-siem/main/plugins/s1-secops-skills/skills/mgmt-console-api/spec/swagger_2_1.json": {
-      "hash": "cccd14a3df15e46b07f792d64d489bf6747fe7e29c47ce9baeeadcbf7e195856",
+      "hash": "b05c1c64249375e8ef6f23e8bd43b6e05968dc1aee7864da238867b9edf7d0ad",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:06:52.402Z",
+      "checked_at": "2026-12-21T18:36:09.723Z",
       "quotes_found": 15,
       "quotes_total": 15
     },
     "https://raw.githubusercontent.com/Sentinel-One/ai-siem/main/plugins/s1-secops-skills/docs/credentials.md": {
-      "hash": "af330db612c1a4bdeb695d103f9ccf037c0a04f345d008f197ef8e8b68398b63",
+      "hash": "8ebd81b8c0d59f4044096e287e1bb5083d357593347e1b7da3676e41132fc758",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:06:53.402Z",
+      "checked_at": "2026-12-21T18:36:10.722Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "59f59b6f4524dc30298cf754f39e392688820fa51f99f9a20ab731963122b083",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:06:54.401Z",
+      "checked_at": "2026-12-21T18:36:11.722Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -31,8 +31,8 @@
       "status": 429,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 7,
-      "checked_at": "2026-12-15T06:06:58.612Z",
+      "fail_streak": 8,
+      "checked_at": "2026-12-21T18:36:15.824Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
@@ -41,8 +41,8 @@
       "status": 429,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 7,
-      "checked_at": "2026-12-15T06:06:59.613Z",
+      "fail_streak": 8,
+      "checked_at": "2026-12-21T18:36:16.824Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -50,39 +50,39 @@
       "hash": "cb71137ae7c3a5d8e07a0cc2c8289b2993396b5354e673d10a89f8f782dab2d8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:06:55.402Z",
+      "checked_at": "2026-12-21T18:36:12.723Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/Sentinel-One/ai-siem/main/plugins/s1-secops-skills/skills/mgmt-console-api/references/tags/Service_Users.md": {
-      "hash": "989a4a54d0fc77a325692896bba4a27ee6360c7b199a075de30f18f53e7659c9",
+      "hash": "89a5b1ff57b7274bbe06b87640bb630425cb0fc8a90aa2a6181f50209c61dd82",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:06:56.403Z",
+      "checked_at": "2026-12-21T18:36:13.723Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://raw.githubusercontent.com/Sentinel-One/ai-siem/main/plugins/s1-secops-skills/docs/read-only.md": {
-      "hash": "0b6982a2c2fb42855a01c642351518c10043aba322594046f8cc125d748cd003",
+      "hash": "ae7f006c0316b862929c52d72b69e7bfadcf72ee17c4da638ab46f8c660e5a6f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:06:57.403Z",
+      "checked_at": "2026-12-21T18:36:14.724Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/Sentinel-One/ai-siem/main/plugins/s1-secops-skills/skills/mgmt-console-api/references/tags/Users.md": {
-      "hash": "3a4457ea48a05e735c205d88c2fffbffe60db7b79fc02a4b3f35d18b8d4d84c9",
+      "hash": "6d4ff85ee4f7b7b4c567fd8c77a8f046da922961fdaf37cf2b1d367a82a4c9b0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:06:58.404Z",
+      "checked_at": "2026-12-21T18:36:15.725Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

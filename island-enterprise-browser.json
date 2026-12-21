@@ -1,12 +1,12 @@
 {
   "card": "island-enterprise-browser",
-  "updated_at": "2026-12-15T06:11:22.603Z",
+  "updated_at": "2026-12-21T18:40:33.320Z",
   "urls": {
     "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/234060975999414": {
       "hash": "01ae75ee8b966edd5146023960f946ffd26ae48d1b5c528673a13931060202d6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:10.368Z",
+      "checked_at": "2026-12-21T18:31:27.735Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "f41404737c243a619b5b352d0fcfbd6c8adf5e36ce52ac0c056d1e5aaf73cdd4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:10.611Z",
+      "checked_at": "2026-12-21T18:31:28.093Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "6bbd49cd2c492d053c72fc4c9961174f20fc1b0008ff214ce98d06734e62a393",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:11.610Z",
+      "checked_at": "2026-12-21T18:31:29.092Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "24ae98918b1d2361f9bb86ec25680998383d3936234d4f3c8c21997a6536f241",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:12.609Z",
+      "checked_at": "2026-12-21T18:31:30.094Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,55 +38,55 @@
       "hash": "b3809b9978fb00764dca75cc6eaa31270f31f8fb3f46014bce7ebe9466519f43",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:11.348Z",
+      "checked_at": "2026-12-21T18:31:28.522Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://explained.tines.com/en/articles/8592481-island-authentication-guide": {
-      "hash": "04e18820dc0df1d205bc4d6dee2d5fdb93527709f7ecbaf6c004be8d7d7dd19a",
+      "hash": "1341fd434b4cd0eec616403cbd7a1468946e1492dac3985d0f20092c6c6723d1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:11.400Z",
+      "checked_at": "2026-12-21T18:31:28.764Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.panther.com/data-onboarding/supported-logs/island-logs": {
-      "hash": "da05c141726fd877af9ac27b2cdee40928d0925a50445e7585706aaf477b4bde",
+      "hash": "182527c93a9e90243e46500ae088b181811eedb8a93a29ed0fb6e6b49959d08c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:11.523Z",
+      "checked_at": "2026-12-21T18:31:28.821Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://www.island.io/blog/microsoft-purview-dlp-enterprise-browser": {
-      "hash": "808eea284c083ac26faf08125d135f8d5a9c2958f0a0298c497edd193b66b90a",
+      "hash": "973c04ebad6f0f9e2ba5859cd4064e54cdd5b89e2ef01a54566c3fd7dc363fee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:11.732Z",
+      "checked_at": "2026-12-21T18:31:28.910Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.cloud.google.com/chronicle/docs/ingestion/default-parsers/island-browser": {
-      "hash": "c0104dfa70d71a7fe1c71306cbc2536e098962a7f3d784ab3638b86709f42729",
+      "hash": "9cd58869cc6cb403609341f023fd0f0f0ae21de5e96babc0561053288856a555",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:11.824Z",
+      "checked_at": "2026-12-21T18:31:28.979Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://www.island.io/blog/island-integrates-with-the-claude-compliance-api": {
-      "hash": "3cf00d5fee8bce55a9570ecf4e16dc8b3b763c9d043d5141037c763ea0653ee4",
+      "hash": "75a7ff7950d21089c3ea3909cb78cfb01c3820c03d185716518f95b935260387",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:12.735Z",
+      "checked_at": "2026-12-21T18:31:29.928Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://platform.claude.com/docs/en/manage-claude/compliance-api-access.md": {
-      "hash": "ea12cfbf03786e437127db91fde2fab56b4e35af865b7ea44a5e98282ad44525",
+      "hash": "2fa9eeaee951cdc8021d01a64d6b4cadb8b66dd4df2cfc0a76d4bcfff4dee2ee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:11.983Z",
+      "checked_at": "2026-12-21T18:31:29.276Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,15 +94,15 @@
       "hash": "b47a0442b4416a94f455871b10b01754b709bc533ee6b19818dd29dac2712663",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:02:11.986Z",
+      "checked_at": "2026-12-21T18:31:29.278Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

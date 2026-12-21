@@ -1,60 +1,60 @@
 {
   "card": "zapier",
-  "updated_at": "2026-12-15T06:11:35.473Z",
+  "updated_at": "2026-12-21T18:40:47.142Z",
   "urls": {
     "https://docs.zapier.com/sdk/deploy.md": {
-      "hash": "961c00c953c24f768816d8e27bbc00f6d72065ed0fe6b2203df2af234d8d7c2b",
+      "hash": "9bb10671ea630be2951bab48f6c9f527dbc7769202778b3afb8ea68246016135",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:44.693Z",
+      "checked_at": "2026-12-21T18:39:55.227Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.zapier.com/white-label/trigger-inbox/trigger-inbox-quickstart.md": {
-      "hash": "0469037d76c7bdf7b6bbe312994ab3f175b0dd67f6fffb778381a563b77f0ebf",
+      "hash": "4f8c3fdba1bfd5ffc692beea3b1d22e5596ecf21d2006f23e9cff8ef9d14f279",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:45.694Z",
+      "checked_at": "2026-12-21T18:39:56.226Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.zapier.com/powered-by-zapier/authentication/methods/app-access-token.md": {
-      "hash": "f48fc1bb91b3f36a3ccb8d313f447f5a6aa0bf4d61b22db63d9aa77236dc6573",
+      "hash": "eb31d8dc8daf258a61b35ef896525cb80514ae5af7a4e5cd8474e3ae4e56f621",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:46.694Z",
+      "checked_at": "2026-12-21T18:39:57.227Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.zapier.com/api-reference/overview.md": {
-      "hash": "10f3ea35a11595fd827fbd97518da76c6e52030b88843f82295625efa74d62bc",
+      "hash": "156916026ae705cad0c29b57c392c928cd1d865331afc50368c1430944ffa9df",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:47.694Z",
+      "checked_at": "2026-12-21T18:39:58.227Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.zapier.com/mcp/overview/how-connections-work.md": {
-      "hash": "251f8def3949852abc7336ffbdbd44b702362671d2933a9ad7f5b178aa8d9c11",
+      "hash": "bd4fe4f0b507d380b98b84ad42e27f2a2680203eee1131491bb34ab037081d9e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:48.695Z",
+      "checked_at": "2026-12-21T18:39:59.228Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.zapier.com/white-label/implementation/token-exchange.md": {
-      "hash": "0e449584d18a22c1be54ccefc32dd038ddf613c8f98889b98b5b2597ecbed9f6",
+      "hash": "48229ae91936c595ce3d1bf62c28d490fe9ccf45a0a8e54a837411b0732a9aef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:49.696Z",
+      "checked_at": "2026-12-21T18:40:00.229Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.zapier.com/integrations/build/auth.md": {
-      "hash": "9d5e327428d9f81efb82f02c79638c9be948d9d6e3e545309f5b8ec109081f8a",
+      "hash": "9a3d4f228d8da14e28049c9b795dc72406a990e625c2605ff6b02001b6a92518",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:50.697Z",
+      "checked_at": "2026-12-21T18:40:01.228Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -62,23 +62,23 @@
       "hash": "f8b341ea64dfc389d4701e375aeab465377c9ead01a38fac49cea6d1af6a696b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:46.061Z",
+      "checked_at": "2026-12-21T18:39:56.446Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.zapier.com/sdk/reference.md": {
-      "hash": "ebdac833edc1a9457cf6d476d8209033ffd68a3b431e7e87525237a015a0f31e",
+      "hash": "7b3e1922439f9294c9b562fcbf947f810a45141b70cb3aab9ad3128ec562f418",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:10:51.698Z",
+      "checked_at": "2026-12-21T18:40:02.228Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

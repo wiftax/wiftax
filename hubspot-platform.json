@@ -1,12 +1,12 @@
 {
   "card": "hubspot-platform",
-  "updated_at": "2026-12-15T06:11:21.171Z",
+  "updated_at": "2026-12-21T18:40:31.591Z",
   "urls": {
     "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview.md": {
-      "hash": "1d96d38b02e5d9e1523deb2e28bed463f6ddfb7427b91a9b41e7dd685852253b",
+      "hash": "94e3a35d311ed8199d389bcc21f4377483bffaaf5ccab65cd47b723948707aab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:54.122Z",
+      "checked_at": "2026-12-21T18:31:11.826Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "532013ca66cb11a875a8ff1b6b4803358e0794441c90fd529e6ca4c65efeb1e2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:55.121Z",
+      "checked_at": "2026-12-21T18:31:12.827Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "072bdae1b7d3676d6cc6f7254ab208e1d64e2dbd5780515c7ac0d6354308ccd8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:56.122Z",
+      "checked_at": "2026-12-21T18:31:13.867Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,15 +30,15 @@
       "hash": "a05640154503577c579221c7ddac1399f2544ec4019ce9b20ad86604abf97afd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:57.121Z",
+      "checked_at": "2026-12-21T18:31:14.866Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://knowledge.hubspot.com/integrations/sync-hubspot-data-to-amazon-s3": {
-      "hash": "3ecc2d0038551b27350070565a1ef533720e13c5fc3c353591459fd6eeb749b3",
+      "hash": "95c06cca184b9353ec0aedbb4bbed5f2f2cda858d2357f3847f325340d590ca2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:55.199Z",
+      "checked_at": "2026-12-21T18:31:12.871Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -46,7 +46,7 @@
       "hash": "0486c49524bab3fc53c892115ab11e88c2cae52d28d455ac7fc297facfd5fd94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:56.199Z",
+      "checked_at": "2026-12-21T18:31:13.872Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,7 +54,7 @@
       "hash": "c7748cc3cffef0538a0a881f6226eb3ada414f852a0c4464420000ee69e682e3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:57.199Z",
+      "checked_at": "2026-12-21T18:31:14.872Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "14b00718d8bc3d3436b407dbb109f1a262095d856169b1c9a6f2e13338ebb426",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:58.122Z",
+      "checked_at": "2026-12-21T18:31:15.909Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,15 +70,15 @@
       "hash": "ee574b3d31e5cab4006072a777e37eb1fd8476b4083679992f8d60885bbb4513",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:59.123Z",
+      "checked_at": "2026-12-21T18:31:16.921Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 2,
       "quotes_total": 2
     }

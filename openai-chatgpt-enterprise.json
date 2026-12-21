@@ -1,15 +1,15 @@
 {
   "card": "openai-chatgpt-enterprise",
-  "updated_at": "2026-12-15T06:11:25.315Z",
+  "updated_at": "2026-12-21T18:40:36.169Z",
   "urls": {
     "https://chatgpt.com/public/admin/api-reference/openapi.json": {
       "hash": "df428b047bfbd1999678cf4298d8c8dfa36131090cce6fe0606c23cd90e7f123",
       "status": 403,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-11-30T21:57:47.382Z",
-      "checked_at": "2026-12-15T06:04:15.559Z",
+      "checked_at": "2026-12-21T18:33:34.333Z",
       "quotes_found": 0,
       "quotes_total": 6
     },
@@ -17,7 +17,7 @@
       "hash": "8565ba8ec23f33d712e3898c836c5389e55cdf9a5f23e864fb3b8636783efbea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:04:15.694Z",
+      "checked_at": "2026-12-21T18:33:34.435Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -25,7 +25,7 @@
       "hash": "494b3dcb99f90a45ccb375ae062f4452a2925b753a7021deab3ee109fcb4140f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:04:15.843Z",
+      "checked_at": "2026-12-21T18:33:34.509Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -33,7 +33,7 @@
       "hash": "8b9333646a6f98b220d71579e7e6202a74060db719ae4d0fd38ee294054c9404",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:04:16.695Z",
+      "checked_at": "2026-12-21T18:33:35.435Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -41,23 +41,23 @@
       "hash": "17810ed28ec6e61c5c229aff4891c4a81d0687dfae7691b844ffbe8c7ee69b1c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:04:16.844Z",
+      "checked_at": "2026-12-21T18:33:35.508Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://developers.openai.com/api/docs/guides/production-best-practices.md": {
-      "hash": "b8704628a7acfb4d0c65c8a4bd05eeb4e2f1781f8c73884b66b6ab60f6f557fa",
+      "hash": "aa9a5767441780076c52b1c9c417a724c9235e0feaf329fdfaa4352865c9dc5a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:04:17.845Z",
+      "checked_at": "2026-12-21T18:33:36.509Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

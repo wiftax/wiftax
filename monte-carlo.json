@@ -1,12 +1,12 @@
 {
   "card": "monte-carlo",
-  "updated_at": "2026-12-15T06:11:23.211Z",
+  "updated_at": "2026-12-21T18:40:33.984Z",
   "urls": {
     "https://docs.getmontecarlo.com/docs/api-authentication.md": {
       "hash": "f24eabe3af4638aac2f531e08d65ffc38c0700218f3124c517ee976990bf52cd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:11.136Z",
+      "checked_at": "2026-12-21T18:32:29.289Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "da5f3c9b49762fc0651a12dbb7daa91d6e8dd8a23faad3eb2681be940435d6cb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:12.136Z",
+      "checked_at": "2026-12-21T18:32:30.290Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "c381c001f0d7c79af760b6e458efed7281380f884c6d5f026a64cd4b2c2bd472",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:13.136Z",
+      "checked_at": "2026-12-21T18:32:31.291Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,23 +30,23 @@
       "hash": "fab737ba5528431b08260dde26d2adf92d932c5ea579e5edfbb3e1936ba00d40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:14.136Z",
+      "checked_at": "2026-12-21T18:32:32.291Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.getmontecarlo.com/docs/bigquery.md": {
-      "hash": "13cb59829ab1227edf743291ad201e9ada57430fc79de706fdd068a34eaa7977",
+      "hash": "deccbca2388eab450f50f6f63839e0147dfcec7f4e8c392f1bab06fd15929836",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:22.120Z",
+      "checked_at": "2026-12-21T18:32:33.297Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.getmontecarlo.com/docs/snowflake.md": {
-      "hash": "f483b06754cc429690061b7a798d9d22da7cabe69dff73ccedb67d3e01bd1db7",
+      "hash": "7df9578ff65f0e62d7a7a97e8ab944e370f00ef566f81b45a15924d322d237d9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:23.120Z",
+      "checked_at": "2026-12-21T18:32:41.869Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "67ebd1a88513b46bb8deabef060358af63656db9694efa0ce2edcc829724a368",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:24.121Z",
+      "checked_at": "2026-12-21T18:32:42.870Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://apidocs.getmontecarlo.com/": {
-      "hash": "6280a7752923c6ebb899635706185922568334ad88419dcd51ab2bc0186082d2",
+      "hash": "005b46988f917cba17cd66dcab29b5d1c37984c7665380ff924ae6db98cf69db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:14.496Z",
+      "checked_at": "2026-12-21T18:32:32.636Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -70,15 +70,15 @@
       "hash": "5d9d2ba9070e7be06705cd5a111e8b3732371b28da686e11c8521b1efb3903eb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:03:25.121Z",
+      "checked_at": "2026-12-21T18:32:43.869Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

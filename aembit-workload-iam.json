@@ -1,20 +1,20 @@
 {
   "card": "aembit-workload-iam",
-  "updated_at": "2026-12-15T06:11:16.670Z",
+  "updated_at": "2026-12-21T18:40:26.774Z",
   "urls": {
     "https://docs.aembit.io/dev-guide/api/cloud/": {
       "hash": "865fbbf6f8645c56c4354c0b5d3c85be69b0cbd2984715762b8bb28b27d6b291",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:49.746Z",
+      "checked_at": "2026-12-21T18:24:08.785Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.aembit.io/user-guide/access-policies/trust-providers/oidc-id-token-trust-provider/": {
-      "hash": "928c069fe69dedbaf1478f65cc2b8f6c68ff5ecd2a646c083216177629235d22",
+      "hash": "7fc22e3f2a2b194573003bbf91f958c91d01031616fef9da5d70ba3bce55f855",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:50.747Z",
+      "checked_at": "2026-12-21T18:24:09.785Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,15 +22,15 @@
       "hash": "4adb23af236e8c6f1643e44654031aa01d6814dbb9916d9dc30f235f9706848a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:51.746Z",
+      "checked_at": "2026-12-21T18:24:10.784Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/credential-providers/aembit-access-token/": {
-      "hash": "06188bdb5fdd88944d9da2130f91d25a1c7f8e3e63a8b93bd76a0fab06ca4073",
+      "hash": "834933189709d17429f2b5eda149e58a70943f60454596c8978b85dec24479d2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:52.748Z",
+      "checked_at": "2026-12-21T18:24:11.785Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,143 +38,143 @@
       "hash": "9eb1287c00c9cb9e59db490a52ab3e24793e04a1311b0aa99baed6b71b47ebb9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:51.110Z",
+      "checked_at": "2026-12-21T18:24:09.976Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/deploy-install/about-agent-controller/": {
-      "hash": "44a98d9e95727c81697633b851bd537ce90ba70e5c78daf19454d80d58678e16",
+      "hash": "30c74c77eb9213c5b6ea7e2c3b86743847cb56a264eff5c4d3f0dae53196bbd4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:53.748Z",
+      "checked_at": "2026-12-21T18:24:12.785Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.aembit.io/user-guide/access-policies/credential-providers/aws-security-token-service-federation/": {
-      "hash": "9099b4500da14297c1ae435b14128f1134ef95a56c2cb252b5501699ff3a12c9",
+      "hash": "adae1c1770972628df830325ae74140cbb64ca2ad73ee915a9947ff2cf521d6f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:54.749Z",
+      "checked_at": "2026-12-21T18:24:13.786Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/credential-providers/google-workload-identity-federation/": {
-      "hash": "9eb84219da81a48fb6313f763ec82c0a20712718ecbafbd19a4b42ff204f4701",
+      "hash": "2f9966056ccb7c74e96c2c7b4f8ba1f3ad2698f8c63dcdfec8c56834822ec6e8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:55.751Z",
+      "checked_at": "2026-12-21T18:24:14.787Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/credential-providers/azure-entra-workload-identity-federation/": {
-      "hash": "0d2e0e98159c80a97519affb7c70be581168cd30b970857fe38112ba7e5d527b",
+      "hash": "a9973105ef6a19042fcd9a76e13e8c0d6ed5464952409717b2082de86d781d2a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:56.751Z",
+      "checked_at": "2026-12-21T18:24:15.787Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/credential-providers/integrations/": {
-      "hash": "b30ef7ced6b33d818a9a7a7bcf9be7594e9165a29168c5a190018f61736a153c",
+      "hash": "2e045f90d7d57901a9c07c18a20a1ce220e5604c1aa58faef6207388bdc78e8b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:57.752Z",
+      "checked_at": "2026-12-21T18:24:16.788Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/server-workloads/guides/okta/": {
-      "hash": "fa8095662d989cbb9177105fd1a1a2be9dbdfba3ef9ed2e481f1ad8111187cb4",
+      "hash": "c6e5585d429f7fc497412985624e1ccb895e8a34a6d34c3ece11875a8dd7e773",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:58.752Z",
+      "checked_at": "2026-12-21T18:24:17.788Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/server-workloads/guides/github-rest/": {
-      "hash": "86133fc076acbdd5f9bfe283612459f027c692f039b64d7ef09c0eb4dec99e79",
+      "hash": "191cd0dc4021e95f2f2dd19e0f71b38fdee2ba2a856549ee031ced8b8863f6c3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:59.753Z",
+      "checked_at": "2026-12-21T18:24:18.789Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.aembit.io/user-guide/access-policies/server-workloads/guides/google-drive/": {
-      "hash": "90ef4df9a0ab0ccfc4eb0c8979ed3db5a17849d59f430b381adeef21ba9e193f",
+      "hash": "f5b06aeb7660002a040037d671b8166180d20a667769567cc7ed785ac353896f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:00.754Z",
+      "checked_at": "2026-12-21T18:24:19.790Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/server-workloads/guides/slack/": {
-      "hash": "0db6869dfd41b60a8cf5cb41a0cd27067cc26fe300f7964fd06706c29fec5382",
+      "hash": "b0193ef0e638f0a34b81fc22e7a83b67ec5f2b37bac0efb8b9e23dbda43a1ec0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:01.755Z",
+      "checked_at": "2026-12-21T18:24:20.790Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/server-workloads/guides/microsoft-graph/": {
-      "hash": "338a6c3e0e9e3251c1b2126b7aa5e07736e0f23e519cfede5c4a0fa81716f124",
+      "hash": "8c316946047565d74c8486a41de4147695638be5a0f5d8dd57224649930b2f4b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:02.756Z",
+      "checked_at": "2026-12-21T18:24:21.790Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/server-workloads/guides/salesforce-rest/": {
-      "hash": "33b85c281f5a60bb389c3144fec5987e95aeaad4d00a3d8945ca7f3bfce9a86f",
+      "hash": "c25abc9294ae6bf941dd2047a0d1127dcbb5c9afdacfd0148977ad59e02f3dcc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:03.756Z",
+      "checked_at": "2026-12-21T18:24:22.790Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/credential-providers/integrations/gitlab/": {
-      "hash": "75007203ed1ead67165c1f5df9478d5c4e7abbf6d6c05ac3a37ca5541b890fa7",
+      "hash": "a2045eb5bc9909b0f0d59f56813c56401f70d5e6283f17547f67cce95902b739",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:04.757Z",
+      "checked_at": "2026-12-21T18:24:23.789Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/administration/discovery/integrations/wiz/": {
-      "hash": "85c74a87f0edebec00f21efc07ebc6bd78cf940c1342f7458928210ab0f760f0",
+      "hash": "b8cf33f0ddcbdeebe58f5cce42a9b104bfb4045170568fe8b9c1a7c658d4bc59",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:05.758Z",
+      "checked_at": "2026-12-21T18:24:24.789Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/credential-providers/api-key/": {
-      "hash": "6bc70f9ac62b499231a58fb72edfc5e0c1c22ad0f66025c062f0b3dacd9d854b",
+      "hash": "55188c2da1e893c5ea5738f92755ca58767e43fd556b4851ddfa562eb1b84cc0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:06.758Z",
+      "checked_at": "2026-12-21T18:24:25.789Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/administration/log-streams/gcs-bucket/": {
-      "hash": "96bb8864ad4ab5d9f790063a5aef15f31848d1477ff4e395b932a467dd27d8f1",
+      "hash": "6dd81c962b33434b708d5884c0b723c971c3d6b318b50a797e5c9bc6e681b226",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:07.757Z",
+      "checked_at": "2026-12-21T18:24:26.789Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.aembit.io/user-guide/access-policies/server-workloads/guides/snowflake/": {
-      "hash": "afd67d93878b4262f0bd5ed1ce95ab1c2d5e21c9bab8ce69ba33f224bbbdcb9b",
+      "hash": "8e919c2f113fb7c159f76355076fcb1e2e0b0e08e272894cf3011ef7d4326558",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:08.757Z",
+      "checked_at": "2026-12-21T18:24:27.855Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

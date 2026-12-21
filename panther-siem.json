@@ -1,12 +1,12 @@
 {
   "card": "panther-siem",
-  "updated_at": "2026-12-15T06:11:25.383Z",
+  "updated_at": "2026-12-21T18:40:36.241Z",
   "urls": {
     "https://docs.panther.com/panther-developer-workflows/api.md": {
       "hash": "7083f14c77353b39761674d8a2d3891070546a82ea997d33c0dfc4454557e5df",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:04:59.551Z",
+      "checked_at": "2026-12-21T18:34:17.645Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "c309d89c6f5241634db8a45981920532cbcabd2060fcc815f0df9b1c0f13bfad",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:00.551Z",
+      "checked_at": "2026-12-21T18:34:18.644Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -22,7 +22,7 @@
       "hash": "bb40b9b2389e1144cdedb50d155e5d2ff057975ba2fdc83b9ce988cff89cb3bb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:01.552Z",
+      "checked_at": "2026-12-21T18:34:19.645Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "5144b14cba7063ec4ebf21ffa37bfb92a15ff7fb9a93f4338b33bc8e6e319e6e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:02.553Z",
+      "checked_at": "2026-12-21T18:34:20.646Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "8f3019ffee8f9a9c27c3cdf379c03d78e920b2fe580b4297dd285db00d18df62",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:03.554Z",
+      "checked_at": "2026-12-21T18:34:21.646Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "b2cd08dc512f25b4f693bff3d7e7cc1631d1dec15279187f2751c9a778bd77dc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:04.555Z",
+      "checked_at": "2026-12-21T18:34:22.647Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "f89846a61c033e6457a32b33e72c1ddf05160e6e63f5260bac440290fbbe82fb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:05.555Z",
+      "checked_at": "2026-12-21T18:34:23.647Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "3037f1888c483af8faf5308d7fa03f70c3b5605b1a7b9a53013b3db9ffc9e378",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:06.555Z",
+      "checked_at": "2026-12-21T18:34:24.647Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "4c857e10cf3d0b8c5f777996187f38cb729ce4ff9d14ef9334bde63f2da1031c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:07.555Z",
+      "checked_at": "2026-12-21T18:34:25.647Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "5e754e4e822578c1b8a342ed4bdd2a74c62984326f66e1c6ca9097978c4f4b89",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:08.555Z",
+      "checked_at": "2026-12-21T18:34:26.647Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -86,7 +86,7 @@
       "hash": "08768a8a540b54c1c1bb0c51d1c49dedaff93d42930ef59a96ef9978afff15e4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:09.554Z",
+      "checked_at": "2026-12-21T18:34:27.647Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "ebfb9dc67333c795a427d306f7b77fb6569c70526aee280cfdf19de16f9b4e4d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:10.555Z",
+      "checked_at": "2026-12-21T18:34:28.648Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "087f77ab4885989abe2f160f450753700be1feee59c3f228ccaacfbbbf729d06",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:11.556Z",
+      "checked_at": "2026-12-21T18:34:29.648Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "8b36327ed4f580c97b4de0d2804c06a29e0e2de18d837b10551c160aa7f8ce8c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:12.556Z",
+      "checked_at": "2026-12-21T18:34:30.648Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,7 +118,7 @@
       "hash": "ff9988aa0bd7143054923d0e57733617cf86e0d8f4f5a68b36a37d3ad8cf9b5f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:13.557Z",
+      "checked_at": "2026-12-21T18:34:31.648Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "f8d6390d9f8bb8a47fbcf21026efd37a26f51d84564040a1b3f7c24a0d5e7b0b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:14.557Z",
+      "checked_at": "2026-12-21T18:34:32.649Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,7 +134,7 @@
       "hash": "69fd172ecc2641f2db804e504ec7b9aee7b8b170fe95d1228acf346855e66ede",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:15.557Z",
+      "checked_at": "2026-12-21T18:34:33.650Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,7 +142,7 @@
       "hash": "e9a78982a90805d9a60c1bea1c98af65252a91ea616ecc382a4f79c7fb711211",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:16.556Z",
+      "checked_at": "2026-12-21T18:34:34.650Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,7 +150,7 @@
       "hash": "ccb86d9a0221c120c82aacd0c2881708be9abc211c9b3c85335db8593c7a0363",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:17.556Z",
+      "checked_at": "2026-12-21T18:34:35.651Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -158,15 +158,15 @@
       "hash": "7fa27dfc36dda7eefd3ef2387694d10918c597ef8cdd5558348997ead9483d7e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:18.557Z",
+      "checked_at": "2026-12-21T18:34:36.651Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

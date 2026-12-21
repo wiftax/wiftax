@@ -1,116 +1,116 @@
 {
   "card": "arcade-dev",
-  "updated_at": "2026-12-15T06:11:16.751Z",
+  "updated_at": "2026-12-21T18:40:26.862Z",
   "urls": {
     "https://docs.arcade.dev/en/get-started/setup/api-keys": {
-      "hash": "3883a37d0f0b58de92e479d6390dc6ae3d869ede82f4dd994e5bb61efce30940",
+      "hash": "8f6e30b32d27b5cd6647a1ddd3112950385606ac6c409dda2e0e317bcb6600c2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:23.657Z",
+      "checked_at": "2026-12-21T18:24:42.963Z",
       "quotes_found": 5,
       "quotes_total": 6
     },
     "https://api.arcade.dev/v1/swagger": {
-      "hash": "aec1b60eb3c1a765b0e1fb8fa3baeb8890f00d7356e3259dc88308d6957501d4",
+      "hash": "d6cc00c06f000f2ddd84655d3d361ce32d2e5a907b49d941a91ab1071c03aff8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:23.961Z",
+      "checked_at": "2026-12-21T18:24:43.231Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.arcade.dev/en/resources/faq": {
-      "hash": "39a79256c0ebf7898bc59f8e25f084cb5d8795adc99d6141f3f0e999daed74ff",
+      "hash": "58cd970085d68c5b2f36b80976e4e0824d5c5f3bb25aa80561269eea8dbac746",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:24.658Z",
+      "checked_at": "2026-12-21T18:24:43.963Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.arcade.dev/en/operate/governance/mcp-gateways": {
-      "hash": "dc29280a48ed80c0b1bc04f6e846f92d900ba5811a3a75a0ca67781a34331c6e",
+      "hash": "ade9d307126e517772895c1ddbfe79e5c9e8225b5889c5f7465dfba340ed6fc2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:25.659Z",
+      "checked_at": "2026-12-21T18:24:44.964Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.arcade.dev/en/operate/deploy/architecture": {
-      "hash": "049b7d2e53a3040f8909b761863c9bd14a0f8d22e6b6ae0936b043c3deb98ece",
+      "hash": "6cec1da564281b921732f8a690be2bcf8dd6c1527b53675a1d1875b8376d4fdb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:26.660Z",
+      "checked_at": "2026-12-21T18:24:45.964Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.arcade.dev/en/references/auth-providers/google": {
-      "hash": "e6f94cdd39548748a9e5ae8b405e65217eb8c4f36ac2e8036245d7c4023dfcc8",
+      "hash": "2b416869fec8c1f3be09d83ce2d679f1e9de7d61b7b41d426ced1aeeccd48499",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:27.660Z",
+      "checked_at": "2026-12-21T18:24:46.964Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.arcade.dev/en/references/auth-providers/microsoft": {
-      "hash": "c25df7dc3373fe97031dd3801f68977afcc85f9ab50351925cd325e2c48d0e15",
+      "hash": "8619ad2186c6804554a00e63cbd839c33701889dadca3ef3861040f36d652ae9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:28.660Z",
+      "checked_at": "2026-12-21T18:24:47.964Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.arcade.dev/en/operate/governance/remote-mcp-servers/aws": {
-      "hash": "e32d9122531b36a6d49356a0b0d95a56e11e6cc0f8f3acd7010a8cb819a54c05",
+      "hash": "8e4047dbf10a2dff2e8180482ffc77696dce96022f459325360910127d76b633",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:29.662Z",
+      "checked_at": "2026-12-21T18:24:48.965Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.arcade.dev/en/references/auth-providers/github": {
-      "hash": "9b242eb21bb9ee1b871e7707125838941aa4852ab9827a198df026d9f85a121f",
+      "hash": "e201c35c187f2187f3fbe073e8b0248fceac0b4e2b3e055c4766dc41dc233a77",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:30.661Z",
+      "checked_at": "2026-12-21T18:24:49.966Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.arcade.dev/en/references/auth-providers/slack": {
-      "hash": "69936df3666b89710ef316c094d4b595390103b3bd2200953adc9402213ac637",
+      "hash": "3051c2226c17797b11a8ddff624d3cd4e758aeca7fad9a86b06ea764ee9179cb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:31.661Z",
+      "checked_at": "2026-12-21T18:24:50.966Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.arcade.dev/en/operate/governance/contextual-access/group-access": {
-      "hash": "6f674926e38cd9537098cee43014c32736895378886158faf7bc6c9b7fe06df6",
+      "hash": "769efef751cd98f60bc7e3538097a58227666b91dcc86f4eadb3456679cea31b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:32.662Z",
+      "checked_at": "2026-12-21T18:24:51.967Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.arcade.dev/en/resources/integrations/development/datadog": {
-      "hash": "bc40fce500a99fb74eaea406d8f49fb566b6b274994cb64b85f38db91ce9d987",
+      "hash": "57e164c5bd8872f106c604778d43b7f068a264ecca1a2da2a1fe9ea46a0bd09c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:33.663Z",
+      "checked_at": "2026-12-21T18:24:52.967Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.arcade.dev/en/references/changelog": {
-      "hash": "0b3ec3ebca205278e6bb6e4dd4b2eaf745e27d742f50c3ed0014e4529289a71f",
+      "hash": "c54a3a32e1e05dcba1c947ee0d476d9cc997e07108136f6631d2582cc1078170",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:55:34.664Z",
+      "checked_at": "2026-12-21T18:24:53.968Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

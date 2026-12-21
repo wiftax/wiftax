@@ -1,12 +1,12 @@
 {
   "card": "freshworks-freshservice",
-  "updated_at": "2026-12-15T06:11:20.156Z",
+  "updated_at": "2026-12-21T18:40:30.501Z",
   "urls": {
     "https://api.freshservice.com/": {
       "hash": "11e4cd49f96642af20127e9bb205ce468be66f3add19b1cc566faa5f75cbad13",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:08.244Z",
+      "checked_at": "2026-12-21T18:30:25.761Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "4f5db52f4f86cad741e6a0ee7ba2aec5bb4f4f6fcc38b8128ad9420aab7143f9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:08.336Z",
+      "checked_at": "2026-12-21T18:30:28.113Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "79dd5cd85b025a05d1062f96393f45ca7ef7c798cb6863ec7d40f6249f1c6630",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:10.471Z",
+      "checked_at": "2026-12-21T18:30:28.207Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -30,7 +30,7 @@
       "hash": "ebe19b8d9cd4c9bbf96cfcd3bcf5a696c26a2a255c1acd6285353184a4ae4cd4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:11.471Z",
+      "checked_at": "2026-12-21T18:30:29.207Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,15 +38,15 @@
       "hash": "041530467538a74896f3e7c7620538090be4d0d1a6ebcd45c85a044a08f5d71b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:12.472Z",
+      "checked_at": "2026-12-21T18:30:30.207Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://support.freshservice.com/support/solutions/articles/50000011917-microsoft-azure-autodiscovery": {
-      "hash": "3dcb5fcb613176187ee46d3b6a70dccc6f6ea09f43a9141ea0b01c848a967366",
+      "hash": "3a2508dde4e355de8207280b8cb4b42fe070eef5a32327c1c2f882d44f1cee83",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:13.472Z",
+      "checked_at": "2026-12-21T18:30:31.208Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "599732cd628f19e38d1c1c98b21bb6f4ef4bee5f6fd9f5b8790a01612cbce920",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:14.472Z",
+      "checked_at": "2026-12-21T18:30:32.209Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "cd5ab28b9e3da964659375513ffaedbbc178eb9f9db63fabe6e4c5f782fe9d94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:15.473Z",
+      "checked_at": "2026-12-21T18:30:33.210Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

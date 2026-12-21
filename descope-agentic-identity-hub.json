@@ -1,20 +1,20 @@
 {
   "card": "descope-agentic-identity-hub",
-  "updated_at": "2026-12-15T06:11:19.121Z",
+  "updated_at": "2026-12-21T18:40:29.385Z",
   "urls": {
     "https://docs.descope.com/management": {
-      "hash": "10b03d7d3e52d5e2bd1534a8be1689d7a0963259341f498afccd1daae88cde84",
+      "hash": "6d34c7d6d97408c91283e2e15c9f87b07da1a6e4cca05e0653ca308f68dff68e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:00.257Z",
+      "checked_at": "2026-12-21T18:28:17.855Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://raw.githubusercontent.com/descope/terraform-provider-descope/main/docs/index.md": {
-      "hash": "b2664fa9bed30f711ae5648a8e21015cb4fef2264e0c33ad10bf0acad25e789a",
+      "hash": "09c4a25c928d2c7541a379b8fef8f287b423949f588eb24ac3a40b7fc4ab049e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:00.725Z",
+      "checked_at": "2026-12-21T18:28:18.198Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "8eb6acc3e83efbdfa960ee18a392a4d5901af90049b5b381907951c073f4bcb2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:01.265Z",
+      "checked_at": "2026-12-21T18:28:18.856Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "1e1c3e981c200ca726c041eba2314124131704349effeb373c53bc0b283c67fe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:02.266Z",
+      "checked_at": "2026-12-21T18:28:19.856Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,39 +38,39 @@
       "hash": "4f4cde29f62ca7881fb9ab4b9c787b3f7048c91709439e9b179799d9fb81feea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:03.266Z",
+      "checked_at": "2026-12-21T18:28:20.857Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/audit-and-troubleshooting/aws-eventbridge": {
-      "hash": "e289b5d25bb1b02a91da8a005cae575f9b90906fc9902d346b364f66c0c441c8",
+      "hash": "1fb1e6cadf5fc72a6e076a62739c0c951c0b68559813a915c312d167f6081a15",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:04.266Z",
+      "checked_at": "2026-12-21T18:28:21.857Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/audit-and-troubleshooting/aws-s3": {
-      "hash": "d3def5c368c3028347cb27b926f86735d9b9fd70012b81c2997af803b22bcf90",
+      "hash": "ca391a022950b95237d14733a6584320f5967f4a0965a3f3158ec47e1f34fa88",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:05.266Z",
+      "checked_at": "2026-12-21T18:28:22.857Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/kyc/aws-rekognition": {
-      "hash": "9b925208cccb1545d15dd12eeea8971d8206642211fec24ad9a9aa8498c7b57c",
+      "hash": "626aa77e265ddf784037135cf3c941ec090e0d0e23aae3f6549e4865d1c1b55f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:06.266Z",
+      "checked_at": "2026-12-21T18:28:23.857Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/analytics/google-cloud-logging": {
-      "hash": "4183709d8f4955e5710b0b0eccaa7d9e71836b80d9aacd2a7612df7fd6df2b35",
+      "hash": "9a157a6df5d9d824b47d9440720e0f5aaa9c486de4fb2049c312299a742756d3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:07.266Z",
+      "checked_at": "2026-12-21T18:28:24.857Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "b366efea76c0698a43b934606d5a54846926ddeb4b054b394ed49bc70cd14d48",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:08.266Z",
+      "checked_at": "2026-12-21T18:28:25.858Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,15 +86,15 @@
       "hash": "8d816376fa9fd6125efcdc80be7b571b4c2e09a64066c0769c9bb90b68cac603",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:09.267Z",
+      "checked_at": "2026-12-21T18:28:26.858Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/audit-and-troubleshooting/datadog": {
-      "hash": "0694f0de32ee590251dccca3fae9c3ac6989ccb5f229771ac2713e4f65e1cc23",
+      "hash": "f96cb9813b1838f8de195cc05ed281578ed296209309e0b6dce6c35531c61a22",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:10.267Z",
+      "checked_at": "2026-12-21T18:28:27.858Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,15 +102,15 @@
       "hash": "a8f1b48369cc2880df15fa3587cf07a3f1c25863f492236188b38c997db37f25",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:11.267Z",
+      "checked_at": "2026-12-21T18:28:28.858Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/management/company-settings/mgmt-keys-sdks": {
-      "hash": "e9dc40f1cb4d4883ec6a1fc7f4b48715b01b1304b908fd15e1247f6c1d17706b",
+      "hash": "2409c3d89a334547c81b7c444e8da27de0295ac23c9df135d7e801e890a6bf96",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:12.267Z",
+      "checked_at": "2026-12-21T18:28:29.859Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -118,15 +118,15 @@
       "hash": "202202eb07e77a63e03de3fe3b7e1ab6d5ab2d5d4007c33ec9e220e2141b58ae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:59:05.584Z",
+      "checked_at": "2026-12-21T18:28:23.181Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

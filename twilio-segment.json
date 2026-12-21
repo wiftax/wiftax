@@ -1,12 +1,12 @@
 {
   "card": "twilio-segment",
-  "updated_at": "2026-12-15T06:11:35.328Z",
+  "updated_at": "2026-12-21T18:40:46.988Z",
   "urls": {
     "https://www.twilio.com/docs/segment/connections/oauth.md": {
       "hash": "af29972abe2cb754f18b5f08a38ddd86a20a7c4fddbd544eedd1faa80d5f9ed2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:30.236Z",
+      "checked_at": "2026-12-21T18:38:40.547Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "d48336ade95f2973f68d73534870602cd170c7f6a0249d2efa30be0f1762845b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:31.237Z",
+      "checked_at": "2026-12-21T18:38:41.546Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "64c687f276950878308d29cc15fdfd52f96a74a29743b16fdce93196b16bff12",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:32.238Z",
+      "checked_at": "2026-12-21T18:38:42.547Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "bcb4bce39ff20369f6d2cd536211ce6a83f39184c93c59b5426c2e5cc8e4f7cf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:33.238Z",
+      "checked_at": "2026-12-21T18:38:43.547Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "ce1322b6c39c84d938f38b6f0bd778f6f581c4b25df996998a9489581bc4f96a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:34.240Z",
+      "checked_at": "2026-12-21T18:38:44.548Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "cac82892fa22b9d648b8c58053359e34d087a284ce1f54b944af62d417335498",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:35.239Z",
+      "checked_at": "2026-12-21T18:38:45.549Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "8f7c95dbfafcdb094edb9b60cb325061e10c730ff9e05c9b05377a0c0dc3b225",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:29.230Z",
+      "checked_at": "2026-12-21T18:38:39.364Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "8968d0ae639e31b36350cb80ccec3f72dc67f1795eae24cfd8efe92470bfdf0f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:36.240Z",
+      "checked_at": "2026-12-21T18:38:46.548Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "f4b2b20bb5a3e15d8ac63c3dbbf56aee93524f38e7d07878a82fe4d64384492b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:37.242Z",
+      "checked_at": "2026-12-21T18:38:47.548Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,15 +78,15 @@
       "hash": "83f8c03ba3b07ac2f20f2b359ff2d0900698a97aac95e6354b9414c9894f7ba3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:09:38.244Z",
+      "checked_at": "2026-12-21T18:38:48.548Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

@@ -1,12 +1,12 @@
 {
   "card": "perplexity-enterprise",
-  "updated_at": "2026-12-15T06:11:25.407Z",
+  "updated_at": "2026-12-21T18:40:36.267Z",
   "urls": {
     "https://docs.perplexity.ai/docs/admin/audit-api.md": {
       "hash": "7ebb6fc7235ef4044d59470c6b5648f532e4fd743d1d0888a3601b61bcb1e3db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:17.236Z",
+      "checked_at": "2026-12-21T18:34:35.367Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "c91bafd00f2e9f4ee7fb4eba64aed79f06164587990c97ad9573648cf1e6e901",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:18.236Z",
+      "checked_at": "2026-12-21T18:34:36.368Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "490c88f7f7c4d05ad76b9302971adbd7ad6b7e033d26b33a21eef64aa69cffa2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:19.237Z",
+      "checked_at": "2026-12-21T18:34:37.369Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,31 +30,31 @@
       "hash": "b4f5550b51e245b9d047fcdb99564368e2279613223ef2621a606c833e46e10e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:17.881Z",
+      "checked_at": "2026-12-21T18:34:35.913Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://www.perplexity.ai/help-center/en/articles/2026100201-role-based-access-control-for-connectors.md": {
-      "hash": "ee77ce0dca3fa6be101a4907fa4a3af70c7375aa020b5a19bcdafd3f965df6b0",
+      "hash": "582d30f8f4c9dbc71e046a2989fdf0ad0fb0d7261f62c1a6b163b7931231a477",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:18.880Z",
+      "checked_at": "2026-12-21T18:34:36.912Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.perplexity.ai/help-center/en/articles/14017006-connecting-perplexity-with-snowflake.md": {
-      "hash": "5f57d235847a7b23f649fa1312d97293e0b1d7ba53a2c28832d614134683e117",
+      "hash": "5cd869e46353541b8a72983b200c3f09dad4117eda0fb09830be327cdb5b4259",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:19.880Z",
+      "checked_at": "2026-12-21T18:34:37.913Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.perplexity.ai/docs/agent-api/tools/connectors.md": {
-      "hash": "38593c66cf24f2386eabab914407c555ed61dee900c0ec7e49fb7a6306d7c484",
+      "hash": "24669d2b67028b30ede953f8432c2a543b1dc9b129e3ac44a7146f58bd2ab5a1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:20.237Z",
+      "checked_at": "2026-12-21T18:34:38.369Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "7e9cd2dfe2d8ab836ae76510d6b46414586b3411e00c639c2b06a4d5db30d092",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:05:21.239Z",
+      "checked_at": "2026-12-21T18:34:39.370Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

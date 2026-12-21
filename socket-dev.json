@@ -1,12 +1,12 @@
 {
   "card": "socket-dev",
-  "updated_at": "2026-12-15T06:11:34.975Z",
+  "updated_at": "2026-12-21T18:40:46.610Z",
   "urls": {
     "https://docs.socket.dev/reference/authentication.md": {
       "hash": "5d232aaaded99ba8860c37310c4b997a1aecea75481bc24b3e0e0e594a392527",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:18.431Z",
+      "checked_at": "2026-12-21T18:36:36.131Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "a516c31ff1ee42be76732dc1e2b81aae79b68e995f207b0aa80516505c0580ea",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:19.430Z",
+      "checked_at": "2026-12-21T18:36:37.130Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,23 +22,23 @@
       "hash": "fe2f268fb58268f7686d1c1f39f537338d86bc2a6067247d158c10ee1d415591",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:20.431Z",
+      "checked_at": "2026-12-21T18:36:38.131Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.socket.dev/docs/socket-for-github-actions.md": {
-      "hash": "2230d6461c97adba6822fd99e7a9f27c9b9157befeab403c77100722afb7de62",
+      "hash": "0f5e0ae335898c1834a9c4420601739d9d31fa0e881253a8d55e9b26c2d9a9f6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:21.432Z",
+      "checked_at": "2026-12-21T18:36:39.132Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.socket.dev/docs/socket-in-your-gitlab-pipeline.md": {
-      "hash": "9be51aa864bc0661e24617a0670dd4f741608b1ecdc7ff2399225e5f504be06d",
+      "hash": "b3f86b382d2d0c2cd6100da7c2202b1135e65f0cab83fec46f0292c2acae36e1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:22.433Z",
+      "checked_at": "2026-12-21T18:36:40.133Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "2ac38817c3849ccc07abe670ad3a2956d6eaac63b57f6a00ca062f2944ffa624",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:23.433Z",
+      "checked_at": "2026-12-21T18:36:41.134Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "1d272f15ae6578ec6a76012bd7624b2cde038a01701c0a890cdd6bf9175d4962",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:24.434Z",
+      "checked_at": "2026-12-21T18:36:42.135Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://api.socket.dev/v1/openapi.json": {
-      "hash": "fb0d66642330c0da55ea1243029b1f19079a3752ade27c18cfd36faf8dec2cfb",
+      "hash": "220e76b8e06125c11cdb5aeabaa90730c13ddfbb08718f44d825e8c033059b52",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:21.706Z",
+      "checked_at": "2026-12-21T18:36:39.355Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,31 +70,31 @@
       "hash": "5918590b3298be55ef7036fdffbc2bd2fab7168ff8c8e508baffbbff179e8b8b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:25.434Z",
+      "checked_at": "2026-12-21T18:36:43.136Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.socket.dev/docs/socket-for-github-installation.md": {
-      "hash": "7cf8389aea0b31936ae3f5ba17c10facb0ec09f24242e5a85edc8426aab4f8e4",
+      "hash": "0b75e1a1d745b2318debb3172f41b79a4da3c88f0b00a55f84a35e78eae161b1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:26.435Z",
+      "checked_at": "2026-12-21T18:36:44.136Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.socket.dev/docs/permissions.md": {
-      "hash": "057e28cb2845cac189d2ec8f25b8fafedbc770632acae8a67a0e35e4895a3c78",
+      "hash": "011911318c3b129d2ff768be09e2654d0a3c22db5e8d8a9653eaaea0c30710bf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:27.436Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-21T18:36:45.137Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.socket.dev/docs/jira-integration.md": {
       "hash": "87f9596f56c38fad5151d533bbf980cbfe822802ef7d9d7c88069ec87be18ad6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:28.436Z",
+      "checked_at": "2026-12-21T18:36:46.137Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "00f9014340d715593ef86e24be85da78f5d5fce2ad926d3ee8daa69e1f5c9dac",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:29.437Z",
+      "checked_at": "2026-12-21T18:36:47.137Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "beed9053791aca792641d2cf4de145a56356b297aa9da0ec377fd111e2e768bb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:30.437Z",
+      "checked_at": "2026-12-21T18:36:48.139Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,7 +118,7 @@
       "hash": "55b55ac4aef97225f38cc69e68aaba3e9fb5c33586343d4911ba9c0c3f8521f5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:31.437Z",
+      "checked_at": "2026-12-21T18:36:49.139Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,15 +126,15 @@
       "hash": "04875ac00041419bd835c500cf70e945360e57bc7e3dba5be0d45c12dedad5d4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:32.438Z",
+      "checked_at": "2026-12-21T18:36:50.140Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.socket.dev/docs/socket-for-origin.md": {
-      "hash": "39474676ff5a5d02735b80fe4d579e89add10252a71f9e590d1216d587434d12",
+      "hash": "61c1848d0365acb37b334decc6413b23d060639ae427f71e5504b211e61d9cb8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:33.437Z",
+      "checked_at": "2026-12-21T18:36:51.141Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,7 +142,7 @@
       "hash": "4d3b35d77b61df2b5b79b88b32622edce2e70f891192650ae34179190d6a6f35",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:34.437Z",
+      "checked_at": "2026-12-21T18:36:52.142Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,7 +150,7 @@
       "hash": "c48d9800cd5879f5fd861e62b0598c9bc263478d0f55ac8312c30c070712e776",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:35.437Z",
+      "checked_at": "2026-12-21T18:36:53.143Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -158,7 +158,7 @@
       "hash": "1db6af82dce995031f9fc1fd6cd290756fa8ab647770432aabf410cf5f835a07",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:36.436Z",
+      "checked_at": "2026-12-21T18:36:54.143Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -166,23 +166,23 @@
       "hash": "59ed1ea93075add53ddca5fdc16a697475b0927a2ace74c2b59e847c502a7ee6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:37.438Z",
+      "checked_at": "2026-12-21T18:36:55.145Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.socket.dev/reference/postapitoken.md": {
-      "hash": "cea5d560faff593c10e26469aef4748abed9123c4a4a6d4ad52eb592a29734d4",
+      "hash": "1da7d99225b6c4a6a5d77664ac5705203ecacb41a035688ae32549e38990e21e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:38.439Z",
+      "checked_at": "2026-12-21T18:36:56.146Z",
       "quotes_found": 1,
       "quotes_total": 2
     },
     "https://docs.socket.dev/reference/postapitokensrotate.md": {
-      "hash": "efe1b68d8e637be5df4bc2020fb2e355dbb9972ed847b3e871f0bc7c4aee6acb",
+      "hash": "cdfd9e39f5e4fe10da21d558d13551f309fc1673a9de6f8ee51f9f04f67b3a02",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:39.439Z",
+      "checked_at": "2026-12-21T18:36:57.146Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -190,7 +190,7 @@
       "hash": "87035c2a4d6fb7e355ff619962676569d65adbb0a7d663b72eed359e02e93efa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:40.439Z",
+      "checked_at": "2026-12-21T18:36:58.146Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -198,31 +198,31 @@
       "hash": "7628f9b628d45f403de537a00dba26dc595f4f664d15a4849bbe6a6b5571b351",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:41.439Z",
+      "checked_at": "2026-12-21T18:36:59.147Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://api.socket.dev/v0/openapi": {
-      "hash": "983b5eeb0e179ec616dcb6765f1ff8a10238c4de7001c9e8f3920bc061723447",
+      "hash": "a352a9f65f84d1e6c29bb9a7e0a8c1365ffbea5b87fdfeb13729704d5cdefc99",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:34.655Z",
+      "checked_at": "2026-12-21T18:36:52.393Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.socket.dev/reference/getapitokens.md": {
-      "hash": "c9fdba54dc1cd8e7f5dab73496bd5b91b21c36ae1fa21674eb963b47e30f1904",
+      "hash": "afb22d2abf23576fe4f4af813c49222440077ba49d8a939d957eb9ba52a79e3c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:07:42.439Z",
+      "checked_at": "2026-12-21T18:37:00.147Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,20 +1,20 @@
 {
   "card": "freshworks-freshdesk",
-  "updated_at": "2026-12-15T06:11:20.073Z",
+  "updated_at": "2026-12-21T18:40:30.412Z",
   "urls": {
     "https://developers.freshdesk.com/api/": {
-      "hash": "4260cf4cfeb93a19a74a1bace0b362af634b0958bb25a93751d70ffbfac606f0",
+      "hash": "e989af9e56cc365dabfe8d0e8c99ca84acbe95c03a141bdc334c6897f1ad5076",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:06.710Z",
+      "checked_at": "2026-12-21T18:30:24.080Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://support.freshdesk.com/support/solutions/articles/215517-how-to-find-your-api-key": {
-      "hash": "d250cdd48d0ad2e43b026b4902523b5972ef145bf9436dd87eb65464158ec077",
+      "hash": "7388b9ca2409ff8f9ada024704725ce3d900bd44f5c8b4f683ca6504dbb57da9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:07.768Z",
+      "checked_at": "2026-12-21T18:30:25.261Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "eb37af1b73628f1fcb22e512f71b5a6f0acdae33d62127b6e59e069a4a83b8d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:07.780Z",
+      "checked_at": "2026-12-21T18:30:25.330Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "dceef23b5bbdacde88e87a0b2ea98f9076fe31ff2b039051af1a754c450a9fa8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:10.473Z",
+      "checked_at": "2026-12-21T18:30:28.117Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,15 +38,15 @@
       "hash": "6013f05cb3c4381cdb5600ca45b08819eaeec315dd0c47bdca4b436ba2be19db",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:01:11.474Z",
+      "checked_at": "2026-12-21T18:30:29.116Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

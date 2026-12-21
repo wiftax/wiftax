@@ -1,20 +1,20 @@
 {
   "card": "teleport",
-  "updated_at": "2026-12-15T06:11:35.183Z",
+  "updated_at": "2026-12-21T18:40:46.830Z",
   "urls": {
     "https://goteleport.com/docs/reference/deployment/join-methods/": {
       "hash": "30e8bd10d1e1f89cc90de134fd7dd993a0596efe93a5c7cd1c75de8a53147e6f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:16.303Z",
+      "checked_at": "2026-12-21T18:37:26.882Z",
       "quotes_found": 11,
       "quotes_total": 11
     },
     "https://goteleport.com/docs/machine-workload-identity/deployment/generic-oidc.md": {
-      "hash": "4af355ae5f2a1b773579028e4f698d22553b3b7c0b597bc042fbeb62a8cb3b18",
+      "hash": "08f93952a74c264aa390b7b22ca70f2c1402170f0faaafa2b27c36645f1b2a39",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:17.317Z",
+      "checked_at": "2026-12-21T18:37:27.883Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "9c304bf4c31bf39bd8c3175d1c15f30947e089f503245bfb495a53d44b8970d4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:18.318Z",
+      "checked_at": "2026-12-21T18:37:28.882Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -30,7 +30,7 @@
       "hash": "de23dd787137de41d7b616dbe74f59fbb0fcd35386817fff416976032f154df1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:19.319Z",
+      "checked_at": "2026-12-21T18:37:29.883Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "f2de18213fc92d1a58edbd32bd222ef039b934a178e3be0ef8bd77ce1efe360b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:20.358Z",
+      "checked_at": "2026-12-21T18:37:30.935Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "abf926b57eb75b8c4b8fe1c1f4093c5e4f8dd78f91404175180ff0310c67c1e5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:21.358Z",
+      "checked_at": "2026-12-21T18:37:31.935Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,7 +54,7 @@
       "hash": "4b8087c091f446d8a8517337e9da144ae976839d5e105a479730fb7dadf0081c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:22.358Z",
+      "checked_at": "2026-12-21T18:37:32.934Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,31 +62,31 @@
       "hash": "e4b50768bad2967a483c155578c6b02a66a45074c86f9652cfd7ec5ff732fe38",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:23.359Z",
+      "checked_at": "2026-12-21T18:37:33.935Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://goteleport.com/docs/enroll-resources/auto-discovery/servers/azure-vm-discovery/azure-vm-discovery-manual.md": {
-      "hash": "207ad0c782c82b60bde3bc71dacb5a55547b0d605c2b6279a0f6f962af6fe773",
+      "hash": "26e1daf74d8e4edbcda4a288c13729a1d525f55614680ad80bf015bd307a224f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:24.359Z",
+      "checked_at": "2026-12-21T18:37:34.935Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://goteleport.com/docs/enroll-resources/auto-discovery/servers/gcp-discovery.md": {
-      "hash": "a220cc7a4dd7df073594c6a8c88f46fddff4e6e0a36e7431a45e5efcb9b2ebf6",
+      "hash": "d06bb0ff836c14f4fd6867e78cda660c94371b08b06dfcd3448a49433a49c21a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:25.359Z",
+      "checked_at": "2026-12-21T18:37:35.935Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://goteleport.com/docs/enroll-resources/auto-discovery/kubernetes/gke-discovery.md": {
-      "hash": "7490c6f2ba0fb658494730478c106ec66931188e04f94ad03f6d09a896813dec",
+      "hash": "3cb57dabbe642ad4496533139d87c9d5f0677663c024b2f77ec7e2c4d7e468ec",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:26.360Z",
+      "checked_at": "2026-12-21T18:37:36.936Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "11db09f3ad636700bd619ccf71a60683048454ac4137256304f0fdcc99991b2a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:27.360Z",
+      "checked_at": "2026-12-21T18:37:37.937Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "f32dc04e3b3325933a86261c4dc00365e26685d8492485beff93feebce0472eb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:28.360Z",
+      "checked_at": "2026-12-21T18:37:38.938Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "7e360b0e86aa6699b0cc27ca96aa4f8fa5d42a2dec50e80b473e4c606e2a378f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:29.362Z",
+      "checked_at": "2026-12-21T18:37:39.939Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,15 +118,15 @@
       "hash": "93462bd9021adba94f13e83c1473ea9d883541a59d797f7d84265ed9c5cf39b6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:30.362Z",
+      "checked_at": "2026-12-21T18:37:40.940Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://goteleport.com/docs/identity-governance/access-requests/plugins/pagerduty.md": {
-      "hash": "c7a8ef6f021c936c70e571b6fd19a3dcdde4e3fdafaae266120ac58f1ff10421",
+      "hash": "310b2c7ba848da976187f16b93ea17d0acf3a618a6368a95a908f091d8582529",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:31.362Z",
+      "checked_at": "2026-12-21T18:37:41.939Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,15 +134,15 @@
       "hash": "a0b5a01f46f20ae98b7b906a19868af0e254843db2e716137d5a8b3c67de0973",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:32.361Z",
+      "checked_at": "2026-12-21T18:37:42.940Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://goteleport.com/docs/installation/agents/join-token.md": {
-      "hash": "01787d328c00859dffcce53756bfb8a873b8b5752f44e7bc536be3c72f874251",
+      "hash": "ad19575ef208fef0ffca8641643f521d4b9fb0c7ed1bfeeb34fae28d1db41ad7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:33.362Z",
+      "checked_at": "2026-12-21T18:37:43.940Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,15 +150,15 @@
       "hash": "cee1f644a245cefcbe96b90b7a8edfeba00a9ccadcf93985956d0e3f282ce84d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T06:08:34.362Z",
+      "checked_at": "2026-12-21T18:37:44.940Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

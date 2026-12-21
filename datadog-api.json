@@ -1,12 +1,12 @@
 {
   "card": "datadog-api",
-  "updated_at": "2026-12-15T06:11:17.680Z",
+  "updated_at": "2026-12-21T18:40:27.840Z",
   "urls": {
     "https://docs.datadoghq.com/account_management/workload_identity_federation/": {
-      "hash": "1278bc3a6aa226075e53d437303da8548ef41a0b4323157f910afec181402446",
+      "hash": "f2a1d00f37b50c7c9404bd76b38b9b157fed0d587023f97cb6eb95c4d43a026d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:31.909Z",
+      "checked_at": "2026-12-21T18:27:49.390Z",
       "quotes_found": 0,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "231a5a05c2bf0a8fdb0cc4204ed5ec1d44bdefefb3fde465868ee4f90b8a3226",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:32.913Z",
+      "checked_at": "2026-12-21T18:27:50.389Z",
       "quotes_found": 3,
       "quotes_total": 4
     },
@@ -22,31 +22,31 @@
       "hash": "6d425327e0240ede592db8dcf05fcddf10d2aff900a209b00d4edad59511705b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:33.918Z",
+      "checked_at": "2026-12-21T18:27:51.390Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.datadoghq.com/integrations/guide/aws-manual-setup/": {
-      "hash": "97bc89f9cd86cd30534727e35d0198362985b9102c16bb8b4a2b39f5c524e5be",
+      "hash": "7c62e59098bdd6255ac0da193fdb5869ec165e797aad256e65fa41a4c8f76fa3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:34.918Z",
+      "checked_at": "2026-12-21T18:27:52.391Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.datadoghq.com/integrations/amazon_web_services/": {
-      "hash": "bfc3bcbdded4ca8a299a355e7b7cb54050ac15969d222fc0ebd4fd909a71072d",
+      "hash": "832dc09706affae4d341cd30aff7beef1dd568548bf15bf12940d71c784dd1be",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:35.919Z",
+      "checked_at": "2026-12-21T18:27:53.575Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.datadoghq.com/integrations/google_cloud_platform/": {
-      "hash": "41496c0254d74ca9d6859b818b81cf343e5069edd301f32f82d8040b3870ac21",
+      "hash": "e566f5eb241c919d3f4e04652dea30c0d675ac1c1269d05a986a7be2a68f28e6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:36.919Z",
+      "checked_at": "2026-12-21T18:27:54.573Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "31a513389e955dd7667324917ef5ecb3ad1b29ba7da96cc9e61615b072eee4cd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:37.919Z",
+      "checked_at": "2026-12-21T18:27:55.574Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "684516c8b7a74b15cfb01db44c55693de926cea514314091a625a3df8a010dda",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:38.919Z",
+      "checked_at": "2026-12-21T18:27:56.575Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,31 +70,31 @@
       "hash": "0968eaa4a0e369e79eb108082f656cc82a6301864e840f551ef779841fbf2ab0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:39.920Z",
+      "checked_at": "2026-12-21T18:27:57.576Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.datadoghq.com/api/latest/scopes/": {
-      "hash": "5156ed867973c7eb84eff1d68cfe3d9542849fb64ad276b4000a67fdd809af11",
+      "hash": "414bb197aa435ef5f5bf40b6cb96da1afe333a365cc15992796b25845721d718",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:40.921Z",
+      "checked_at": "2026-12-21T18:27:58.576Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://raw.githubusercontent.com/DataDog/datadog-api-client-python/master/.generator/schemas/v2/openapi.yaml": {
-      "hash": "7aa8a1280b3cdbbe6e13c60c9c5a7a256615180ff02381629917d9cd7cf39b02",
+      "hash": "76453cbd4b5b3f04c8573cf9492d3559427e67982482d7647000cde32afbd60c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:58:36.090Z",
+      "checked_at": "2026-12-21T18:27:53.573Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "3f5d3a6f047458a468efbc704d561f0404736cef996071e85b8ebff875dd5b23",
+      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-15T05:54:45.739Z",
+      "checked_at": "2026-12-21T18:24:04.802Z",
       "quotes_found": 1,
       "quotes_total": 1
     }
