@@ -1,12 +1,12 @@
 {
   "card": "everbridge-suite",
-  "updated_at": "2026-12-21T18:40:30.085Z",
+  "updated_at": "2026-12-28T19:53:04.483Z",
   "urls": {
     "https://developers.everbridge.net/home/docs/ebs-gs-guide-authentication-types.md": {
       "hash": "17e9bb5c8230b145baacbe566927e53ce1a10180c733310b83d0f789671e069c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:46.051Z",
+      "checked_at": "2026-12-28T19:42:13.098Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "2bf2d6d1ee142358751cef6454c3ea6760186425e455463508ffc0d6bd89a21f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:47.052Z",
+      "checked_at": "2026-12-28T19:42:14.098Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -22,7 +22,7 @@
       "hash": "0d46866a67fe38d8a1ac05cd9d037dcdcf589fe0edf8599a47fc98430cce2817",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:48.053Z",
+      "checked_at": "2026-12-28T19:42:15.097Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,15 +30,15 @@
       "hash": "b021953f5071ae15d673ef2e570876811bbc4838bfd14e801216b75c3884bc58",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:49.053Z",
+      "checked_at": "2026-12-28T19:42:16.098Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

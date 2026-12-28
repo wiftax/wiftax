@@ -1,20 +1,20 @@
 {
   "card": "push-security",
-  "updated_at": "2026-12-21T18:40:36.382Z",
+  "updated_at": "2026-12-28T19:53:11.047Z",
   "urls": {
     "https://pushsecurity.com/help/audience/engineering/rest-v1/": {
       "hash": "7037ff91883de3ebc24ee929c87fca72d4827cd84c76f9f552f0975b071c4dab",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:51.258Z",
+      "checked_at": "2026-12-28T19:47:24.925Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://pushsecurity.com/help/audience/administrators/docs/install-the-browser-extension/managed-deployment-using-microsoft-group-policy": {
-      "hash": "43ca03087a459a10e7a1af113db4d1184e349c3474680b02d74efc1e2435f646",
+      "hash": "8e7f1b14fadb08d87d80a20dd5f169573b72eb1f0ea43bebfee471b8bcd89e67",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:52.257Z",
+      "checked_at": "2026-12-28T19:47:26.021Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,39 +22,39 @@
       "hash": "03ff45cd3834596334f483b301bb09b7e56cb61985be413da482135ac23d55e7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:53.258Z",
+      "checked_at": "2026-12-28T19:47:27.021Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://pushsecurity.com/help/audience/administrators/docs/add-employees": {
-      "hash": "fb9622e2e7c5058db4e50fe4ec4164c7f82bed9f02b203949dd7c7ad7e8f3b3f",
+      "hash": "dde95e189c0405033896c0aff9e3555af4119234f6dd7f478f9ec5057b4e5d84",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:54.258Z",
+      "checked_at": "2026-12-28T19:47:28.021Z",
       "quotes_found": 0,
       "quotes_total": 4
     },
     "https://pushsecurity.com/help/audience/administrators/docs/connect-to-siem-or-soar/ingesting-events-using-datadog": {
-      "hash": "c4e0f6fbdf407841186befed6030f45a6a68e3d7abfdc920a2e0f27bede0d26a",
+      "hash": "c4a32aa3dd27bea4d0e582d9d5cc0c44465c42c87847568f7f0f842c344edae2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:55.262Z",
+      "checked_at": "2026-12-28T19:47:29.021Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://pushsecurity.com/help/audience/administrators/docs/connect-to-siem-or-soar/ingesting-events-using-splunk-cloud": {
-      "hash": "56892ed15836153087cd6e25aa214d600473c56a968c6b10614641e6930d0114",
+      "hash": "d3b6dbc80a5477aab41abcb8bee92f11398b118005c020616d3fc567b7cb4ef4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:56.261Z",
+      "checked_at": "2026-12-28T19:47:30.022Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://pushsecurity.com/help/audience/administrators/docs/connect-to-siem-or-soar/ingesting-events-using-azure-monitor-and-microsoft-sentinel": {
-      "hash": "733c13689245453b098a385b9277cf335535c84fcf4c1a5c0f151a881e8a2527",
+      "hash": "09063627a688ea55255663e3edd2591f02b1328a01675f153dc4f79741d98abb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:57.262Z",
+      "checked_at": "2026-12-28T19:47:31.023Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,23 +62,23 @@
       "hash": "5dcabad1b321e67a4e3848d4ff43891060d8dc88cd7571803f79f850ee85ccae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:58.263Z",
+      "checked_at": "2026-12-28T19:47:32.025Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://pushsecurity.com/help/audience/administrators/docs/administering-push": {
-      "hash": "92887415679f038f51b268cc69d027fdc263785c7eeab0574fad2f96ffcbc6bb",
+      "hash": "f48d8c5a5f09842f68502d13ee840008311d65d439774fd6145abbcc96233641",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:59.264Z",
+      "checked_at": "2026-12-28T19:47:33.026Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

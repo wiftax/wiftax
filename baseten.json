@@ -1,20 +1,20 @@
 {
   "card": "baseten",
-  "updated_at": "2026-12-21T18:40:27.043Z",
+  "updated_at": "2026-12-28T19:53:01.240Z",
   "urls": {
     "https://docs.baseten.co/organization/api-keys.md": {
-      "hash": "86b014721c1c19c34619000fdda45a2f24755523eafa3bf75b1db07bc07fd068",
+      "hash": "c07ea12a8e3539d7258e4f75562ee8e2cfab945a92d055d45386d18ac81be3f6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:14.449Z",
-      "quotes_found": 9,
+      "checked_at": "2026-12-28T19:37:36.665Z",
+      "quotes_found": 8,
       "quotes_total": 11
     },
     "https://docs.baseten.co/deployment/ci-cd.md": {
       "hash": "82877cc040e4f737cd3d48b4435027de7d4180209398504b140ada4be25e4db6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:15.448Z",
+      "checked_at": "2026-12-28T19:37:37.665Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "8bc7d3880e9abff96dcd5bc84d6d825f5ce91cb12b139dc667ba0d5a91e7247d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:16.450Z",
+      "checked_at": "2026-12-28T19:37:38.665Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,15 +30,15 @@
       "hash": "971d5b61ab1c3f736e40483b1e8702c8c553506604045bb6caf85ea445c3cffe",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:15.646Z",
+      "checked_at": "2026-12-28T19:37:37.918Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/sandboxes/authentication.md": {
-      "hash": "dba0fd3edfcfdbcfd8876d4c6d248058ffe91bd90081b009f9f10c3510936de0",
+      "hash": "8bdaa8048cec3f9fab9b98dc89f032129ffb63885f7f5ce0511ff8ffe475ee3a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:17.449Z",
+      "checked_at": "2026-12-28T19:37:39.666Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "0a16c7b3fd07294b7cea3f2160f230637a87e54bb8365ee55e4b6bc163a9d2bb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:18.450Z",
+      "checked_at": "2026-12-28T19:37:40.667Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "f66bede1070af61e3a0a0ba30a4b1131efb3816dcb098329d1eef7d0f25d636f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:19.450Z",
+      "checked_at": "2026-12-28T19:37:41.667Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/organization/oidc.md": {
-      "hash": "b1750bf6b3175e33678e44a4b93f04d676338127f82feaa4b92d7178ae77cacf",
+      "hash": "66ba350e8f76fd470f696cb0aff4012dbfecaa8c374f920b574ce86418fa9429",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:20.451Z",
+      "checked_at": "2026-12-28T19:37:42.668Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -70,7 +70,7 @@
       "hash": "d4dee06d07f46406a1aed3e21107972cb53b92758d3f8c9c9b4e4f19568b6f06",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:21.453Z",
+      "checked_at": "2026-12-28T19:37:43.668Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,23 +78,23 @@
       "hash": "a14763df0fb421a588efa8d6936100701de26f4e84c451b37a9602c737815973",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:22.453Z",
+      "checked_at": "2026-12-28T19:37:44.668Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.baseten.co/engines/performance-concepts/cloud-storage-deployment.md": {
-      "hash": "8c7e2b72bede5d665d2d43fb6da47bf0977ad3fdf42135694b8a2245ec47d582",
+      "hash": "cf1a4a834175138a62780e0e5bdf38f5e0710357da2ac29bfcf0ac609da10e55",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:23.453Z",
+      "checked_at": "2026-12-28T19:37:45.669Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/development/model/dependencies.md": {
-      "hash": "15ac798e203053b3ffa297a5f36345d007fd0dd71980624b926240d3c5f99379",
+      "hash": "18119e1064a4418e0bd914973536b89743b3604dd84210ee4e4145f7a3839561",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:24.491Z",
+      "checked_at": "2026-12-28T19:37:46.739Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -102,23 +102,23 @@
       "hash": "905825ce6ca3e4e6f083253d2da3b5a00232a1f2aec05f886c4b135aa7eddf4b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:25.491Z",
+      "checked_at": "2026-12-28T19:37:47.738Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/organization/audit-logs.md": {
-      "hash": "1479770a1ff3eecb6db00309cbdde06c7ee7d9e4618bd927767b794d4465f2d0",
+      "hash": "c45bd859facc859b099b3d8209105361090ad54a532f48bb5e94579db0141c47",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:26.492Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-28T19:37:48.739Z",
+      "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.baseten.co/reference/management-api/api-keys/creates-an-api-key.md": {
-      "hash": "142a095f263ada163ef5bc63d2ea4ceaa81597bbca554c7aa87ff8c51e6e0bf6",
+      "hash": "058ef3b2fa9450da17dc7d1bfcc4a5031b3f56b69570e5175c0367cedd1b91b9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:27.493Z",
+      "checked_at": "2026-12-28T19:37:49.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,23 +126,23 @@
       "hash": "7061d8c05ecc77bc9e93abf5fd1217a6f6d3e1758b4301cf535ffca99a5d3848",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:28.494Z",
+      "checked_at": "2026-12-28T19:37:50.739Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.baseten.co/reference/management-api/api-keys/lists-the-users-api-keys.md": {
-      "hash": "d536eb34905205ae7aea3352888c00c03d42c989bbd55048f78c69de5b340524",
+      "hash": "18faaf97420d2dd2e8ae1b8e6f8f873b20792644afd3befec5ae51dd526a999d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:25:29.495Z",
+      "checked_at": "2026-12-28T19:37:51.780Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

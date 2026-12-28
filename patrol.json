@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "date": "2026-12-21",
-  "started_at": "2026-12-21T18:23:55.626Z",
-  "finished_at": "2026-12-21T18:44:59.597Z",
-  "duration_s": 1264,
+  "date": "2026-12-28",
+  "started_at": "2026-12-28T19:36:15.568Z",
+  "finished_at": "2026-12-28T19:57:45.788Z",
+  "duration_s": 1290,
   "dry_run": false,
   "partial": false,
   "sisyphus": {
@@ -33,12 +33,12 @@
     {
       "card": "upwind",
       "from": "https://docs.upwind.io/assets/js/37ee0c64.eee168e4.js",
-      "to": "https://docs.upwind.io/assets/js/37ee0c64.5c834ab8.js"
+      "to": "https://docs.upwind.io/assets/js/37ee0c64.dda7446e.js"
     },
     {
       "card": "upwind",
       "from": "https://docs.upwind.io/assets/js/e5ce9b41.59127648.js",
-      "to": "https://docs.upwind.io/assets/js/e5ce9b41.89c41ab0.js"
+      "to": "https://docs.upwind.io/assets/js/e5ce9b41.87c69c6c.js"
     },
     {
       "card": "upwind",
@@ -73,102 +73,120 @@
   ],
   "cards": 175,
   "urls": 2144,
-  "urls_ok": 2039,
+  "urls_ok": 2030,
   "receipts": 3759,
-  "receipts_found": 3459,
+  "receipts_found": 3424,
   "drift": {
-    "cards": 149,
-    "urls": 222
+    "cards": 151,
+    "urls": 238
   },
   "unreachable": {
-    "urls": 105,
+    "urls": 114,
     "hosts": [
       {
         "host": "web.archive.org",
         "urls": 27,
         "failure": "blocked",
-        "max_streak": 2
+        "max_streak": 3
       },
       {
         "host": "docs.cudocompute.com",
         "urls": 15,
         "failure": "blocked",
-        "max_streak": 8
+        "max_streak": 9
       },
       {
         "host": "docs.splunk.com",
         "urls": 11,
         "failure": "blocked",
-        "max_streak": 8
+        "max_streak": 9
       },
       {
         "host": "support.lumos.com",
         "urls": 9,
         "failure": "gone",
-        "max_streak": 4
+        "max_streak": 5
       },
       {
         "host": "help.nightfall.ai",
         "urls": 7,
         "failure": "empty",
+        "max_streak": 2
+      },
+      {
+        "host": "developer.kyriba.com",
+        "urls": 6,
+        "failure": "server",
         "max_streak": 1
       },
       {
         "host": "help.splunk.com",
         "urls": 5,
         "failure": "blocked",
-        "max_streak": 8
+        "max_streak": 9
       },
       {
         "host": "docs.coupa.com",
         "urls": 4,
         "failure": "empty",
-        "max_streak": 5
+        "max_streak": 6
+      },
+      {
+        "host": "api.socket.dev",
+        "urls": 2,
+        "failure": "blocked",
+        "max_streak": 1
       },
       {
         "host": "docs.upwind.io",
         "urls": 2,
         "failure": "empty",
-        "max_streak": 4
+        "max_streak": 5
       },
       {
         "host": "support.ironcladapp.com",
         "urls": 2,
         "failure": "gone",
-        "max_streak": 5
+        "max_streak": 6
       },
       {
         "host": "www.sentinelone.com",
         "urls": 2,
         "failure": "blocked",
-        "max_streak": 8
+        "max_streak": 9
       },
       {
         "host": "blog.51sec.org",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 8
+        "max_streak": 9
       },
       {
         "host": "chatgpt.com",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 3
+        "max_streak": 4
       },
       {
         "host": "compass.coupa.com",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 2
+        "max_streak": 3
       },
       {
         "host": "docs.blinkops.com",
         "urls": 1,
         "failure": "empty",
-        "max_streak": 2
+        "max_streak": 3
       },
       {
         "host": "docs.lambda.ai",
+        "urls": 1,
+        "failure": "gone",
+        "max_streak": 2
+      },
+      {
+        "host": "github.com",
         "urls": 1,
         "failure": "gone",
         "max_streak": 1
@@ -177,51 +195,51 @@
         "host": "graphql-spec.runpod.io",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 8
+        "max_streak": 9
       },
       {
         "host": "raw.githubusercontent.com",
         "urls": 1,
         "failure": "gone",
-        "max_streak": 5
+        "max_streak": 6
       },
       {
         "host": "readme.reco.ai",
         "urls": 1,
         "failure": "empty",
-        "max_streak": 7
+        "max_streak": 8
       },
       {
         "host": "support.expel.io",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 8
+        "max_streak": 9
       },
       {
         "host": "www.elastic.co",
         "urls": 1,
         "failure": "gone",
-        "max_streak": 4
+        "max_streak": 5
       },
       {
         "host": "www.vultr.com",
         "urls": 1,
         "failure": "blocked",
-        "max_streak": 8
+        "max_streak": 9
       }
     ]
   },
-  "assessed": 147,
+  "assessed": 149,
   "notices": [],
   "refresh": null,
   "issues": [],
   "unreachable_issues": {
     "opened": [
-      "https://github.com/wiftax/wiftax/issues/107",
-      "https://github.com/wiftax/wiftax/issues/108",
-      "https://github.com/wiftax/wiftax/issues/109"
+      "https://github.com/wiftax/wiftax/issues/111",
+      "https://github.com/wiftax/wiftax/issues/112"
     ],
     "updated": [
+      "https://github.com/wiftax/wiftax/issues/107",
       "https://github.com/wiftax/wiftax/issues/61",
       "https://github.com/wiftax/wiftax/issues/62",
       "https://github.com/wiftax/wiftax/issues/102",
@@ -232,6 +250,8 @@
       "https://github.com/wiftax/wiftax/issues/66",
       "https://github.com/wiftax/wiftax/issues/67",
       "https://github.com/wiftax/wiftax/issues/106",
+      "https://github.com/wiftax/wiftax/issues/108",
+      "https://github.com/wiftax/wiftax/issues/109",
       "https://github.com/wiftax/wiftax/issues/68",
       "https://github.com/wiftax/wiftax/issues/97",
       "https://github.com/wiftax/wiftax/issues/85",
@@ -264,13 +284,6 @@
       "error": false
     },
     {
-      "id": "atlassian-cloud",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
       "id": "cisco-catalyst-sd-wan-manager",
       "drifted": 0,
       "unreachable": 0,
@@ -293,7 +306,7 @@
     },
     {
       "id": "customer-io",
-      "drifted": 2,
+      "drifted": 4,
       "unreachable": 0,
       "action": "skipped: a notice for this card is already open",
       "error": false
@@ -314,13 +327,6 @@
     },
     {
       "id": "figma",
-      "drifted": 0,
-      "unreachable": 0,
-      "action": "no drift",
-      "error": false
-    },
-    {
-      "id": "gitguardian-platform",
       "drifted": 0,
       "unreachable": 0,
       "action": "no drift",
@@ -442,1029 +448,1043 @@
       "id": "abnormal-security",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9wecjWfXUgsF4fKyS\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNEik2VFYPynCGKNuA\"}",
       "error": true
     },
     {
       "id": "aembit-workload-iam",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9wfMqhM1wDoSqfxRK\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNEnTv6aNcTbpjqcUH\"}",
       "error": true
     },
     {
       "id": "anecdotes",
       "drifted": 3,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9wfc8fUKofCduJtyS\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNEmDpScJtTHRBfcWy\"}",
       "error": true
     },
     {
       "id": "anthropic-api",
       "drifted": 4,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9wgbxRMVPbLGj9hCh\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNEnDXpcCH97CEP28v\"}",
       "error": true
     },
     {
       "id": "apple-business-manager",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9xQkuSyyZPtWQKiGp\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNFLhhgReJc19pbXf7\"}",
       "error": true
     },
     {
       "id": "arcade-dev",
       "drifted": 3,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9xRFbrWW3Bwya4iLY\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNFQv5MADzRtkqgrT2\"}",
+      "error": true
+    },
+    {
+      "id": "atlassian-cloud",
+      "drifted": 1,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNFQvCuYLwvTe7vgja\"}",
       "error": true
     },
     {
       "id": "aws-iam",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9xVDer1NFzfkgvC7o\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNFRud9CdtLVxKkomw\"}",
       "error": true
     },
     {
       "id": "axonius",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9xTUznsychipyupnL\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNFoEcKDFe7cFChnJX\"}",
       "error": true
     },
     {
       "id": "azure-entra-workload-identity",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9xu2frBBgbxXpke9a\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNFrxEThvRuu5SPycn\"}",
       "error": true
     },
     {
       "id": "baseten",
-      "drifted": 2,
+      "drifted": 3,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9xw1fhzyhm26qjpyS\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNFtSUN9iECYYrtj4p\"}",
       "error": true
     },
     {
       "id": "beyondtrust-password-safe",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9xyyzKNqjEvJNk6uH\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNFvgAVzy5scxg69tY\"}",
       "error": true
     },
     {
       "id": "britive-cloud-pam",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9y6S2HRaJb7MNpnWt\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNGHFn8PYaknutZtrU\"}",
       "error": true
     },
     {
       "id": "bynder",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9yNJmnQAQp8nb6CAV\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNGLUhsPYSEutQGf17\"}",
       "error": true
     },
     {
       "id": "c1-identity-platform",
       "drifted": 4,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9yUzsuENzDHW9GhtQ\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNGUuZZ8dwT1orQ7AF\"}",
       "error": true
     },
     {
       "id": "chainguard-platform",
       "drifted": 4,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9yo72nRJimRMW3NGv\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNGjHwTag5E38PrETz\"}",
       "error": true
     },
     {
       "id": "checkpoint-infinity",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9yjshEw11fT9ZYxo4\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNGp1GzaYWRzjbzQLZ\"}",
       "error": true
     },
     {
       "id": "cisco-duo-admin-api",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9yspAWMYi79C8k5n2\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNGwgx19QMTc49JtzP\"}",
       "error": true
     },
     {
       "id": "cisco-webex",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9z1kAC7mkStVL8Hja\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNGxgcZsCW7qxou6Bs\"}",
       "error": true
     },
     {
       "id": "clearfeed",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9zDtyg4KkzJoNwB6B\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNHB5auibGj7kr4VG4\"}",
       "error": true
     },
     {
       "id": "cloudflare-api",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9zHck9y3kg4TLczDH\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNHSxAaeoSHHQxN1NE\"}",
       "error": true
     },
     {
       "id": "coreweave-api",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9zLbPM5SSsAUoKMy7\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNHUw6ShvWi7fVMYST\"}",
       "error": true
     },
     {
       "id": "coreweave-cks",
       "drifted": 3,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9zYzYardZBaERqf4d\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNHiL4he6zTPMmiskV\"}",
       "error": true
     },
     {
       "id": "coreweave-forge",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9zhRSC2W3Sd56nLmw\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNHwxmyb1EWB3v8FoJ\"}",
       "error": true
     },
     {
       "id": "coreweave-object-storage",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9zndWMnhFkhA7rFru\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNHyhpoRk8DtuPaiHw\"}",
       "error": true
     },
     {
       "id": "coupa-core-platform",
       "drifted": 1,
       "unreachable": 5,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFN9zsbSX4CvEH3J9pFs\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNJ1w784sBfEYgXd8T\"}",
       "error": true
     },
     {
       "id": "crowdstrike-falcon-api",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA13GE9Qsvtb3Xxfh5\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNJCLw61UWWrVTho7u\"}",
       "error": true
     },
     {
       "id": "crusoe-cloud",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA1GQdVnPeFzgnpvDR\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNJSyom6myaknmbadN\"}",
       "error": true
     },
     {
       "id": "cudo-compute",
       "drifted": 1,
       "unreachable": 15,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA1LcsNfcfAHyWCDMa\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNJWCh84JKNJwpG97o\"}",
       "error": true
     },
     {
       "id": "cyberark-conjur-cloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA1McTBPGmCENJrRuk\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNJUxgFT3p8m9ocXnN\"}",
       "error": true
     },
     {
       "id": "cyberark-identity-platform",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA1YH2gHUfNG3zmXxD\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNJfNjm35zuhZrRST6\"}",
       "error": true
     },
     {
       "id": "cyera-data-security",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA1nQYKFnSpFMjcgoC\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNJv1E7ycpNkdua1Gr\"}",
       "error": true
     },
     {
       "id": "datadog-api",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA1oeVfEAiYHWtp8WL\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNJxEorUnqTaisTYVH\"}",
       "error": true
     },
     {
       "id": "defakto-mint",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA1t7cio44fVYfqmHN\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNJwVWg5Rb1PPQgrU6\"}",
       "error": true
     },
     {
       "id": "delinea-secret-server",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA233NRzAbZ3K6bTmg\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNK7Aj8oKLD7nBqgk9\"}",
       "error": true
     },
     {
       "id": "denvr-cloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA2HB7mBiSHrMvymK4\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNKvHFudyaPNsWvpad\"}",
       "error": true
     },
     {
       "id": "descope-agentic-identity-hub",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA2GgHUpn2r5LXxQ5a\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNKQ2fw41B1pXU4JC5\"}",
       "error": true
     },
     {
       "id": "digitalocean-api",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA2M9GUwLJU2YjWFsy\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNKQme7Hqc127XxWPZ\"}",
       "error": true
     },
     {
       "id": "docontrol",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA2VpVhG67pU9xfHhq\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNKYxaZ3r3xDNYWkFb\"}",
       "error": true
     },
     {
       "id": "docusign-esignature",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA2jxAtUfQVR7pMsv3\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNKr4kjGyMjS3oVmLJ\"}",
       "error": true
     },
     {
       "id": "doppler-secrets",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA2ngdWrrpUCMBtiFN\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNKroxBY86W5HDUFxH\"}",
       "error": true
     },
     {
       "id": "drata",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA2qQypzBu5EcA5rCr\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNL1F2pn3ZY5YkeVSV\"}",
       "error": true
     },
     {
       "id": "elastic-cloud-api",
       "drifted": 1,
       "unreachable": 1,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA37HSWRZgvLSLFT1Q\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNLPooSYDTtSpkt1pK\"}",
       "error": true
     },
     {
       "id": "elastic-cloud-enterprise",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA3Mfb4RZhT6huH4EB\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNLbDV8suj8M2vAzsr\"}",
       "error": true
     },
     {
       "id": "elevenlabs",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA3MuoVw18nf2Eyeeo\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNLbTYqmoYZNzHDvdK\"}",
       "error": true
     },
     {
       "id": "ema",
-      "drifted": 1,
+      "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA3SsPNDuicqhnYzgz\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNLbiCMbUuZiEM7XoH\"}",
       "error": true
     },
     {
       "id": "everbridge-suite",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA3dXmcfaLkWXLM2og\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNLqMCRLZ4EbDCMtd2\"}",
       "error": true
     },
     {
       "id": "flagsmith",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA3phHDUTRJ6M9vFFP\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNM6yUvFvkZYfY88Qo\"}",
       "error": true
     },
     {
       "id": "floqast",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA3rBFN1VjDNMAe7S6\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNM4je6rNK55zmTjGn\"}",
       "error": true
     },
     {
       "id": "fluidstack",
       "drifted": 1,
       "unreachable": 11,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA3uQe7bpTFPkudBMc\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNM5yc4xkufVaGuhja\"}",
       "error": true
     },
     {
       "id": "fortinet-fortigate",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA47ZQDqtaKxY6nup1\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNMJNp1NBdbyCxK4V3\"}",
       "error": true
     },
     {
       "id": "freshworks-freshdesk",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA4KxSFr7SYzNjN36M\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNMU3iLofnEaB558kS\"}",
       "error": true
     },
     {
       "id": "freshworks-freshservice",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA4Ut5DiPghshFc4rn\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNMXmZDPPPJJX8RHk4\"}",
       "error": true
     },
     {
       "id": "genesis-cloud",
       "drifted": 1,
       "unreachable": 4,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA4YrKYQBMdsnXktvg\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNMZFtyYyPWq34H1d9\"}",
+      "error": true
+    },
+    {
+      "id": "gitguardian-platform",
+      "drifted": 10,
+      "unreachable": 0,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNMexXSL2cFwq7ba9x\"}",
       "error": true
     },
     {
       "id": "gong-platform",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA4nEtzEJEV6NwJ7BU\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNMwKoCL5PQwWW2CtN\"}",
       "error": true
     },
     {
       "id": "google-cloud-iam",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA4xuBUwRvoPVNm8Ci\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNMwaNoJXSsheVyDma\"}",
       "error": true
     },
     {
       "id": "google-threat-intelligence",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA53NCHskYmsr3ZHkX\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNN1HqXQA6F23GhAAW\"}",
       "error": true
     },
     {
       "id": "granola",
-      "drifted": 4,
+      "drifted": 3,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA58aJF1H2ARcqDtR9\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNN7k3ELb6y42DGbSK\"}",
       "error": true
     },
     {
       "id": "greenhouse-recruiting",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA5LyGFgWxfNtSWt6v\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNNMdGMemcp2RshRJF\"}",
       "error": true
     },
     {
       "id": "hackerone",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA5Vemc4onyizLdWUW\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNNUKnBPgk6sUFpnFH\"}",
       "error": true
     },
     {
       "id": "hot-aisle",
       "drifted": 3,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA5bMbSnL5iZwFWJ8a\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNNY3QDs1Bnj1mz74w\"}",
       "error": true
     },
     {
       "id": "hyperbolic",
-      "drifted": 1,
+      "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA5cMCVrEARERYCbdG\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNNbWvmw2Hqc6uYtSP\"}",
       "error": true
     },
     {
       "id": "infisical-secrets",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA5oW67eo8U65VUyte\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNNofLfqSXquzDA6hs\"}",
       "error": true
     },
     {
       "id": "ironclad-clm",
       "drifted": 1,
       "unreachable": 2,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA5zRJc5HG4SEA7uD6\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNNwbrspsecZXbYkHj\"}",
       "error": true
     },
     {
       "id": "island-enterprise-browser",
-      "drifted": 1,
+      "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA64dnt24bt4BmNEB1\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNP5HjRGJvCFWpwTML\"}",
       "error": true
     },
     {
       "id": "jumpcloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA6Ba9zhazp7Zpw6Qe\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNP3YrCrVqmajJs7jV\"}",
       "error": true
     },
     {
       "id": "kentik-platform",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA6WAvqcHpHiXAvTfL\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNPHCCRLQ2UCbwVv3A\"}",
       "error": true
     },
     {
       "id": "keycard-agent-identity",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA6XQv1o2WpWs75fx2\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNPPPj6mc2epE7LNLz\"}",
       "error": true
     },
     {
       "id": "kibana",
       "drifted": 2,
-      "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA6ZtfAqNtHcu5DQRQ\"}",
+      "unreachable": 1,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNPWq1reoQRQHbEx4o\"}",
       "error": true
     },
     {
       "id": "kisi",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA6nJ3gffM2hcWbwpd\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNPaoFZrwr8MZBtB7J\"}",
       "error": true
     },
     {
       "id": "knowbe4-ksat",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA73upy7aRdKgEwkaT\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNPmTUwbFGDuL8amHM\"}",
       "error": true
     },
     {
       "id": "kyriba",
-      "drifted": 2,
-      "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA71vrKSRjzd3tucZm\"}",
+      "drifted": 1,
+      "unreachable": 6,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNPvPNi8xWak1rhLEZ\"}",
       "error": true
     },
     {
       "id": "lambda-cloud",
       "drifted": 3,
       "unreachable": 1,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA74QyeSgdkiFP1re4\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNPyrZq2LqzzELo3bm\"}",
       "error": true
     },
     {
       "id": "lucid-suite",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA7HoDnRRrccP5HATo\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNQ2qF1AK4mVuVugDM\"}",
       "error": true
     },
     {
       "id": "lumos-identity-platform",
       "drifted": 1,
       "unreachable": 9,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA7Ui8rr9wwDMGpkA2\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNQCW6W977CtALzjfK\"}",
       "error": true
     },
     {
       "id": "material-security",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA7XgutpTyRUcpGFr7\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNQFyia1hEisRu3U3p\"}",
       "error": true
     },
     {
       "id": "metronome",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA7Zft8xRXbs3ijihN\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNQR9ZgxbGtbxZ3fhx\"}",
       "error": true
     },
     {
       "id": "modal",
-      "drifted": 4,
+      "drifted": 6,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA7g7e7oEcUbUUBUYH\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNQX6qQ8HXJztr3wtV\"}",
       "error": true
     },
     {
       "id": "monte-carlo",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA83CYeSCZQRtPFJ8F\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNQfXk5yGxzdUonnWK\"}",
       "error": true
     },
     {
       "id": "nebius-ai-cloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA84w16C2WwaGd5cQK\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNQhGcKXwSBQSwEoBB\"}",
       "error": true
     },
     {
       "id": "nebius-ai-studio",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA86fpVCCaZ7aAjs4h\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNQwA8YUBdorTw733P\"}",
       "error": true
     },
     {
       "id": "netbox-labs-netbox-cloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA8AdjrRANRWUA8BJG\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNQvuhLVH2G9Gqh23u\"}",
       "error": true
     },
     {
       "id": "nightfall-dlp",
       "drifted": 1,
       "unreachable": 7,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA8ZCgvNE3kaSGrLSC\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNR6q1BkQty7wEV7RY\"}",
       "error": true
     },
     {
       "id": "ninjaone-platform",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA8XiGV9uMDZ47VqRj\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNR8KPJU3MFfg6WGF8\"}",
       "error": true
     },
     {
       "id": "nscale-nks",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA8fQAyZNj7iPhxeLy\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNRPCGdDyT1SJbv3PT\"}",
       "error": true
     },
     {
       "id": "nscale",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA8f9y8yYAT5JVQjJA\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNRQBf8wS3r8wfPdHc\"}",
       "error": true
     },
     {
       "id": "nudge-security",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA8zzFDXfjAuUpVqFq\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNRYcZvAWTQR3oECes\"}",
       "error": true
     },
     {
       "id": "obsidian-security",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA97w5DY98BZcD6LcC\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNRYNPCRsGX8sRF7om\"}",
       "error": true
     },
     {
       "id": "okta-management-api",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA9AfT7uy6L78C8UnM\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNRriqtXB1XadBWV1V\"}",
       "error": true
     },
     {
       "id": "opal-security",
       "drifted": 3,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA98gDSDMHHognvDva\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNRvghwp9YWkPpY5ds\"}",
       "error": true
     },
     {
       "id": "oracle-netsuite",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA9YyworH8dFJMvMSA\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNRxAyKyBR9XkVS4aU\"}",
       "error": true
     },
     {
       "id": "orca-security",
       "drifted": 1,
       "unreachable": 1,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA9dCDwUyfpDXGZhbp\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNRzAKpgHSCjzQHZsg\"}",
       "error": true
     },
     {
       "id": "outreach",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA9bi6T1hCKJeDzMba\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNSKW7c3SYTT7qrZh3\"}",
       "error": true
     },
     {
       "id": "paloalto-cortex-xsiam",
-      "drifted": 3,
+      "drifted": 4,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNA9fB8QFBJZ9xGYQqS\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNSMyiuS8agcnNs6ng\"}",
       "error": true
     },
     {
       "id": "paloalto-prisma-cloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAA3zX8ZHRpjWhNWui\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNSQTjP7bYG3NKE2mn\"}",
       "error": true
     },
     {
       "id": "panther-siem",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAA8TQeWuoJezJH52D\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNSQiCPAcv8EFM5gRz\"}",
       "error": true
     },
     {
       "id": "paperspace",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAA7xYYZwYcW1DUBqm\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNSnmrd9RWXE9GsubA\"}",
       "error": true
     },
     {
       "id": "parsec",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAADfYbREWxksBSV1c\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNSpWg55JYhfmgjLBs\"}",
       "error": true
     },
     {
       "id": "pingone-platform",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAAZkbqaQtFg1xXazp\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNSrzgzfJuZ1aQJYAd\"}",
       "error": true
     },
     {
       "id": "proofpoint-tap",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAAciprmayiEzrs9aN\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNStyTeKf53G5K1jiR\"}",
       "error": true
     },
     {
       "id": "pure-storage-pure1",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAAhBv2wsMBoVsSWRB\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNTEpEABgFshcthp2s\"}",
       "error": true
     },
     {
       "id": "push-security",
       "drifted": 3,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAAiBMW2p5Q6JgMPUb\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNTHJA1z7JHV79t2FL\"}",
       "error": true
     },
     {
       "id": "qualys-cloud-platform",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAB8yqdHYzQMESncyL\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNTLmKoQfJaBxs6zGo\"}",
       "error": true
     },
     {
       "id": "ramp-developer-api",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAB6W1zaPjABz5cvkF\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNTMWNkW1UVNUxcksL\"}",
       "error": true
     },
     {
       "id": "rapid7-insight-platform",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNABBx9v9M9N1hvqz4g\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNTh6fZ8kpPRjbq6KS\"}",
       "error": true
     },
     {
       "id": "reco-saas-security",
       "drifted": 1,
       "unreachable": 14,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNABDCNy26kbuafA1dC\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNThMKSJAJjzEgaXfu\"}",
       "error": true
     },
     {
       "id": "rewind-backups",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNABb25Zh3hkDRjjQPk\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNTjLQscwtQWpTGjDY\"}",
       "error": true
     },
     {
       "id": "rippling-platform",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNABbkyLX719ZkRJR6t\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNTp3dRyG6aSFvgKse\"}",
       "error": true
     },
     {
       "id": "rubrik-security-cloud",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNABez2gC5ev14sQ5QC\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNU7Q8nvNbEXi79bhs\"}",
       "error": true
     },
     {
       "id": "runpod",
-      "drifted": 2,
+      "drifted": 1,
       "unreachable": 1,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAC1pLZ82vAgPtYZiV\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNU79n9P217P13NDb6\"}",
       "error": true
     },
     {
       "id": "sailpoint-identity-security-cloud",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAC5XrvyyNRdLqNwNk\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNUBNGaqRBpq6Er7wS\"}",
       "error": true
     },
     {
       "id": "secoda",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAC6XVJtSpJ3gVz4NU\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNUH54phCe8hqFp1rv\"}",
       "error": true
     },
     {
       "id": "semgrep-appsec-platform",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNACAVjUc5ed6HGEFBF\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNUYT1hooSwckzXdiN\"}",
       "error": true
     },
     {
       "id": "sentinelone-singularity",
       "drifted": 1,
       "unreachable": 2,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNACaYgkPa1KFWpr2ug\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNUi7y28xvHUkRWB26\"}",
       "error": true
     },
     {
       "id": "sf-compute-object-storage",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNACc2mhFGrHG9MrwaN\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNUkMEHSMUghB14F2Y\"}",
       "error": true
     },
     {
       "id": "sf-compute",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNACgkKArmhTCBJexSQ\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNUjMwLEBwpAmRmMDv\"}",
       "error": true
     },
     {
       "id": "snyk-platform",
       "drifted": 3,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNACeGVqkQWSuYobTBz\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNUzEXvjQrvMuyeNET\"}",
       "error": true
     },
     {
       "id": "socket-dev",
       "drifted": 4,
-      "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAD3aUcCzkgSNQnGdu\"}",
+      "unreachable": 2,
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNVAQK7qGuz7U2scjz\"}",
       "error": true
     },
     {
       "id": "splunk-cloud-platform",
       "drifted": 1,
       "unreachable": 16,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAD3aKsrPoczYkrLiY\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNVDNpmyHMBq5KEXeF\"}",
       "error": true
     },
     {
       "id": "statsig",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAD4Zm9oy9ZcrrtnQ3\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNVENeSWYNt5DSktM6\"}",
       "error": true
     },
     {
       "id": "strongdm",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNADB1jy4aVUii2ZCXn\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNVUWLJQnF2BsnJnQM\"}",
       "error": true
     },
     {
       "id": "sysdig-secure",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNADVMyJgXtKLHSGB6U\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNVXEewkbMLwEwYMb2\"}",
       "error": true
     },
     {
       "id": "teleport",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNADX6j6fHgKvjiTx8z\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNVgAFz94X6F5FC1v4\"}",
       "error": true
     },
     {
       "id": "tenable-vulnerability-management",
       "drifted": 1,
       "unreachable": 1,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNADbKKzHr4NSes7kUn\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNVmcfYEE2ks282qHc\"}",
       "error": true
     },
     {
       "id": "tensorwave",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNADfXsJfVFLsqfjwgr\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNVuoVioguv51EnAZH\"}",
       "error": true
     },
     {
       "id": "tines",
-      "drifted": 2,
+      "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNADufgyijtn5N7ZjNL\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNVyGsp4AqbdGEVBAq\"}",
       "error": true
     },
     {
       "id": "together-ai",
       "drifted": 7,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAE3r8UYY54bJkzLJq\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNWCAR3pJGQB6uv8AY\"}",
       "error": true
     },
     {
       "id": "torq",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAE5b7iAdmVetq8fw2\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNWMLb7z7m7kLdggEc\"}",
       "error": true
     },
     {
       "id": "trendmicro-vision-one",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAE9ob2k7H37N3UfTP\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNWNahWpUSJjvK3KUD\"}",
       "error": true
     },
     {
       "id": "twilio-api",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAENhSBttMEWakN99K\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNWT3YVF1g9eYJkiAe\"}",
       "error": true
     },
     {
       "id": "upwind",
       "drifted": 1,
       "unreachable": 2,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAEaMEbSQ6AESkuwg6\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNWgvt5UtYJ9fPcbmF\"}",
       "error": true
     },
     {
       "id": "vanta",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAEa732H5M4mZsvuZs\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNWod5rN6o5wQ124FK\"}",
       "error": true
     },
     {
       "id": "vast-ai",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAEe5Dy6J4wGmrKqPu\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNWr78gkNoDGa7UokK\"}",
       "error": true
     },
     {
       "id": "veza",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAErDYKzkTSPJgnuzG\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNX12icwwefX6FCTYA\"}",
       "error": true
     },
     {
       "id": "voltage-park-kubernetes",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAF2tNmjENZuYjZ5W3\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNX9DVMFCqMNw7w3To\"}",
       "error": true
     },
     {
       "id": "voltage-park",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAF86ENo78WcGFTV1z\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNXFAmSaD58FrAHTH6\"}",
       "error": true
     },
     {
       "id": "vultr-cloud",
       "drifted": 1,
       "unreachable": 1,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAFBotc8yBCN1oBcc6\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNXKP2A5DW3uXMitB3\"}",
       "error": true
     },
     {
       "id": "vultr-object-storage",
       "drifted": 2,
       "unreachable": 1,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAFHmH8FEZGCxgG1S1\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNXTZwsoGUMd8YepzQ\"}",
       "error": true
     },
     {
       "id": "webflow",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAFWAL7hFanq8cAo7a\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNXgTbqPCW57kX7Hi8\"}",
       "error": true
     },
     {
       "id": "wiz-platform",
       "drifted": 1,
       "unreachable": 1,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAFb8781fARM2Rg2M7\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNXhCmcpm4jaUTakWR\"}",
       "error": true
     },
     {
       "id": "workato",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAFgaK3TGcbNfwsvw2\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNXjgV9GpheDZNAumV\"}",
       "error": true
     },
     {
       "id": "workiva-platform",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAFjJmz7gGCiEiBWAX\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNXt7s26Ph6XnAJVbZ\"}",
       "error": true
     },
     {
       "id": "zapier",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAFzBX2z9p4JZKqno2\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNY8kPr8FR15Pf6hgP\"}",
       "error": true
     },
     {
       "id": "zendesk",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAG4PsioNiVAt959d6\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNYCxpDyagPcfVWLbS\"}",
       "error": true
     },
     {
       "id": "zenity-ai-agent-security",
       "drifted": 2,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNAN6Y2nCfUi6KfSbJT\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNe9thj3FoiDMJzd1r\"}",
       "error": true
     },
     {
       "id": "zluri-identity-governance",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNANDj7KLERe7UxcVtF\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNeD7dwBdeE84LvcN8\"}",
       "error": true
     },
     {
       "id": "zoom-api",
       "drifted": 1,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNANCjbRGHm7zjmhHrL\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNeDNA6HtRLZRXt4qf\"}",
       "error": true
     },
     {
       "id": "zscaler-oneapi",
       "drifted": 6,
       "unreachable": 0,
-      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiFNANFDmEuJT8F8WuBBE\"}",
+      "action": "assessment failed: 400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiUiNeJKq7msCLpKe7wAT\"}",
       "error": true
     }
   ],
@@ -1555,6 +1575,16 @@
       "urls": 2144,
       "drift_cards": 149,
       "unreachable_urls": 105,
+      "notices": 0,
+      "refreshed": 0,
+      "cost_usd": 0
+    },
+    {
+      "date": "2026-12-28",
+      "cards": 175,
+      "urls": 2144,
+      "drift_cards": 151,
+      "unreachable_urls": 114,
       "notices": 0,
       "refreshed": 0,
       "cost_usd": 0

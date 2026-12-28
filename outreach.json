@@ -1,12 +1,12 @@
 {
   "card": "outreach",
-  "updated_at": "2026-12-21T18:40:36.190Z",
+  "updated_at": "2026-12-28T19:53:10.852Z",
   "urls": {
     "https://developers.outreach.io/api/s2s-access.md": {
       "hash": "2e7791709fe7e281a71deb372d56d7e7423dae1f9130048e92a9c7f546370a3b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:47.468Z",
+      "checked_at": "2026-12-28T19:46:20.512Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -14,7 +14,7 @@
       "hash": "26094431ab46997f7f58a0cdf3dd40509331b728749e5cd31e4a6903d9520220",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:48.468Z",
+      "checked_at": "2026-12-28T19:46:21.512Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,15 +22,15 @@
       "hash": "fae3d3b0ade8caf2d2ccd1372ef57d8ca641f31e48d475d649c204e42a5d4d9f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:49.468Z",
+      "checked_at": "2026-12-28T19:46:22.512Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://support.outreach.io/support/solutions/articles/159000426014-outreach-crm-connection-overview": {
-      "hash": "1cfbb68d0f5b42468f48f444a78037b986edfbf13cc679d43a1b57d75dc8d877",
+      "hash": "cb68532fc51763cb5a55e641004d229c097397a52047a510672912b64740a539",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:48.135Z",
+      "checked_at": "2026-12-28T19:46:21.159Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "5521ff20332e74a43d5a726beef12b7c1182e92f9ff65a1db06f99d7ec8df229",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:49.134Z",
+      "checked_at": "2026-12-28T19:46:22.159Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "3e26cce8948246c69d82f053124a025d3db4c7d6fd8c4136ee8ce9a090b49a1f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:50.137Z",
+      "checked_at": "2026-12-28T19:46:23.202Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "bcc7f2858a40a6d80076bdd49ebe812b53056f6e3eb02026b6fa343811112738",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:51.137Z",
+      "checked_at": "2026-12-28T19:46:24.202Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "d939297ea1fa4b687aab349b6e89bdfc60608f1360f91cc288f88198360038c0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:50.469Z",
+      "checked_at": "2026-12-28T19:46:23.512Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,12 +1,12 @@
 {
   "card": "keycard-agent-identity",
-  "updated_at": "2026-12-21T18:40:33.371Z",
+  "updated_at": "2026-12-28T19:53:07.870Z",
   "urls": {
     "https://docs.keycard.ai/guides/authenticate-deployed-workloads/": {
       "hash": "a623374c05e52f57a7b5897fc6f50ce678f9bf2a640e81ee661e0c76607eea9c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:33.249Z",
+      "checked_at": "2026-12-28T19:44:00.913Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "9c7eaf4fc1db5c8ecfb8a008b17ce061a23ba135f490d8f9511b1e534baa2e22",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:34.250Z",
+      "checked_at": "2026-12-28T19:44:01.914Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,15 +22,15 @@
       "hash": "3c5d669c5728c263d1aa87e62dd88e589def26350af9cf190990db2ac586e3ee",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:35.250Z",
+      "checked_at": "2026-12-28T19:44:02.914Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/admin/service-accounts/": {
-      "hash": "c1a5f155fe6296d28a9ecac770ee7d3b0275dd93fe83675dcdaacb888b02b2f4",
+      "hash": "f8394139ec8f097ffbfb04220f839ec0530b5084b927288a35ea1127b592ff93",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:36.250Z",
+      "checked_at": "2026-12-28T19:44:03.914Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -38,15 +38,15 @@
       "hash": "073064a383aa86876ef6e4dbbb66df51e3da418fa227756f1721bf2dcd5a273d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:37.250Z",
+      "checked_at": "2026-12-28T19:44:04.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/guides/access-snowflake/": {
-      "hash": "058dbe2a5cde49a786f7d133911813bc3dfd1b76821e00fe7ff3296f22673e48",
+      "hash": "c476b6d5b883c23fbb697708697e38831fca5e89261a3c6aff63f254c2e8523d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:38.250Z",
+      "checked_at": "2026-12-28T19:44:05.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "7627903774ab002c9e8f1380b5f3a4c9926d936f2ff403d03ac8d50133a40b00",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:39.250Z",
+      "checked_at": "2026-12-28T19:44:06.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,31 +62,31 @@
       "hash": "8b388e70b10d0228fb3f8211438e18e0adad42c4145018bf1e4a534da7bd2527",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:40.250Z",
+      "checked_at": "2026-12-28T19:44:07.915Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.keycard.ai/guides/delegated-access/github/": {
-      "hash": "a61dc45290e2012906381b9c2dd00f8e92a628dae654be185fe68c8a9dbc76d4",
+      "hash": "05d5a8163ef6a4a175bb0cb93c491f9ee5132cc0523d08bcd359b60c7c70f413",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:41.250Z",
+      "checked_at": "2026-12-28T19:44:08.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/guides/delegated-access/google/": {
-      "hash": "ec2306885e8ae52db6f819a022ef1b4c9111bfbb9e52fcc106513f78fd834376",
+      "hash": "f9991ac0835e96bc6a5abf42277468015d74081f782a269c984e6c3ad9d50f72",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:42.250Z",
+      "checked_at": "2026-12-28T19:44:09.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.keycard.ai/guides/add-custom-resource/": {
-      "hash": "a6b6467c8a224a4cefbad7b952f512c7e82ecaaf4003fe45093f334b91b3934e",
+      "hash": "77bf77a19ed7f9b86dc7c738d576485d8512689b78c281650dca28b8fde5641b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:43.251Z",
+      "checked_at": "2026-12-28T19:44:10.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,15 +94,15 @@
       "hash": "f0cf2bc223287fa020d042495cabd31138cbbd386c4d076e58f7778c5bc13399",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:44.252Z",
+      "checked_at": "2026-12-28T19:44:11.915Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

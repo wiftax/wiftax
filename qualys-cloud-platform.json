@@ -1,12 +1,12 @@
 {
   "card": "qualys-cloud-platform",
-  "updated_at": "2026-12-21T18:40:36.399Z",
+  "updated_at": "2026-12-28T19:53:11.070Z",
   "urls": {
     "https://docs.qualys.com/en/oauth/oauth-phase2/oauth/oauth_oidc.htm": {
       "hash": "a089b5c95400b1a829bac6864adfae28972f0bf2e832dec2c93b6413b1a38aa7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:54.133Z",
+      "checked_at": "2026-12-28T19:47:27.734Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "9d7a4cc964b87b844f661889eb053bcafb3057feb605933ead9b3b3dbdc0ad31",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:55.132Z",
+      "checked_at": "2026-12-28T19:47:28.734Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "37d602bbd262bbf436f95d45afc29e147749a8d1cc630d9b6babb8e95784cb06",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:56.132Z",
+      "checked_at": "2026-12-28T19:47:29.734Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "dc8f02dd7921c9f97c4799742f93b2a0d0fd8649295169e5af66801a15004ea1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:57.133Z",
+      "checked_at": "2026-12-28T19:47:30.734Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,15 +38,15 @@
       "hash": "d370d7ffb1110bc5dcac582cb1cf62f5b794777969583482f59f0607e083634e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:58.134Z",
+      "checked_at": "2026-12-28T19:47:31.735Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.qualys.com/en/vm/qweb-all-api/get_started/authentication.htm": {
-      "hash": "c26723fb058fe4924b7f2acb1b06cf38af9766dfed0798711989ebbf4be6f374",
+      "hash": "7ec97e912e1e4713cb98150edd7ff6bc5396e226bb08a870f1485e2f633ba74c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:59.134Z",
+      "checked_at": "2026-12-28T19:47:32.736Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "b52a30bd54ec066eb86b4d152c526e9b704a194f0aa989efafdc98e50c346579",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:00.135Z",
+      "checked_at": "2026-12-28T19:47:33.736Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,15 +62,15 @@
       "hash": "57132ad5c7dc8e38a7f13fbdc879278208e49ef7311d14e64ed1ab99690e3caa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:01.136Z",
+      "checked_at": "2026-12-28T19:47:34.736Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.qualys.com/en/conn/latest/aws/aws_connector.htm": {
-      "hash": "07ab80404603e060774ebdda6a10ec07a2f7217219d66ef4521a2357d8c8f5e5",
+      "hash": "d30832bbf181c810089a38aefb6557ed1aeffb43bc0ddee7f679e99b6208504b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:02.137Z",
+      "checked_at": "2026-12-28T19:47:35.736Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,23 +78,23 @@
       "hash": "48d189e66c1068c3628556d271b83ae7d355b3e6bed29776b277097be721ddc8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:03.137Z",
+      "checked_at": "2026-12-28T19:47:36.737Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.qualys.com/en/conn/latest/azure/azure_auth_details.htm": {
-      "hash": "2b2a1ab483564f42b27a70c6d402223a48542770b4d96d4727d866f0c159b5f1",
+      "hash": "9e19f203047f1f912001cea98d39d6ae164a4a25cd023fe930cc7fb2be561dfc",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:04.138Z",
+      "checked_at": "2026-12-28T19:47:37.738Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.qualys.com/en/conn/latest/gcp/gcp_config_download.htm": {
-      "hash": "afa7f526e57fc9ee3b411391db876627b92a0d80eeefefcd4141330c1e3a37e7",
+      "hash": "1aa3087f7ead79a5b1913563969e0820ad7d44db72b2543272f1d637963723a9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:05.139Z",
+      "checked_at": "2026-12-28T19:47:38.738Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "7c0f6f477d400565358b2c2d2de06424dad52b6ff12934939e07bf02dc3bdc5b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:06.140Z",
+      "checked_at": "2026-12-28T19:47:39.738Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -110,15 +110,15 @@
       "hash": "7d26421bf13b44c6470745b585e5857c7c53cc86fd400a6ea6ab52d54a32268a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:07.141Z",
+      "checked_at": "2026-12-28T19:47:40.740Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.qualys.com/en/conn/latest/oci/oci_connectors.htm": {
-      "hash": "38a40139f53a0fa8a4ad0000f07f19861fab9e4ff11eb2ad24f3fd6fcaffc477",
+      "hash": "aca25aa21d4f8dee0a9c8f6ef092d75487a80f50d3164b910073f736c691dce4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:08.140Z",
+      "checked_at": "2026-12-28T19:47:41.740Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "8cb5c87a315d448658dc2667f77f9e8712c22f3743125e73488187220ad68abf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:09.141Z",
+      "checked_at": "2026-12-28T19:47:42.741Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -134,15 +134,15 @@
       "hash": "ab1c35a106b79258c6b33e9c778739325a6708310e77034fbec8c1e3828bed4e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:10.143Z",
+      "checked_at": "2026-12-28T19:47:43.741Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.qualys.com/en/vm/qweb-all-api/faqs/how_to_chnge_qualys_userpwd_api.htm": {
-      "hash": "4692b7a722cf14aa2a0dc55c13764af5c344b40e96b0bfcac013bff121dc56af",
+      "hash": "cd638c88a447e0fd84325e401e96ac4618751c618a5ce50ea94271adf797d8c9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:11.144Z",
+      "checked_at": "2026-12-28T19:47:44.741Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,15 +150,15 @@
       "hash": "ceb45eb2de298d32d1c1cf6942586bda2695dc30ea394aa226b88dadbe90a345",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:12.145Z",
+      "checked_at": "2026-12-28T19:47:45.741Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.qualys.com/en/vm/qweb-all-api/mergedProjects/qapi-user/users/params_users.htm": {
-      "hash": "1a3c248e9cda8cd2f32e74a2760e5005f748b7a8c98c9aa61a289150ef2981ce",
+      "hash": "3554e18a08bb24f79af95a66c4bb4bd97ccbb8f279748174d560cc06a4ac8708",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:13.145Z",
+      "checked_at": "2026-12-28T19:47:46.741Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -166,7 +166,7 @@
       "hash": "bf56d4088d784a3d02cbd20ee6cb6f8869c4687651c239564d645bdb7f83f76d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:14.145Z",
+      "checked_at": "2026-12-28T19:47:47.741Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -174,7 +174,7 @@
       "hash": "d521a5cc2c7dc609ea0b3d320b1b0da1da4f1aac42387e1951a0af88c9e4dba5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:15.146Z",
+      "checked_at": "2026-12-28T19:47:48.741Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -182,15 +182,15 @@
       "hash": "1a62ed9e52bb7e982d5d2d1b58bb117a83f805515f7c1a3c5080328e982705f1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:16.147Z",
+      "checked_at": "2026-12-28T19:47:49.741Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

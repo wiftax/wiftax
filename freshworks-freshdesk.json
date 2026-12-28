@@ -1,20 +1,20 @@
 {
   "card": "freshworks-freshdesk",
-  "updated_at": "2026-12-21T18:40:30.412Z",
+  "updated_at": "2026-12-28T19:53:04.814Z",
   "urls": {
     "https://developers.freshdesk.com/api/": {
       "hash": "e989af9e56cc365dabfe8d0e8c99ca84acbe95c03a141bdc334c6897f1ad5076",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:30:24.080Z",
+      "checked_at": "2026-12-28T19:42:51.202Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://support.freshdesk.com/support/solutions/articles/215517-how-to-find-your-api-key": {
-      "hash": "7388b9ca2409ff8f9ada024704725ce3d900bd44f5c8b4f683ca6504dbb57da9",
+      "hash": "aa22db2907937fb8c3a09bc859fdc2173a12c6d80b50c8013691f4cbb7ad0972",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:30:25.261Z",
+      "checked_at": "2026-12-28T19:42:51.257Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,31 +22,31 @@
       "hash": "eb37af1b73628f1fcb22e512f71b5a6f0acdae33d62127b6e59e069a4a83b8d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:30:25.330Z",
+      "checked_at": "2026-12-28T19:42:52.489Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://support.freshdesk.com/en/support/solutions/articles/195170": {
-      "hash": "dceef23b5bbdacde88e87a0b2ea98f9076fe31ff2b039051af1a754c450a9fa8",
+      "hash": "2a04e55fd73a66f41e939f9997b4f4cbd8e2defa2ad8ff274f9fddfe6bcb90ef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:30:28.117Z",
+      "checked_at": "2026-12-28T19:42:52.519Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://support.freshdesk.com/support/solutions/articles/50000002985-reauthorization-of-custom-mailbox": {
-      "hash": "6013f05cb3c4381cdb5600ca45b08819eaeec315dd0c47bdca4b436ba2be19db",
+      "hash": "8d838acd6cf84173e955ab1a87f7764cec99d481caec878152d5cf4c0c0f94b8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:30:29.116Z",
+      "checked_at": "2026-12-28T19:42:55.336Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

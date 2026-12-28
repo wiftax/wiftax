@@ -1,12 +1,12 @@
 {
   "card": "workato",
-  "updated_at": "2026-12-21T18:40:47.132Z",
+  "updated_at": "2026-12-28T19:53:21.986Z",
   "urls": {
     "https://docs.workato.com/en/workato-api.md": {
-      "hash": "c42c3377df74c421c09c72b373ffc536b4483d80adc3f4e1ce5397d5d2ea5b79",
+      "hash": "d924f0afa66247f5d1c7808175bbe4115dedac95223ab1f975758a5bf3202c67",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:48.333Z",
+      "checked_at": "2026-12-28T19:52:21.859Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,7 +14,7 @@
       "hash": "c19f00639f3d9b8c138d77422ac7f6de76a8cdbf787a01a44b08cdf165437ad6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:49.333Z",
+      "checked_at": "2026-12-28T19:52:22.859Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,7 +22,7 @@
       "hash": "cf6eb8dbae9ae0e40142d409b0738fbe36cc516e35fdfdb68f91d2b569a6f3e8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:50.334Z",
+      "checked_at": "2026-12-28T19:52:23.861Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "b0a6c94c7806a9083db50d10605b3d212ab8c87ff0983230e26dd4917616c84b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:51.335Z",
+      "checked_at": "2026-12-28T19:52:24.862Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "aed16e8f3d7c2ce1d678d9ba0cde078cbfb1aed8fa88df4d3d90d69623a35890",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:52.336Z",
+      "checked_at": "2026-12-28T19:52:25.863Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "ab059121463c2841a2c2c1dcb9b36c415a05d062d6cb052b17b3b38e8a0b4308",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:53.337Z",
+      "checked_at": "2026-12-28T19:52:26.862Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "dd140553eb9071b6e6c24dd3d0de996266d96feb98678ca450870b50e65795f1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:54.338Z",
+      "checked_at": "2026-12-28T19:52:27.863Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "727c30fd6ede6a9608bcfcb90de6cfca481165927b1c68102fe3f6cc3a8a3276",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:55.338Z",
+      "checked_at": "2026-12-28T19:52:28.864Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "31160080d3ace193de92fdfe7c619296d5cc042ac1d2dcbdcf7210259a8ad5a4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:56.339Z",
+      "checked_at": "2026-12-28T19:52:29.864Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,15 +78,15 @@
       "hash": "97dc1ae5412b468d0b2114533578ac7eef276b0cd49981cd0b97c8f93e88bcb4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:57.340Z",
+      "checked_at": "2026-12-28T19:52:30.882Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

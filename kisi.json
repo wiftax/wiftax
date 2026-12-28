@@ -1,12 +1,12 @@
 {
   "card": "kisi",
-  "updated_at": "2026-12-21T18:40:33.424Z",
+  "updated_at": "2026-12-28T19:53:07.922Z",
   "urls": {
     "https://docs.kisi.io/platform/integrate_kisi/getting_started/generate_api_keys": {
-      "hash": "cd66590694df093071ba6ea0f630cb095f0a1c518aa8b965bfd716f9d86aa5fa",
+      "hash": "b5936c419c5a0b25ebad2e942c8d8ad8a35633f8b286f05c46caa9f7787abb42",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:54.946Z",
+      "checked_at": "2026-12-28T19:44:23.053Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -14,63 +14,63 @@
       "hash": "ec2a5b0ab35908d7174c41155b9340a8d2bf4f8d8fa3ce65801d5f018fb7d876",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:55.309Z",
+      "checked_at": "2026-12-28T19:44:23.208Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://docs.kisi.io/marketplace/directories/google_workspace_directory": {
-      "hash": "b91141a876e41e6e5f556e1a8b3ff4a3e76dcca18b54af6dc1615e52badb7276",
+      "hash": "4b704e3ceeb84d0cadce5158dfe69d44ea5f563f4c3d33beaf3770dc62778c04",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:55.946Z",
+      "checked_at": "2026-12-28T19:44:24.053Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/directories/microsoft_entra_id": {
-      "hash": "353621f0708cb533accfb61be9dc66050728ee2aa3e8086012165e5fb55f15f0",
+      "hash": "58eb4fc10eba315fc9a739e2ed4de3d8ba66b47686336602c663352282b723f2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:56.947Z",
+      "checked_at": "2026-12-28T19:44:25.053Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/video_security/cisco_meraki": {
-      "hash": "f6327bb6a01758c9ce4aea0d2257dfe584ff3a0af75b0562606b084f42c207d0",
+      "hash": "9c24715c936b00347be2cd1c6224f1ba9c8404fdb56471338e8784e7e4e15101",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:57.948Z",
+      "checked_at": "2026-12-28T19:44:26.054Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/directories/jumpcloud": {
-      "hash": "12ddd652e305b4624b940488f5a323fb83c6a4a0d52e9792f776008d1b667155",
+      "hash": "506fad48ef320d4bcc958e05bf2b32e0ef1b30401e67dd8cc4b780ff380628de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:58.948Z",
+      "checked_at": "2026-12-28T19:44:27.054Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/marketplace/data_analytics/splunk": {
-      "hash": "78ee417663f920842152640d21e33222eb35454c4a0bcd146f091a1da8501756",
+      "hash": "3d9741237be55fae103614abcf043a654a0e420c252e1e2054ae14fbeb3c2590",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:59.947Z",
+      "checked_at": "2026-12-28T19:44:28.055Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.kisi.io/platform/apis/get_started/setup_kisi_account": {
-      "hash": "7317a222e938a7705c4c621f7bfc8a90de60da19e73ae5726e0d1fbce4ed30a9",
+      "hash": "d72ee584d082d6067491e25bdfe75458210a41fdf9ca0ba6bf37c06428781af0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:32:00.947Z",
+      "checked_at": "2026-12-28T19:44:29.055Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

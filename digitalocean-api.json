@@ -1,12 +1,12 @@
 {
   "card": "digitalocean-api",
-  "updated_at": "2026-12-21T18:40:29.392Z",
+  "updated_at": "2026-12-28T19:53:03.707Z",
   "urls": {
     "https://docs.digitalocean.com/reference/api/create-personal-access-token/": {
       "hash": "73fa0823566f353326e7fe8a0007cd46ce090c4b3788167368c932fc1bd39b8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:23.286Z",
+      "checked_at": "2026-12-28T19:40:49.968Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -14,7 +14,7 @@
       "hash": "75b675d8fc976c998dfeb322116193a8713c76da65432c9631a55caf3cd7ca28",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:24.286Z",
+      "checked_at": "2026-12-28T19:40:50.968Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -22,7 +22,7 @@
       "hash": "5984877861171c067a3caf1f89d9599fd425d552fb2f317b5f1f60c82d48ee1d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:25.286Z",
+      "checked_at": "2026-12-28T19:40:51.968Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "562ca26cba195cad557442236d5127f5e2f7d9f2dcf2921d7636c6b1c9e87711",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:26.286Z",
+      "checked_at": "2026-12-28T19:40:52.968Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "b46127c5343faab4f26ad534531a94f1011cce477c3ae49b465ff479d3a30b3e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:27.286Z",
+      "checked_at": "2026-12-28T19:40:53.968Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "a3120b4f8170cd4303b455a437d480e53135599bb81360d86330b1010cae56eb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:28.285Z",
+      "checked_at": "2026-12-28T19:40:54.969Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "4b73c87e6cac89345984892057c093ac1b6f8a45d4098b4a78e6454e45c29732",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:26.192Z",
+      "checked_at": "2026-12-28T19:40:52.826Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "d878d9865e942cbdb59ecffe1cd0ece015f56b8069428f4aede50cf9426bcfd9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:29.286Z",
+      "checked_at": "2026-12-28T19:40:55.969Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -70,7 +70,7 @@
       "hash": "92c3c32b2dbfc01970dcaa9b93ce5bee15ebb37fd6c6ee61fefa8e0cf8fda720",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:30.286Z",
+      "checked_at": "2026-12-28T19:40:56.969Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,31 +78,31 @@
       "hash": "ad87e3a371daf27a2313871ec48963fae18c5fc5fa772a3771945baa005ec2c6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:31.286Z",
+      "checked_at": "2026-12-28T19:40:57.969Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.digitalocean.com/reference/doctl/reference/registry/login/index.html.md": {
-      "hash": "cff6af37f39553c45ce2b1d4cd470ce08a0dc1c1e695a4346daf90f2b45af61b",
+      "hash": "f9ad666ba2b408fc3e134ad02406c242f62bf1378a122a4e6582da6b5dcf91f9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:32.286Z",
+      "checked_at": "2026-12-28T19:40:58.969Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.digitalocean.com/reference/api/reference/index.html.md": {
-      "hash": "c3fe7f771a36ab11b19c33676648b750bef71712b5d9eab9f8ec02bceb3702d3",
+      "hash": "b204073a071348d8d9fd74b40dc9e721b463ab6a315eab116f9084078c4f281e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:33.286Z",
+      "checked_at": "2026-12-28T19:40:59.969Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.digitalocean.com/reference/api/reference/spaces-keys/index.html.md": {
-      "hash": "1b99735d5a451738931e2da961f610ac4b606980b5920e32379baec65da1e12f",
+      "hash": "dba89b1086e966a40516656e8e24beac65e60af2dcff895595f640720e9b433d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:34.287Z",
+      "checked_at": "2026-12-28T19:41:00.969Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "79d79e941a60717bc075daa10e314223c303e1ecd2d69839670b41409c959589",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:35.288Z",
+      "checked_at": "2026-12-28T19:41:01.970Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,15 +118,15 @@
       "hash": "73fa0823566f353326e7fe8a0007cd46ce090c4b3788167368c932fc1bd39b8a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:36.288Z",
+      "checked_at": "2026-12-28T19:41:02.970Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 3,
       "quotes_total": 3
     }

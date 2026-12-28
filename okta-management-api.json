@@ -1,12 +1,12 @@
 {
   "card": "okta-management-api",
-  "updated_at": "2026-12-21T18:40:35.726Z",
+  "updated_at": "2026-12-28T19:53:10.383Z",
   "urls": {
     "https://developer.okta.com/docs/guides/implement-oauth-for-okta-serviceapp/main/": {
       "hash": "9690434d0db060e74b155b4fce09f55404115bd1e31a9a92750c2e61aefa3b74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:17.775Z",
+      "checked_at": "2026-12-28T19:45:50.408Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
@@ -14,7 +14,7 @@
       "hash": "5872d658df6d3ed3f34aea92df21d816a5875757ae93debd7b647da046917db2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:18.775Z",
+      "checked_at": "2026-12-28T19:45:51.408Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "4d76282187864ab09934ba44d53e3217c9ecee8600a8a3723937390082f4d116",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:19.776Z",
+      "checked_at": "2026-12-28T19:45:52.409Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -30,7 +30,7 @@
       "hash": "2957206b4dc7c678d6789d33922afb7641638a76d9e318656d197a9bc9326597",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:20.776Z",
+      "checked_at": "2026-12-28T19:45:53.410Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "452f139200d98d964fa1eb174094cf63c1cd13132bb37fdc62075204868e60a3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:21.775Z",
+      "checked_at": "2026-12-28T19:45:54.410Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "169adb451ce4e06009ac7071e0e552ac3dc6569022f3da31780ee9671db363ca",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:22.775Z",
+      "checked_at": "2026-12-28T19:45:55.411Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,63 +54,63 @@
       "hash": "32f2b48ffefdca9b5ff4c75fe553f664d7a129fdb5aa4619efb521e4823c8adb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:19.558Z",
+      "checked_at": "2026-12-28T19:45:52.409Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://www.okta.com/blog/product-innovation/opa-workload-identity-automation/": {
-      "hash": "c3538ad7669c548de3137e95efaa1e566fdeb526f628df7c99578d41c839f9d9",
+      "hash": "f180ce76dc48b51263bdf5a017fc5b0665cebb31e5f0648376705433bcc22d2a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:19.411Z",
+      "checked_at": "2026-12-28T19:45:51.501Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.okta.com/wf/en-us/content/topics/workflows/connector-reference/awss3/overviews/authorization.htm": {
-      "hash": "45a847a6836ed213bb4df3c2175de75c47776ac12dfb0add251431fc7a480424",
+      "hash": "593267dc4b0c16f63886bc237ff0cd121b7d44b0c621b208c48fa0b4e5529d24",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:19.615Z",
+      "checked_at": "2026-12-28T19:45:51.844Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.okta.com/wf/en-us/content/topics/workflows/connector-reference/awssso/overviews/authorization.htm": {
-      "hash": "41d83a1ed8a6a52a495ee6713be5475981d41fae5bea46067911eeab33368043",
+      "hash": "df1df48671e13042b42a77af562b5bfbb746b2e18a4d0ed76bc8b1c2f95cbbef",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:20.615Z",
+      "checked_at": "2026-12-28T19:45:52.844Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.okta.com/wf/en-us/content/topics/workflows/connector-reference/azuread/overviews/authorization.htm": {
-      "hash": "f69541bb0e5459ef4acbe94ed4bf71afe3a55e1c650a7e452744cd86ec4d78c1",
+      "hash": "8fd2368d25e476c68959684fe7a3b04194fd5b04b54496738e13968da050909f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:21.615Z",
+      "checked_at": "2026-12-28T19:45:53.844Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.okta.com/wf/en-us/content/topics/workflows/connector-reference/googlecloudfunctions/overviews/authorization.htm": {
-      "hash": "b0383a0d96b6965c512add0fc24a81a0bc65d520c8463c26222a48e6fba7b583",
+      "hash": "bc3841916c38fa1d71f86640ec7dd91392fe0c541cf35da88557ca8c374630d2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:22.615Z",
+      "checked_at": "2026-12-28T19:45:54.845Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.okta.com/en-us/content/topics/reports/log-streaming/add-aws-eb-log-stream.htm": {
-      "hash": "45cf15a3012ef434a4b2fafbf967450294d4ba71fcd77794234a27358372d036",
+      "hash": "400daf7523ce3712170c852b39af7ab6c3b5d3d403a9c004bd9e0dc5eb26b6cd",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:23.616Z",
+      "checked_at": "2026-12-28T19:45:55.846Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.okta.com/en-us/content/topics/deploymentguides/aws/aws-configure-aws-app.htm": {
-      "hash": "52b8549a6e2db38fb2241391750a86b34a41b4c8b0330017aef73def1096586f",
+      "hash": "f16960ba57729f52d3197910563e4771a93527d973e1b1e0cd0864080e74834f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:24.617Z",
+      "checked_at": "2026-12-28T19:45:56.846Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -118,15 +118,15 @@
       "hash": "990b0fe1408d7101f5e67e85eac7b0c32cc03fd7e973521601ae08981eff2f55",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:20.865Z",
+      "checked_at": "2026-12-28T19:45:53.243Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.okta.com/wf/en-us/content/topics/workflows/connector-reference/awslambda/overviews/authorization.htm": {
-      "hash": "03e10ab9312b871bb89a9d2b6e77ba0011233e744b79416ede8859ca233f93ba",
+      "hash": "d9c5332030b779c1d9e9d121f0bca48a67b35ff1d0cb163602f15e95f9cd72ca",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:25.617Z",
+      "checked_at": "2026-12-28T19:45:57.847Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,23 +134,23 @@
       "hash": "8b5607a2232313ca213abf36e38578d6e99db2ce3b10381780162912fff18028",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:21.042Z",
+      "checked_at": "2026-12-28T19:45:53.516Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.okta.com/en-us/content/topics/reports/log-streaming/add-splunk-log-stream.htm": {
-      "hash": "5fe4e98832735cbe579bbe82847691dc2aae63688844ff211c9fa6c2f8af64eb",
+      "hash": "77b5d0fc7da41ab12ca7fe6ed1a7c3a88f63df88c48b1ed982de1a69b374fda8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:26.616Z",
+      "checked_at": "2026-12-28T19:45:58.848Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.okta.com/en-us/content/topics/security/api.htm": {
-      "hash": "8e94e6e3ae3c0426dc2d03886eb1f6998e8e6fdac4f46e9cdf34c87936b3a17c",
+      "hash": "dc0a21ba55e6805728f48ffdc12c39e54f8fd0e305fa0ed2bc45d4438f6a7705",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:27.616Z",
+      "checked_at": "2026-12-28T19:45:59.849Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -158,15 +158,15 @@
       "hash": "ab2288c49956cc673b712d3c4561c5d01ff389c672d12b38b7f6cf348d08a948",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:21.842Z",
+      "checked_at": "2026-12-28T19:45:54.504Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

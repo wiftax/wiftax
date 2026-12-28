@@ -1,12 +1,12 @@
 {
   "card": "wiz-platform",
-  "updated_at": "2026-12-21T18:40:47.124Z",
+  "updated_at": "2026-12-28T19:53:21.978Z",
   "urls": {
     "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/wiz-audit-logs-source-setup": {
-      "hash": "17b414e4bc61f7c51a705517cbf46d76d96712ee1664c7aa1cb841aaed5dfbe6",
+      "hash": "cdf9cbe9eafb577932755dcfbb176068bf8c34e42c497b3b7e9e5aa6b563fd34",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:39.869Z",
+      "checked_at": "2026-12-28T19:52:13.139Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -14,7 +14,7 @@
       "hash": "6cce7296ad11f1ae146ad62ff143bd9437511bd31b0bedfd97d6e9724f78513c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:40.009Z",
+      "checked_at": "2026-12-28T19:52:13.409Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
@@ -22,7 +22,7 @@
       "hash": "8e17260636f0b5430ef0d86fb561f576b50e48f4b08cbc37ac7dd6c3881caeba",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:40.011Z",
+      "checked_at": "2026-12-28T19:52:13.413Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -30,7 +30,7 @@
       "hash": "ea85da024015f980e7c5277b88a25aae27b07e0bf702565817c5869d85f91858",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:41.012Z",
+      "checked_at": "2026-12-28T19:52:14.412Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "412a1bcb825df56470f1e0f07fef675d483207d13b5dbd468099638550c1d5aa",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:42.012Z",
+      "checked_at": "2026-12-28T19:52:15.413Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "6d5703e899dc7419a4da659e7214c92b8610c384d6013694fc55631863d8564e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:43.011Z",
+      "checked_at": "2026-12-28T19:52:16.413Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,7 +54,7 @@
       "hash": "734d14af98e42684b3de7ad90b32ce11171243b6a6f29aad550cc59f1bfbbac2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:41.026Z",
+      "checked_at": "2026-12-28T19:52:14.218Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "8d0f7a5f329612c6de2eb8fee38fb9fad72b0298d98cc5c70c40c8e17c8c7b74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:41.132Z",
+      "checked_at": "2026-12-28T19:52:14.529Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://wizio-public.s3.amazonaws.com/deployment-v2/aws/wiz-aws-standard.json": {
-      "hash": "fb50bba1438b64f3815e0f06818bfc94791032f4079cce89bdf265c696a801e5",
+      "hash": "03b23cb10048a9aa8cf5ed8b17b1701bb72b9d1b88a7f9cd249c50703fa99630",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:41.323Z",
+      "checked_at": "2026-12-28T19:52:14.563Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -78,7 +78,7 @@
       "hash": "efd57f0c78693a04140f04c15aa9abf6e73f7dac61e8650064feee146f422952",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:44.011Z",
+      "checked_at": "2026-12-28T19:52:17.413Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -86,7 +86,7 @@
       "hash": "221ef5f812df7bf08f8b1c2cdec10069bf24ba712f4c06a40742b118952f433d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:45.011Z",
+      "checked_at": "2026-12-28T19:52:18.414Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "a7a69a710af855b51608a27e3a6f9cbcfbf85401ce7093f625795cbb3c439a1c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:46.012Z",
+      "checked_at": "2026-12-28T19:52:19.415Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -103,9 +103,9 @@
       "status": 404,
       "ok": false,
       "failure": "gone",
-      "fail_streak": 5,
+      "fail_streak": 6,
       "last_ok_at": "2026-11-16T19:16:37.076Z",
-      "checked_at": "2026-12-21T18:39:47.013Z",
+      "checked_at": "2026-12-28T19:52:20.415Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -113,7 +113,7 @@
       "hash": "183dba3810be137c6252cf0837033b6c6030ec21b1714ae2e71b66334564ed84",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:48.013Z",
+      "checked_at": "2026-12-28T19:52:21.416Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -121,7 +121,7 @@
       "hash": "f41231aac9b838e4954fe26bc0da683eb66eea20f984c120090ce79910492395",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:49.014Z",
+      "checked_at": "2026-12-28T19:52:22.417Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -129,7 +129,7 @@
       "hash": "ba2d02ebe0cfd05df9460b66ec12319378e8fa3206682d588c312e5d7b2356f3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:50.015Z",
+      "checked_at": "2026-12-28T19:52:23.418Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -137,7 +137,7 @@
       "hash": "dc2edb6502db107806ecb0984779a7ebb21c1a3338bbbddf585be4ee2cc45d8b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:51.015Z",
+      "checked_at": "2026-12-28T19:52:24.419Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -145,7 +145,7 @@
       "hash": "0a12ddbe76abf1f7ae6fb65e31cd961c7582e9e7a30d896ce4ca31d586e031b2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:52.017Z",
+      "checked_at": "2026-12-28T19:52:25.420Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -153,7 +153,7 @@
       "hash": "a908c8e42fcca07d5be3a46f0a19c459982a8eaceb8b330ddfcedb7f98e43721",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:45.096Z",
+      "checked_at": "2026-12-28T19:52:18.504Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -161,7 +161,7 @@
       "hash": "84b8a2fad48afd80b2bc895f024546e3e2baa3f7ec9398f62500d4c8dcca7965",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:53.018Z",
+      "checked_at": "2026-12-28T19:52:26.421Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -169,7 +169,7 @@
       "hash": "74684e915706b91b50aa74996eff9432de27a346d1a7e7ce437acdcac4f75e4f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:54.019Z",
+      "checked_at": "2026-12-28T19:52:27.421Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -177,23 +177,23 @@
       "hash": "05ee1cab23a2130a62990a842bef12a8f884af3624f1ac262923b0584f3a873f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:55.019Z",
+      "checked_at": "2026-12-28T19:52:28.421Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     },
     "https://docs.gitguardian.com/secrets-detection/secrets-detection-engine/detectors/specifics/wiz_oauth_credentials": {
-      "hash": "a3d1b950b40ac132dd8d553a01b6933879e9cbf6eccf2286ab083c9e78c496f1",
+      "hash": "2db12aa7dd35abe5aa997e467bdfdeba9ba5626dcdc20048b61147023a422dd7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:48.092Z",
+      "checked_at": "2026-12-28T19:52:21.551Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

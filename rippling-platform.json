@@ -1,20 +1,20 @@
 {
   "card": "rippling-platform",
-  "updated_at": "2026-12-21T18:40:36.472Z",
+  "updated_at": "2026-12-28T19:53:11.140Z",
   "urls": {
     "https://developer.rippling.com/documentation/rest-api/essentials/api-tokens.md": {
       "hash": "db95f32b2841af2bbb79e5c60622fe49d0ba2e6e0cf80799686dc66755732a90",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:44.505Z",
+      "checked_at": "2026-12-28T19:48:18.736Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://developer.rippling.com/llms.txt": {
-      "hash": "3e46f512e3fc68ac8ce5d4ef74e66afde9c154b43cd7ae2b07cb986d9c00ffe0",
+      "hash": "db4f019fa666c5f3fe973cd571cfa3f014c3ba505d1127b5f9e3e7cc0448f758",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:45.504Z",
+      "checked_at": "2026-12-28T19:48:19.736Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "93515ba2e046c1802823c3d8a71e5ad7ff975e578cb6c10b04516022d6b1d910",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:46.504Z",
+      "checked_at": "2026-12-28T19:48:20.738Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "8bcf961b080922c217ad1a8f5ddb345bd6e311df42bf936a458a861dbf8c6414",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:47.504Z",
+      "checked_at": "2026-12-28T19:48:21.738Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
@@ -38,15 +38,15 @@
       "hash": "ed3a84a33dedf93e98dd309c2555f3b15743da729ff9ddbc6c92f61bb8d2ef12",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:35:48.505Z",
+      "checked_at": "2026-12-28T19:48:22.738Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

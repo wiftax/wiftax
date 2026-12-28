@@ -1,20 +1,20 @@
 {
   "card": "panther-siem",
-  "updated_at": "2026-12-21T18:40:36.241Z",
+  "updated_at": "2026-12-28T19:53:10.903Z",
   "urls": {
     "https://docs.panther.com/panther-developer-workflows/api.md": {
-      "hash": "7083f14c77353b39761674d8a2d3891070546a82ea997d33c0dfc4454557e5df",
+      "hash": "9e004383e9b8b81d6a88a96e9c268a8f588b322124754ab056241668a0737182",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:17.645Z",
+      "checked_at": "2026-12-28T19:46:50.941Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.panther.com/panther-developer-workflows/api/rest/api-tokens.md": {
-      "hash": "c309d89c6f5241634db8a45981920532cbcabd2060fcc815f0df9b1c0f13bfad",
+      "hash": "265d8eab0bf131da510126f9372ff7d80bdde44c84d0de4eeca36a4e71578c9b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:18.644Z",
+      "checked_at": "2026-12-28T19:46:51.941Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -22,7 +22,7 @@
       "hash": "bb40b9b2389e1144cdedb50d155e5d2ff057975ba2fdc83b9ce988cff89cb3bb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:19.645Z",
+      "checked_at": "2026-12-28T19:46:52.941Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "5144b14cba7063ec4ebf21ffa37bfb92a15ff7fb9a93f4338b33bc8e6e319e6e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:20.646Z",
+      "checked_at": "2026-12-28T19:46:53.942Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,31 +38,31 @@
       "hash": "8f3019ffee8f9a9c27c3cdf379c03d78e920b2fe580b4297dd285db00d18df62",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:21.646Z",
+      "checked_at": "2026-12-28T19:46:54.944Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/data-transports/http.md": {
-      "hash": "b2cd08dc512f25b4f693bff3d7e7cc1631d1dec15279187f2751c9a778bd77dc",
+      "hash": "ba22f22f7f152ff5a570a5fe96fa3d9ff05bed4973a69070763cd945713ae4a6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:22.647Z",
+      "checked_at": "2026-12-28T19:46:55.944Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/data-transports/aws/s3.md": {
-      "hash": "f89846a61c033e6457a32b33e72c1ddf05160e6e63f5260bac440290fbbe82fb",
+      "hash": "e2eb10c290a91ba8e8dec19092eebfd66a38e3aa4f480db56d374931dff5ac96",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:23.647Z",
+      "checked_at": "2026-12-28T19:46:56.944Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.panther.com/data-onboarding/data-transports/aws/cloudwatch.md": {
-      "hash": "3037f1888c483af8faf5308d7fa03f70c3b5605b1a7b9a53013b3db9ffc9e378",
+      "hash": "77f39e6f473a9976d296000cb629a4e8b0384edfd418d0abc7f8d932a677e2ed",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:24.647Z",
+      "checked_at": "2026-12-28T19:46:57.945Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,79 +70,79 @@
       "hash": "4c857e10cf3d0b8c5f777996187f38cb729ce4ff9d14ef9334bde63f2da1031c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:25.647Z",
+      "checked_at": "2026-12-28T19:46:58.945Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/data-transports/google/cloud-storage.md": {
-      "hash": "5e754e4e822578c1b8a342ed4bdd2a74c62984326f66e1c6ca9097978c4f4b89",
+      "hash": "8f563f3f8f6f08f83031d2560c8c26e421ae571cf9ebd0c3fd25bcc5472f58ce",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:26.647Z",
+      "checked_at": "2026-12-28T19:46:59.945Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.panther.com/data-onboarding/data-transports/google/pubsub.md": {
-      "hash": "08768a8a540b54c1c1bb0c51d1c49dedaff93d42930ef59a96ef9978afff15e4",
+      "hash": "501510bd1faebc12b681fefe0839b49cb48fda448cd607c9877c56a2b0934d45",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:27.647Z",
+      "checked_at": "2026-12-28T19:47:00.945Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/supported-logs/googleworkspace.md": {
-      "hash": "ebfb9dc67333c795a427d306f7b77fb6569c70526aee280cfdf19de16f9b4e4d",
+      "hash": "9df896349b35232a6f2c8d6bd080353679bb210e08e517c190dcec95ea55fc60",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:28.648Z",
+      "checked_at": "2026-12-28T19:47:01.945Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/data-transports/azure/blob-storage.md": {
-      "hash": "087f77ab4885989abe2f160f450753700be1feee59c3f228ccaacfbbbf729d06",
+      "hash": "4a880f3f6e7f76c84baf22a82efdc3581beabbc5fd47e4af8b891a8d1cb87e18",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:29.648Z",
+      "checked_at": "2026-12-28T19:47:02.946Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/data-transports/azure/event-hub.md": {
-      "hash": "8b36327ed4f580c97b4de0d2804c06a29e0e2de18d837b10551c160aa7f8ce8c",
+      "hash": "0e6e24d630ac1112c9697b6273c354bd60b99dc42970a102433f718e1779637d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:30.648Z",
+      "checked_at": "2026-12-28T19:47:03.946Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/supported-logs/okta.md": {
-      "hash": "ff9988aa0bd7143054923d0e57733617cf86e0d8f4f5a68b36a37d3ad8cf9b5f",
+      "hash": "d4c9f1b19be8cad7c38a7e8a7e809fd576794a35add813a785fb5f774e9615b8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:31.648Z",
+      "checked_at": "2026-12-28T19:47:04.946Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/supported-logs/microsoftgraph.md": {
-      "hash": "f8d6390d9f8bb8a47fbcf21026efd37a26f51d84564040a1b3f7c24a0d5e7b0b",
+      "hash": "fee44701a738a696ed79c087169d4ff9c1fb576919570abfa4096ddf9d296654",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:32.649Z",
+      "checked_at": "2026-12-28T19:47:05.946Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/supported-logs/github.md": {
-      "hash": "69fd172ecc2641f2db804e504ec7b9aee7b8b170fe95d1228acf346855e66ede",
+      "hash": "4a3715cb50f253f9d4bc7c2acc7f2c13ce9a2bf3564fa68a9080d1c997b8d8a2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:33.650Z",
+      "checked_at": "2026-12-28T19:47:06.946Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/data-onboarding/supported-logs/wiz/api.md": {
-      "hash": "e9a78982a90805d9a60c1bea1c98af65252a91ea616ecc382a4f79c7fb711211",
+      "hash": "27f823b1992a8bcdb907f4e76ed1cd486e11484538d84b3554667de774f1a641",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:34.650Z",
+      "checked_at": "2026-12-28T19:47:07.946Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,23 +150,23 @@
       "hash": "ccb86d9a0221c120c82aacd0c2881708be9abc211c9b3c85335db8593c7a0363",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:35.651Z",
+      "checked_at": "2026-12-28T19:47:08.946Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.panther.com/system-configuration/rbac.md": {
-      "hash": "7fa27dfc36dda7eefd3ef2387694d10918c597ef8cdd5558348997ead9483d7e",
+      "hash": "0c0295f634dff975f1243134b3f0b23ed38e75c759c8dfe2beb270debec9e8b1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:36.651Z",
+      "checked_at": "2026-12-28T19:47:09.947Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

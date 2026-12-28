@@ -1,28 +1,28 @@
 {
   "card": "slack",
-  "updated_at": "2026-12-21T18:40:46.529Z",
+  "updated_at": "2026-12-28T19:53:21.415Z",
   "urls": {
     "https://docs.slack.dev/authentication/using-token-rotation/": {
-      "hash": "46b115efe38ec18cf2f99df0fba5a10a297f022730691c6c23e2fa8347d50a03",
+      "hash": "8f27b361ca07b59b282e8e360b31688a7dd6a6cf1eaca1142a7cd164eb7e2d25",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:36:16.856Z",
+      "checked_at": "2026-12-28T19:48:51.174Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://docs.slack.dev/authentication/tokens/": {
-      "hash": "056610a36450a1252579d413532dceda9ea2d53683bd04fc828e7c651f9697b1",
+      "hash": "99a1bca1e7cec09c47b2ee231cb5709d654c2ea7c7b74c5970bcfe6afad714de",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:36:17.857Z",
+      "checked_at": "2026-12-28T19:48:52.176Z",
       "quotes_found": 4,
       "quotes_total": 4
     },
     "https://docs.slack.dev/concepts/security/": {
-      "hash": "1abedab2f4c50265e6848ddb84adae687a39580fd08186a6cadf842dd55396b3",
+      "hash": "f4be251b64cfbf3afb7ac9707bfcf4c73c6f161e2ec60d9c28a72846ed2aede1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:36:18.858Z",
+      "checked_at": "2026-12-28T19:48:53.175Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "d5cb4ffa2d6ad02f912daaa2aba65c0c31a570a84274a26181a477c55a34f35f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:36:17.814Z",
+      "checked_at": "2026-12-28T19:48:52.058Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -38,7 +38,7 @@
       "hash": "67e76ed2df49bf8b24c3ce57023ec92b5802e490d6ab33bfc89a907f306ef3f6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:36:17.876Z",
+      "checked_at": "2026-12-28T19:48:52.176Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
@@ -46,7 +46,7 @@
       "hash": "e194ecbb96dda7336784ca774bede8db496a10215ddd9954fe35e29692272d87",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:36:18.814Z",
+      "checked_at": "2026-12-28T19:48:53.058Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,15 +54,15 @@
       "hash": "d996d8c8cbdda4df6b8e02fc662202e3e21bfa55d4a7485b77439a257bae67bf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:36:19.858Z",
+      "checked_at": "2026-12-28T19:48:54.175Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/reference/secret-security/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:52.566Z",
+      "checked_at": "2026-12-28T19:39:20.022Z",
       "quotes_found": 1,
       "quotes_total": 1
     }

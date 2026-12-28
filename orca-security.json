@@ -1,12 +1,12 @@
 {
   "card": "orca-security",
-  "updated_at": "2026-12-21T18:40:36.181Z",
+  "updated_at": "2026-12-28T19:53:10.843Z",
   "urls": {
     "https://orca.security/mcp-server/": {
       "hash": "26079da45b9ab3d99574143cb666ef3639111cce295922a63bafe517760ae409",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:40.726Z",
+      "checked_at": "2026-12-28T19:46:13.750Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "56cb44828d9a3624810082711a9bfa6c296bad57dc20c7a138dd682a2064db75",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:41.079Z",
+      "checked_at": "2026-12-28T19:46:14.049Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "b326f97000774d57fce76cd33c4f7974df06cc209b8bb72059cfb3243b120ada",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:42.079Z",
+      "checked_at": "2026-12-28T19:46:15.048Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "049b02c87f194e999a57c2e341302e012d38f3b6cc4eaed967f08570255e73b3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:43.079Z",
+      "checked_at": "2026-12-28T19:46:16.049Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,23 +38,23 @@
       "hash": "1cb2547afed1d40853db6619a0a2b1f50f9c9591b758edc8ed7d9f39f02a9427",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:44.080Z",
+      "checked_at": "2026-12-28T19:46:17.050Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://truto.one/integrations/detail/orcasecurity/": {
-      "hash": "6be154db32e0bcdc93e41336db9a4b65950b00296ae83ff269d01d8b8f934b50",
+      "hash": "9d4a78688b54e46b2245632b5d750ab5ba0f239f921d190f57b9c10e442a4cc7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:42.145Z",
+      "checked_at": "2026-12-28T19:46:15.175Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://orca.security/lp/aws-activate/": {
-      "hash": "4cd69fd71dcd991553f780dc038c05ac34e8010fddb2cf8d56793bc368009090",
+      "hash": "55b00fd30eb2bbc44b722d5001521c6c7b781b1654f80a5d5d1422b80b308c72",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:42.258Z",
+      "checked_at": "2026-12-28T19:46:15.504Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -62,7 +62,7 @@
       "hash": "91071ae0edb2a93f0eff5ff26ace07773651af305243ae8256a93adb11f35af3",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:45.080Z",
+      "checked_at": "2026-12-28T19:46:18.051Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -70,7 +70,7 @@
       "hash": "59f1de1e3841fb160e78ed2a310719e1cf9d98b1a27c25113213ab8de3e25e33",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:46.080Z",
+      "checked_at": "2026-12-28T19:46:19.051Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -78,7 +78,7 @@
       "hash": "ddaeca5b18439075191a779432ec50d3af967f52cf371ed290690c1bd0c05b94",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:43.259Z",
+      "checked_at": "2026-12-28T19:46:16.504Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -86,7 +86,7 @@
       "hash": "aec48eec6e101313ef67015f80ae112c575297e881d752c4cc6b340e6abee11b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:44.260Z",
+      "checked_at": "2026-12-28T19:46:17.506Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -94,7 +94,7 @@
       "hash": "704da46d9ad42d6b13385eb4e87055501fdba8bd22f4829d3d231d8da6f2d369",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:45.261Z",
+      "checked_at": "2026-12-28T19:46:18.506Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -102,7 +102,7 @@
       "hash": "2608f0fac6ba3a16ca2513296b6c556bfe5ba609fc63274b8024a0727749901f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:46.261Z",
+      "checked_at": "2026-12-28T19:46:19.507Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -110,7 +110,7 @@
       "hash": "c4061d3a733ef1bf4739defd388a3c5524fcb2fb87042f2c5deae8b58758b791",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:47.081Z",
+      "checked_at": "2026-12-28T19:46:20.051Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -118,7 +118,7 @@
       "hash": "cf221ba7d34ad936296fb914a9258b8474c1dd26ae6a3933c43e7c5c98fb5b0b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:48.081Z",
+      "checked_at": "2026-12-28T19:46:21.064Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -126,7 +126,7 @@
       "hash": "774244c2f7f7c4878909e9f805c2fd85ae74138a90e92094ce700b140dc7250e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:49.081Z",
+      "checked_at": "2026-12-28T19:46:22.064Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -134,7 +134,7 @@
       "hash": "91715bd139e593310ab5f43a0c70da006f58de8a72195dee9d9b6ff836841778",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:50.136Z",
+      "checked_at": "2026-12-28T19:46:23.064Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -142,7 +142,7 @@
       "hash": "54bcc1999ababaf057a3e305fe159b3e5d224f62f7f81724eb195586411ae03c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:51.136Z",
+      "checked_at": "2026-12-28T19:46:24.111Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -150,7 +150,7 @@
       "hash": "d6fabf300ee161eb4bbb6a81d11100fbf0ce9e05d406e838d1c74eeeb8ef36c2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:52.137Z",
+      "checked_at": "2026-12-28T19:46:25.149Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -159,8 +159,8 @@
       "status": 403,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 8,
-      "checked_at": "2026-12-21T18:33:46.364Z",
+      "fail_streak": 9,
+      "checked_at": "2026-12-28T19:46:19.600Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
@@ -168,15 +168,15 @@
       "hash": "6c3ca33632f3d8aca8cf00c9d19b5a09946d74697ce44f0c8f26d25947a62541",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:46.546Z",
+      "checked_at": "2026-12-28T19:46:19.648Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.observeinc.com/docs/install-the-orca-security-app": {
-      "hash": "abe2dd54dc6f8b46efe3c74492f4b10c2d3bee856d50fa1e30031072207188da",
+      "hash": "2516bd4ad0eb214757b343fffba632aaa6d87f3be858a08af2c6174144ee9696",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:46.603Z",
+      "checked_at": "2026-12-28T19:46:19.749Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -184,7 +184,7 @@
       "hash": "e0142aac274042fd31bbc309152ef496d5ab963fbef4eee279a6b8491d2feaae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:53.137Z",
+      "checked_at": "2026-12-28T19:46:26.150Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -192,15 +192,15 @@
       "hash": "1f049bce40635fb6e4bc32e37e8bf755806047072c9487cae2d5886af5584252",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:33:47.144Z",
+      "checked_at": "2026-12-28T19:46:20.152Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

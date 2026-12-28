@@ -1,60 +1,60 @@
 {
   "card": "jumpcloud",
-  "updated_at": "2026-12-21T18:40:33.349Z",
+  "updated_at": "2026-12-28T19:53:07.847Z",
   "urls": {
     "https://jumpcloud.com/support/service-account-for-apis": {
-      "hash": "e2595f3b3b7eb252418cede6e21db677b960985473e6fb5f84fec0b820468396",
+      "hash": "d25ca3a7a1e71de18fb5a33146a315a56cd773d26033cdf0e06d066c6a156189",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:29.390Z",
+      "checked_at": "2026-12-28T19:43:57.329Z",
       "quotes_found": 9,
       "quotes_total": 9
     },
     "https://jumpcloud.com/support/siem-integration-in-directory-insights": {
-      "hash": "01f42b3484c8a2d8b0361e832f6ee9429cd939d1bbcc00b87997a3ab406fcf2a",
+      "hash": "51ea7bfe5864ffb8787626b3d2afae7f928d512c21161b5e9908ba4b152545c7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:30.390Z",
+      "checked_at": "2026-12-28T19:43:58.329Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://jumpcloud.com/support/jumpcloud-apis": {
-      "hash": "7ed095c9cd6e79edeb73a7c9fa477ea6d6968cf8cba2e8ecaba40904b1f79c20",
+      "hash": "17a7d5d584a353e562b7fa38b16491d01e793b522ef8b10454e9fa20adcb17b1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:31.390Z",
+      "checked_at": "2026-12-28T19:43:59.329Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://jumpcloud.com/support/m365-sync": {
-      "hash": "0484b11592a2820a3c8b6d604cf2f0d79e76f4b21f2f241239a61a97bb18a5a4",
+      "hash": "2feae2b40fc9657478eabb52ea8d2c7a423dc28f9e8eba036e46590553b1d46d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:32.390Z",
+      "checked_at": "2026-12-28T19:44:00.329Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://jumpcloud.com/support/google-workspace-integration-overview": {
-      "hash": "72d56a645e292d15c155a28eb5f5d6cdfc451ac93eb3caa7f04058e0b8464ecc",
+      "hash": "8dedf23a1ce663f287ff5becac50ca0d0e64fb7515913c2d6d21015c6b2ba136",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:33.390Z",
+      "checked_at": "2026-12-28T19:44:01.328Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://jumpcloud.com/support/integrate-with-snowflake": {
-      "hash": "6d4c6857c799f56e13caa7359a0e5bced31942c7b4e330fa0fc78ed32bc5ce35",
+      "hash": "2f56652e0f9327cb4ce099cc08e75e196946a0785e42b4f1e5ee5fe01c4090d0",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:34.390Z",
+      "checked_at": "2026-12-28T19:44:02.329Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

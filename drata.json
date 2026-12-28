@@ -1,140 +1,140 @@
 {
   "card": "drata",
-  "updated_at": "2026-12-21T18:40:29.458Z",
+  "updated_at": "2026-12-28T19:53:03.775Z",
   "urls": {
     "https://help.drata.com/en/articles/13521519-set-up-oauth-for-the-drata-api": {
-      "hash": "f50a25c15e68f211cb9138265c114e27b2120cf16feb350eb98f5a624859572d",
+      "hash": "ff63460354212183738e0c828d98b55141ede9a698ec08205589f92ed1cf67e8",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:47.438Z",
+      "checked_at": "2026-12-28T19:41:14.312Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
     "https://developers.drata.com/page-data/openapi/reference/v2/overview/page-data.json": {
-      "hash": "aba75257fc2260a4814d83b90298a72a1513e275f787be6100cffdd9bbb16808",
+      "hash": "c30c6503e7cbb311eab59bcb3aec63ca767e90a19bf341d5cb3ba738fc081603",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:47.919Z",
+      "checked_at": "2026-12-28T19:41:14.955Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://help.drata.com/en/articles/6695964-drata-public-api": {
-      "hash": "6e90fed9adeea9381ab05843dfcd6f1358063ad02869d2e558803f4727039c4a",
+      "hash": "37cc1616bcf8d2a5c1af189ceda687e203635f7b3ccb092ce21ac8b9890af825",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:48.439Z",
+      "checked_at": "2026-12-28T19:41:15.312Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
     "https://developers.drata.com/developer-portal/v2/mcp-server/": {
-      "hash": "24efa5177726aa2d175d255c7d0c54891df273511bcdf10e008a023b8a9f8bbd",
+      "hash": "bfc69dc6f66baa2810abb21aa13b56de72a804f72192868cb5a8fbda83b8059e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:48.918Z",
+      "checked_at": "2026-12-28T19:41:15.955Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5048935-aws-integration-guide-infrastructure-user-access-review": {
-      "hash": "094b809435bc8e410a544a137f50936d8c430eba5002e222546d3db66fefbeef",
+      "hash": "60b3fb14312ff2463fcc151918879f61fe86cfc20e4c274b13c4dfce176660f1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:49.439Z",
+      "checked_at": "2026-12-28T19:41:16.314Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://help.drata.com/en/articles/13455825-understanding-aws-permissions-and-how-drata-integrates-with-aws-concept-guide": {
-      "hash": "d7ab3faa5ff4c76945c36a3b2c399882fc85e679aeec4ca829d4eec2da2e6558",
+      "hash": "9264d82638e25d136c00187f4c48b2947765d9c8d7ab9c3f461f6666ba6a410a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:50.440Z",
+      "checked_at": "2026-12-28T19:41:17.315Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/4994112-gcp-integration-guide-manual": {
-      "hash": "30e0b96393ab0f2ae266d121a9d7f388ca051e7ed2977a778b108321a5748a99",
+      "hash": "5cf5fe06460372d5c4b7cd4d7a36fcf58b951ac99ee86125a4358e07db0ba46d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:51.440Z",
+      "checked_at": "2026-12-28T19:41:18.315Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/4663373-gcp-integration-guide-script-setup": {
-      "hash": "1458bdf4156fbcdf7dfe60edac1271a7d1fa596d3abc36a606ea0f64909b4ce2",
+      "hash": "bfabbacf95dd5ded6c81bddc3c76222a0309da20492886022972f47ea64cac10",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:52.441Z",
+      "checked_at": "2026-12-28T19:41:19.315Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5032404-azure-integration-guide": {
-      "hash": "1e3aac9241e5921ecdc34c375f6fb8e1b3e366d81e50987e8cac8675970a22d1",
+      "hash": "6b646f62a18342684b2a89d85ca8bb159c3b78b6d669f7f31e234e09f9eafba1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:53.441Z",
+      "checked_at": "2026-12-28T19:41:20.316Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://help.drata.com/en/articles/4663377-github-integration-guide": {
-      "hash": "76d554c99a8f885d95ac97cf0e972de930d30ad03ef4f41a04ca5421701a0c37",
+      "hash": "a578f1e09b51135fe0098af003eb5b685775add06bf2d80cfe901df062a050bb",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:54.442Z",
+      "checked_at": "2026-12-28T19:41:21.316Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5188769-gitlab-integration-guide": {
-      "hash": "757986b322bed4a40aac85ffb70982a6c9f1fc0b4f464851d852bae2d150fa07",
+      "hash": "da9de9540d0b423883648432e3d832ccb55ca22201acf8d1ec2965070f5ef451",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:55.441Z",
+      "checked_at": "2026-12-28T19:41:22.318Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5608136-okta-integration-guide-identity-management-provider": {
-      "hash": "f4f20698da49285ec8e6440254383bc25720c3db8b0f66a4fb27221036055993",
+      "hash": "cd2ad8d4de3fa61d0effff88161e0c4e24f20727aa0513433aea619d9ec29c49",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:56.442Z",
+      "checked_at": "2026-12-28T19:41:23.318Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/6994385-jumpcloud-idp-integration-guide": {
-      "hash": "55dd6639e75ddc985fdebb3f10d3efd0f46225852a3eaf128e1596f4c677c4ab",
+      "hash": "56773165550a2871ac9a77b0e944ff350840bf22ed5a92901b711a991f2fd8e4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:57.443Z",
+      "checked_at": "2026-12-28T19:41:24.318Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/5455086-cloudflare-integration-guide-infrastructure-and-uar": {
-      "hash": "e5e7e9880d8d56bf1e4dd4e70c42449835d4753838e4bc400547f5d0094bb758",
+      "hash": "eac0ae64e981f04bac0cf8090624bccb9c78dddb13330cddeb5e6cebac37dc96",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:58.443Z",
+      "checked_at": "2026-12-28T19:41:25.319Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://help.drata.com/en/articles/8987822-snowflake-integration-guide": {
-      "hash": "77955529e1b3b4f61a54b6bf1c9593f61d6d8385abe0d81cccfebffea4d83697",
+      "hash": "b09addca5cab4aa329f1a1f862b7d47d8de0c68631f7ae50ed2af6f8b914663e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:59.444Z",
+      "checked_at": "2026-12-28T19:41:26.319Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://developers.drata.com/openapi/reference/v2/overview/": {
-      "hash": "f275424d4c85525cee058b9ec3f87e3daf2fbeb444114691dae342123cbfe49a",
+      "hash": "79aac10a3df59b7cb827d4eb603aa29aa413ed3b9087898807105cf2b3e95cdf",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:53.795Z",
+      "checked_at": "2026-12-28T19:41:20.703Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

@@ -1,14 +1,14 @@
 {
   "card": "coupa-core-platform",
-  "updated_at": "2026-12-21T18:40:27.644Z",
+  "updated_at": "2026-12-28T19:53:01.854Z",
   "urls": {
     "https://docs.coupa.com/en/developer-documentation/the-coupa-core-api/oauth-2.0-and-oidc/openid-connect-clients": {
       "hash": null,
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 5,
-      "checked_at": "2026-12-21T18:26:59.952Z",
+      "fail_streak": 6,
+      "checked_at": "2026-12-28T19:39:26.240Z",
       "quotes_found": 0,
       "quotes_total": 4
     },
@@ -17,8 +17,8 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 5,
-      "checked_at": "2026-12-21T18:27:00.952Z",
+      "fail_streak": 6,
+      "checked_at": "2026-12-28T19:39:27.241Z",
       "quotes_found": 0,
       "quotes_total": 3
     },
@@ -27,8 +27,8 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 5,
-      "checked_at": "2026-12-21T18:27:01.953Z",
+      "fail_streak": 6,
+      "checked_at": "2026-12-28T19:39:28.241Z",
       "quotes_found": 0,
       "quotes_total": 3
     },
@@ -37,8 +37,8 @@
       "status": 200,
       "ok": false,
       "failure": "empty",
-      "fail_streak": 5,
-      "checked_at": "2026-12-21T18:27:02.952Z",
+      "fail_streak": 6,
+      "checked_at": "2026-12-28T19:39:29.240Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -47,17 +47,17 @@
       "status": 403,
       "ok": false,
       "failure": "blocked",
-      "fail_streak": 2,
+      "fail_streak": 3,
       "last_ok_at": "2026-12-07T22:21:01.455Z",
-      "checked_at": "2026-12-21T18:27:01.330Z",
+      "checked_at": "2026-12-28T19:39:28.061Z",
       "quotes_found": 0,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

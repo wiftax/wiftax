@@ -1,12 +1,12 @@
 {
   "card": "cisco-webex",
-  "updated_at": "2026-12-21T18:40:27.584Z",
+  "updated_at": "2026-12-28T19:53:01.794Z",
   "urls": {
     "https://developer.webex.com/admin/docs/service-apps": {
       "hash": "1990a7a2a25610e506ea896a20b609c8cd229d5e1414a9fa8a50e115b0d3c8ec",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:28.552Z",
+      "checked_at": "2026-12-28T19:38:52.549Z",
       "quotes_found": 9,
       "quotes_total": 9
     },
@@ -14,7 +14,7 @@
       "hash": "a683087ad42fec7600ea70b229735615b7aed8e79d989246a5cbb10b9036c577",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:29.941Z",
+      "checked_at": "2026-12-28T19:38:53.583Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -22,15 +22,15 @@
       "hash": "9cac09be5ae889f869df9f2a5c30406d906e407faa928f86db615534f9ebf99d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:30.941Z",
+      "checked_at": "2026-12-28T19:38:54.583Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

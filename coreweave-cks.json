@@ -1,20 +1,20 @@
 {
   "card": "coreweave-cks",
-  "updated_at": "2026-12-21T18:40:27.619Z",
+  "updated_at": "2026-12-28T19:53:01.830Z",
   "urls": {
     "https://docs.coreweave.com/docs/products/cks/reference/cks-api": {
-      "hash": "c0464e7dbfafb0a7daeb1816b6b553f4b9c1668eece318ee24d9671580dbfca3",
+      "hash": "0290483ba68fe531f7eb541b67e51b379c7eb1f3295a4baa18a0e1f943a530ac",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:45.283Z",
+      "checked_at": "2026-12-28T19:39:11.402Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
     "https://docs.coreweave.com/docs/products/cks/clusters/create": {
-      "hash": "6bdbd4d9d9ac7aa8b4c5d11d2af0c469148a2590a1b63de6ff721fab36a660c5",
+      "hash": "36ce2a99910a4e396353b2c6fd7564e789583b2a87c4f63e147713f6bf3bd313",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:48.284Z",
+      "checked_at": "2026-12-28T19:39:14.403Z",
       "quotes_found": 0,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "ae339c7f2f55773726077eac001b60635dd22e1c0d0263c834cbf1b3df850fb5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:49.285Z",
+      "checked_at": "2026-12-28T19:39:15.403Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,15 +30,15 @@
       "hash": "0bd927bbba8c9aebabbe8ba4f37a97c1bc55b2b9d0f90880cce43acfae2f32ff",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:44.282Z",
+      "checked_at": "2026-12-28T19:39:10.401Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/products/cks/auth-access/workload-identity/introduction": {
-      "hash": "a9acf658a08d07c5e30aa72810c5f4e819b939ede43e2ef3f3f0d181f54aa0a0",
+      "hash": "c97fab8efac1d488789940e3319ac9f1efbbfe1a0cfa02e8fbc68e8ebb7df131",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:50.285Z",
+      "checked_at": "2026-12-28T19:39:16.404Z",
       "quotes_found": 1,
       "quotes_total": 3
     },
@@ -46,15 +46,15 @@
       "hash": "74e2403b817577c3ae53cbd9fbe019ecb343fa9120806a5dd5276164a3c5edd6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:51.286Z",
+      "checked_at": "2026-12-28T19:39:17.403Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.coreweave.com/docs/products/cks/auth-access/managed-auth/kubeconfig": {
-      "hash": "44a9c5c9a8fba4f5ef3bbc525959fad2d5fa93168544409b5562a66c13b99b22",
+      "hash": "c20fe656a08c873f268870a0ab8194a3e00243798ffac5a614ea0702632726a5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:46.284Z",
+      "checked_at": "2026-12-28T19:39:12.403Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,7 +62,7 @@
       "hash": "fceadd9d6a5871cf81fefdab56031b4c52fd9bd95c2dd9807ebc1a147ea63ac1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:43.281Z",
+      "checked_at": "2026-12-28T19:39:09.400Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -70,15 +70,15 @@
       "hash": "32f04dc94efcddfa5e55409781269c4a4a7d62c65f478e849ffd19599424d641",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:47.283Z",
+      "checked_at": "2026-12-28T19:39:13.404Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

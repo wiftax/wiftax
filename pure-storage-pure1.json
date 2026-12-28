@@ -1,12 +1,12 @@
 {
   "card": "pure-storage-pure1",
-  "updated_at": "2026-12-21T18:40:36.327Z",
+  "updated_at": "2026-12-28T19:53:10.991Z",
   "urls": {
     "https://static.pure1.purestorage.com/api-swagger/Pure1-1.latest.spec.yaml": {
       "hash": "b6369b97789e2d2165b7c0d8a37e8b0155fcaf79909c66cb2dd0fd306c140d30",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:51.147Z",
+      "checked_at": "2026-12-28T19:47:24.687Z",
       "quotes_found": 7,
       "quotes_total": 7
     },
@@ -14,15 +14,15 @@
       "hash": "f7aa3e90dd42119f653289e5735caf51675bf73215104a22232a2bf4f484e49f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:34:51.153Z",
+      "checked_at": "2026-12-28T19:47:24.731Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

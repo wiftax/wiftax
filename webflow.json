@@ -1,12 +1,12 @@
 {
   "card": "webflow",
-  "updated_at": "2026-12-21T18:40:47.118Z",
+  "updated_at": "2026-12-28T19:53:21.971Z",
   "urls": {
     "https://developers.webflow.com/data/reference/authentication.md": {
       "hash": "8889a81f888ccf55631f0a23e8b9f2d26384e38e0ca47e6311b331b237033c7a",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:35.859Z",
+      "checked_at": "2026-12-28T19:52:09.138Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -14,7 +14,7 @@
       "hash": "131377cd94f7dbdbcf5bba0903c441b1f174d245c18d745fdd957e956e753aca",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:36.859Z",
+      "checked_at": "2026-12-28T19:52:10.138Z",
       "quotes_found": 5,
       "quotes_total": 5
     },
@@ -22,15 +22,15 @@
       "hash": "5845931c2751aa10d88453865d9f15fb211b5249d41c9704123033b1fc73120f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:37.859Z",
+      "checked_at": "2026-12-28T19:52:11.140Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://developers.webflow.com/data/reference/enterprise/workspace-audit-logs/get.md": {
-      "hash": "0f9bf602b650e0bc23c70df18fea6908adc5157bdaaebb7f00aea185fe2c255e",
+      "hash": "07c6a82baaa18d0ddbfc55670eb1dd0abead3189937f59482bfd801f67bd4cb6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:38.859Z",
+      "checked_at": "2026-12-28T19:52:12.140Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,7 +38,7 @@
       "hash": "a6c33d1ea6a5f61cab222a9daac3dc7a7533744ec79d70bb73d0db8eb8e6cc5e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:39.859Z",
+      "checked_at": "2026-12-28T19:52:13.141Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -46,7 +46,7 @@
       "hash": "995740339e4768ba2fb647be859835398b6779cb6601817f010e02a68169b5c7",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:40.860Z",
+      "checked_at": "2026-12-28T19:52:14.141Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
@@ -54,7 +54,7 @@
       "hash": "794fe4cd0d8956ecdad9d9447b04c2d16c22fcfb562998c499051922cd9d7a52",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:41.861Z",
+      "checked_at": "2026-12-28T19:52:15.141Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -62,15 +62,15 @@
       "hash": "05416e673ab13fd81418a651ca35523625c16d8d2404f32dcc1a6d7c75f54ec5",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:39:42.861Z",
+      "checked_at": "2026-12-28T19:52:16.142Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

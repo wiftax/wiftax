@@ -1,20 +1,20 @@
 {
   "card": "ema",
-  "updated_at": "2026-12-21T18:40:30.078Z",
+  "updated_at": "2026-12-28T19:53:04.475Z",
   "urls": {
     "https://builder.ema.ai/builder/v2/api-reference/authentication.md": {
-      "hash": "9647f8f6238cbfc9ab2a39edcc012b24c7a3aec39021dfbf3224aad0f498ecf8",
+      "hash": "d28dc4dd5065c48820284526eae32a9654fa8797fd97c9e578237df2bd8056df",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:43.985Z",
-      "quotes_found": 12,
+      "checked_at": "2026-12-28T19:42:10.916Z",
+      "quotes_found": 11,
       "quotes_total": 12
     },
     "https://builder.ema.ai/builder/v2/integrations-data/data-connectors-box.md": {
       "hash": "73f37272fa04e955b6abfbb814b7a7935bb610765fcd3cbec1d65d2f3298fa80",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:44.985Z",
+      "checked_at": "2026-12-28T19:42:11.916Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,7 +22,7 @@
       "hash": "1e84ebb879706c55f6625ca142d614df5a91f72b4b6dacc49c8f8657230307ec",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:45.984Z",
+      "checked_at": "2026-12-28T19:42:12.917Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -30,7 +30,7 @@
       "hash": "7076290cf048f72aa5f18d24c6c45e3f379779024dafa68ccbea015438ced8f1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:46.985Z",
+      "checked_at": "2026-12-28T19:42:13.918Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -38,23 +38,23 @@
       "hash": "4a5f4018e3dd4bfae728298a3cc1cb5b59c6a0752229a3f309e77f1a1fc860a1",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:47.985Z",
+      "checked_at": "2026-12-28T19:42:14.919Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://builder.ema.ai/builder/v2/integrations-data/integrations-hub.md": {
-      "hash": "de888b1d2f3e82a57fd807782d539909d41b9aeae1465b301d4abd49fe9c681f",
+      "hash": "599456120692b67d0347389fd05a2a359a4d6fcb6d4cae851579fcd857de914e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:29:48.985Z",
+      "checked_at": "2026-12-28T19:42:15.920Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

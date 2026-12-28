@@ -1,108 +1,108 @@
 {
   "card": "cisco-duo-admin-api",
-  "updated_at": "2026-12-21T18:40:27.280Z",
+  "updated_at": "2026-12-28T19:53:01.484Z",
   "urls": {
     "https://duo.com/docs/adminapi": {
-      "hash": "cfc4ee915cbeb58fe6bff11ad656196201035ed69860967668d0ca8726b4c77f",
+      "hash": "b4aa9495d4861602a5dda0b36667fdbe21ce3adc956386786cfedb390a563ece",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:18.028Z",
+      "checked_at": "2026-12-28T19:38:42.774Z",
       "quotes_found": 14,
       "quotes_total": 14
     },
     "https://duo.com/docs/azuresync": {
-      "hash": "5a174a408c421834df0fff88453571afd1b820270c4215bf23e71284e8fbe2b8",
+      "hash": "8d8e0133ae9ce3b396dca1b49577e832a032b213ea58bf98db6e90b6009cbe32",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:19.028Z",
+      "checked_at": "2026-12-28T19:38:44.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://duo.com/docs/googlesync": {
-      "hash": "26f30389993088d22eaabebd24ee4301ffa0ca90ad05e3dd71c7d752c5af42f2",
+      "hash": "d388883de3253f794292439ce30d054302d6e4c865dfd6538338e503d6512e00",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:20.846Z",
+      "checked_at": "2026-12-28T19:38:45.082Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://duo.com/docs/adsync": {
-      "hash": "642c670dc2249675fb74f10d5c027807f28be70d9f49dbafbb57055d28954e12",
+      "hash": "a963187a0653e33c8a8e8db0ac5ae15de04b732eca487566abceff1440cf0c39",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:21.845Z",
+      "checked_at": "2026-12-28T19:38:46.083Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://duo.com/docs/oktasync": {
-      "hash": "50eebaeab9d6139ce4d5f5f0fe25192d4c331bf9138868f494f29a606c9e5c74",
+      "hash": "e4ea7175c332ebd9dea3edefc0545a6ff98150bdd197c5450b975929cda884c6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:23.317Z",
+      "checked_at": "2026-12-28T19:38:47.167Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://duo.com/docs/trusted-endpoints-intune": {
-      "hash": "1db7cbdbbbd2fc40d99e8a8b78f1a179c8fa6e4352374cad92a327c1626c8ada",
+      "hash": "3215c3b05159a31273288876450354aff8c94b45fe5d405fdb6b2074399ef15e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:24.931Z",
+      "checked_at": "2026-12-28T19:38:48.166Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://duo.com/docs/trusted-endpoints-jamf": {
-      "hash": "944e13088fcbea5aae3b0bc60128a809f5caf055fc850ebf2996ff8fbba27622",
+      "hash": "f6e374686f5d380d98f8b437b5a08fffc825add319cc4ee3927b4e0cfebd7f21",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:26.281Z",
+      "checked_at": "2026-12-28T19:38:49.305Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://duo.com/docs/trusted-endpoints-crowdstrike-falcon": {
-      "hash": "18ce14950baee6e793664603f650320535a0d29b3373abf3ae24ec1f871037c2",
+      "hash": "a579fd3f8d88eb5456fefabc731daa0c9b8b2cc3f9af2fd713576c1b899da78b",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:27.281Z",
+      "checked_at": "2026-12-28T19:38:50.305Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://duo.com/docs/trusted-endpoints-cisco-amp": {
-      "hash": "1bad407a10037a418102d0521a711ea7b76ff70e8cd1711289db08c17c3a447a",
+      "hash": "9bfe7212af88e5f0c2bd5a79c214e9cb3a95a678089eee5fe4c87432df7075a2",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:28.281Z",
+      "checked_at": "2026-12-28T19:38:51.306Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://duo.com/docs/trusted-endpoints-meraki": {
-      "hash": "0156b7397adbe206422d7cbe8f9e04f80374a74c5d4eb46f610f26cc68068c2e",
+      "hash": "9691fc63be370c00f3be1d347095cd9386b152bb64b869415b40e95bc773da22",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:29.281Z",
+      "checked_at": "2026-12-28T19:38:52.307Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://duo.com/docs/trusted-endpoints-workspaceone": {
-      "hash": "26dc999a11bdb801ab7157d7a6f62ba1362263fe7511216ecb3c3f82501f0d43",
+      "hash": "4263cc10717671667aad4a5a3ed4abee93056b8dfa64ecd87a765fff1445b498",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:30.591Z",
+      "checked_at": "2026-12-28T19:38:53.307Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://duo.com/docs/protecting-applications": {
-      "hash": "4fb00465b0fe0ce4c23454e92878a4c825d7ebeb3512e43cbf81a3cc4198a932",
+      "hash": "764c70dfd6988e1d1ce8248eb8ddea803c8301540bd10f1cc88b4a5d2dff4e0d",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:26:31.641Z",
+      "checked_at": "2026-12-28T19:38:54.308Z",
       "quotes_found": 2,
       "quotes_total": 2
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

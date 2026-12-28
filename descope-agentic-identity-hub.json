@@ -1,116 +1,116 @@
 {
   "card": "descope-agentic-identity-hub",
-  "updated_at": "2026-12-21T18:40:29.385Z",
+  "updated_at": "2026-12-28T19:53:03.701Z",
   "urls": {
     "https://docs.descope.com/management": {
-      "hash": "6d34c7d6d97408c91283e2e15c9f87b07da1a6e4cca05e0653ca308f68dff68e",
+      "hash": "b4309e9d7a2a3d9ea1cd5d3e4057e665facd880c1c9a85bbfade00286dd56f7c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:17.855Z",
+      "checked_at": "2026-12-28T19:40:44.470Z",
       "quotes_found": 6,
       "quotes_total": 6
     },
     "https://raw.githubusercontent.com/descope/terraform-provider-descope/main/docs/index.md": {
-      "hash": "09c4a25c928d2c7541a379b8fef8f287b423949f588eb24ac3a40b7fc4ab049e",
+      "hash": "704a9096d611c602bdbd750c2be5af158cc4397149bb1c9eb1d18f72c710274f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:18.198Z",
+      "checked_at": "2026-12-28T19:40:44.859Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/managing-environments/manage-envs-in-github": {
-      "hash": "8eb6acc3e83efbdfa960ee18a392a4d5901af90049b5b381907951c073f4bcb2",
+      "hash": "a9fd8d42363cf9a16ce0dd87301d44e0f10c36f9cb3dd2aa60e0903a1dee4f0c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:18.856Z",
+      "checked_at": "2026-12-28T19:40:45.475Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/agentic-identity-hub/core-components/clients/workloads": {
-      "hash": "1e1c3e981c200ca726c041eba2314124131704349effeb373c53bc0b283c67fe",
+      "hash": "b5479208d70eb70eabc581d65adc62d78e7b69c70aeb5decf68ad89496b6f8d9",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:19.856Z",
+      "checked_at": "2026-12-28T19:40:46.478Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/agentic-identity-hub/core-components/connections/fetching-connection-tokens": {
-      "hash": "4f4cde29f62ca7881fb9ab4b9c787b3f7048c91709439e9b179799d9fb81feea",
+      "hash": "5be65807b4c36c3b34fe184f3d1b0f3e64eee41caec6a85f9575d542b302563e",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:20.857Z",
+      "checked_at": "2026-12-28T19:40:47.481Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/audit-and-troubleshooting/aws-eventbridge": {
-      "hash": "1fb1e6cadf5fc72a6e076a62739c0c951c0b68559813a915c312d167f6081a15",
+      "hash": "b7ba089e66a7e5123d5cabc9faaf1fe6e3f9609b347d7492c8829ca64d785726",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:21.857Z",
+      "checked_at": "2026-12-28T19:40:48.481Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/audit-and-troubleshooting/aws-s3": {
-      "hash": "ca391a022950b95237d14733a6584320f5967f4a0965a3f3158ec47e1f34fa88",
+      "hash": "487150357bd0582e712fed32f8d508331dc85eeadde8d0d7513a40e140d3ea5c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:22.857Z",
+      "checked_at": "2026-12-28T19:40:49.482Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/kyc/aws-rekognition": {
-      "hash": "626aa77e265ddf784037135cf3c941ec090e0d0e23aae3f6549e4865d1c1b55f",
+      "hash": "9b598b00ddee7336f70b585fad53012f22e395d605216d360c746ba9a40ae14f",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:23.857Z",
+      "checked_at": "2026-12-28T19:40:50.482Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/analytics/google-cloud-logging": {
-      "hash": "9a157a6df5d9d824b47d9440720e0f5aaa9c486de4fb2049c312299a742756d3",
+      "hash": "0beaa376a7e0b62d0f5da13c0a60f58ae3b872394aacef3c4b32f6874a6e7838",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:24.857Z",
+      "checked_at": "2026-12-28T19:40:51.482Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/marketing/salesforce": {
-      "hash": "b366efea76c0698a43b934606d5a54846926ddeb4b054b394ed49bc70cd14d48",
+      "hash": "89bd693b8a3b470bebd06e2100ab14d92de832322d2316541ce11a155ee1fe37",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:25.858Z",
+      "checked_at": "2026-12-28T19:40:52.482Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/messaging/slack": {
-      "hash": "8d816376fa9fd6125efcdc80be7b571b4c2e09a64066c0769c9bb90b68cac603",
+      "hash": "578478a2d8ba2c1b72c3cc8073c9a43c14810f40a4e894dd82adfe61cde8fd23",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:26.858Z",
+      "checked_at": "2026-12-28T19:40:53.482Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/connectors/connector-configuration-guides/audit-and-troubleshooting/datadog": {
-      "hash": "f96cb9813b1838f8de195cc05ed281578ed296209309e0b6dce6c35531c61a22",
+      "hash": "e7bcc6c376798c94ec7737c89638dc18783d1b778a025feba96d1bc2ced60578",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:27.858Z",
+      "checked_at": "2026-12-28T19:40:54.483Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/identity-federation/outbound-apps/creating-outbound-apps": {
-      "hash": "a8f1b48369cc2880df15fa3587cf07a3f1c25863f492236188b38c997db37f25",
+      "hash": "78501a4ba7538eb355ee29793ab2db1172e700b5cd75b75d673508dffd9f355c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:28.858Z",
+      "checked_at": "2026-12-28T19:40:55.483Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.descope.com/management/company-settings/mgmt-keys-sdks": {
-      "hash": "2409c3d89a334547c81b7c444e8da27de0295ac23c9df135d7e801e890a6bf96",
+      "hash": "ffa628eac5e5e0074b5f2940442a4d5fbc8e43f115afdd31e4e6b3c2d73699f6",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:29.859Z",
+      "checked_at": "2026-12-28T19:40:56.483Z",
       "quotes_found": 3,
       "quotes_total": 3
     },
@@ -118,15 +118,15 @@
       "hash": "202202eb07e77a63e03de3fe3b7e1ab6d5ab2d5d4007c33ec9e220e2141b58ae",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:28:23.181Z",
+      "checked_at": "2026-12-28T19:40:49.807Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }

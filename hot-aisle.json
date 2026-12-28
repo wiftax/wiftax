@@ -1,20 +1,20 @@
 {
   "card": "hot-aisle",
-  "updated_at": "2026-12-21T18:40:31.541Z",
+  "updated_at": "2026-12-28T19:53:06.019Z",
   "urls": {
     "https://admin.hotaisle.app/api/docs/swagger.json": {
-      "hash": "a86f587dd38c443941c2e6931eeb5566052b32fda03352ba146acc04710459a8",
+      "hash": "b08a0d16b21fa8fa97c79364bb2b4c3043d0fb888255e6c1248a8cd494454d74",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:09.983Z",
+      "checked_at": "2026-12-28T19:43:37.202Z",
       "quotes_found": 8,
       "quotes_total": 9
     },
     "https://github.com/hotaisle/hotaisle-cli": {
-      "hash": "460ee1f70c5f7769bbac08b3ee5cfbe126a5a0035bb6ebaecb1f02d240f04048",
+      "hash": "ba099694a35987ed881553d4fe28a026f57a3c5612bc3f9c2087d6e07821830c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:10.173Z",
+      "checked_at": "2026-12-28T19:43:37.389Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -22,31 +22,31 @@
       "hash": "313a203a1898d5f9dd1a29bf6d13970ebc46b34c537a1d3684f7418d3595320c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:10.944Z",
+      "checked_at": "2026-12-28T19:43:38.216Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://hotaisle.xyz/quick-start/": {
-      "hash": "1308e314ba6028ba9a28789a2c94c71e5b3b6bac3e009d7a7d24c56d09655997",
+      "hash": "2cd7cefa65bd213cda2a278b85e11c79258b0144f1db2766d2a1ad57386b3d30",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:11.019Z",
-      "quotes_found": 1,
+      "checked_at": "2026-12-28T19:43:38.272Z",
+      "quotes_found": 0,
       "quotes_total": 2
     },
     "https://dstack.ai/docs/concepts/backends/": {
-      "hash": "7c2a0c825f6124b0adda0191db6a7fc60c11130186812d7fda1b857b66d6b7c5",
+      "hash": "d34e74e6fe2779e576e7519e19c54d14af9f4e063a8ec486f7806f2f93880a2c",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:11.101Z",
+      "checked_at": "2026-12-28T19:43:38.387Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://hotaisle.xyz/policies/shared-responsibility-model": {
-      "hash": "645de62493557b7e6cec8c448c0c0c5c63d88dce394dbd37c5b6872240bc6c30",
+      "hash": "f8c4e580227727f18c9210e5a0d66a16c87db4c1afdb55834b8ffc75bdafb7a4",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:12.018Z",
+      "checked_at": "2026-12-28T19:43:39.272Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
@@ -54,15 +54,15 @@
       "hash": "e7c26ba828138a2832229ce8db918c0af1c1d71de94b98b1ea5bbde961c6cb71",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:31:11.945Z",
+      "checked_at": "2026-12-28T19:43:39.217Z",
       "quotes_found": 1,
       "quotes_total": 1
     },
     "https://docs.github.com/en/code-security/secret-scanning/introduction/supported-secret-scanning-patterns": {
-      "hash": "dbc77726bb0dfe8fb37b8c1105061422c6a000c3ba5f42cbc3d7de6eb397ad40",
+      "hash": "262ee95b32c1cad30b0903b6ca0d760c1475c507d80c7df1d0f2b64f07465648",
       "status": 200,
       "ok": true,
-      "checked_at": "2026-12-21T18:24:04.802Z",
+      "checked_at": "2026-12-28T19:36:24.776Z",
       "quotes_found": 0,
       "quotes_total": 0
     }
